@@ -10043,6 +10043,7 @@
 {"account_id":"a74","difficulty":1200,"member_id":"m32","observed_at":1794920747.8242404,"platform":"codeforces","problem_id":"1355B","solved_at":1794624024.0,"source":"codeforces-api","title":"Young Explorers"}
 {"account_id":"a74","difficulty":2000,"member_id":"m32","observed_at":1792127097.1519375,"platform":"codeforces","problem_id":"1359D","solved_at":1770271087.0,"source":"codeforces-api","title":"Yet Another Yet Another Task"}
 {"account_id":"a74","difficulty":1600,"member_id":"m32","observed_at":1792127097.127118,"platform":"codeforces","problem_id":"1363C","solved_at":1789532468.0,"source":"codeforces-api","title":"Game On Leaves"}
+{"account_id":"a74","difficulty":1500,"member_id":"m32","observed_at":1795944414.3106766,"platform":"codeforces","problem_id":"1368C","solved_at":1795944081.0,"source":"codeforces-api","title":"Even Picture"}
 {"account_id":"a74","difficulty":1600,"member_id":"m32","observed_at":1792127097.1520586,"platform":"codeforces","problem_id":"1373D","solved_at":1770261499.0,"source":"codeforces-api","title":"Maximum Sum on Even Positions"}
 {"account_id":"a74","difficulty":1400,"member_id":"m32","observed_at":1792127097.130963,"platform":"codeforces","problem_id":"1380C","solved_at":1779339864.0,"source":"codeforces-api","title":"Create The Teams"}
 {"account_id":"a74","difficulty":1200,"member_id":"m32","observed_at":1792127097.1584437,"platform":"codeforces","problem_id":"1437B","solved_at":1769339463.0,"source":"codeforces-api","title":"Reverse Binary Strings"}
@@ -10375,16 +10376,19 @@
 {"account_id":"a74","difficulty":900,"member_id":"m32","observed_at":1792127097.1436079,"platform":"codeforces","problem_id":"2195B","solved_at":1773452545.0,"source":"codeforces-api","title":"Heapify 1"}
 {"account_id":"a74","difficulty":1100,"member_id":"m32","observed_at":1792127097.1434066,"platform":"codeforces","problem_id":"2195C","solved_at":1773465512.0,"source":"codeforces-api","title":"Dice Roll Sequence"}
 {"account_id":"a74","difficulty":1300,"member_id":"m32","observed_at":1792127097.1435084,"platform":"codeforces","problem_id":"2195D","solved_at":1773456188.0,"source":"codeforces-api","title":"Absolute Cinema"}
+{"account_id":"a74","difficulty":1500,"member_id":"m32","observed_at":1795944414.31073,"platform":"codeforces","problem_id":"2195E","solved_at":1795943994.0,"source":"codeforces-api","title":"Idiot First Search"}
 {"account_id":"a74","difficulty":2000,"member_id":"m32","observed_at":1792127097.1374927,"platform":"codeforces","problem_id":"2195F","solved_at":1774288897.0,"source":"codeforces-api","title":"Parabola Independence"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792127097.151128,"platform":"codeforces","problem_id":"2197A","solved_at":1770859695.0,"source":"codeforces-api","title":"Friendly Numbers"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792127097.1457267,"platform":"codeforces","problem_id":"2200B","solved_at":1773209740.0,"source":"codeforces-api","title":"Deletion Sort"}
 {"account_id":"a74","difficulty":1300,"member_id":"m32","observed_at":1792127097.1431632,"platform":"codeforces","problem_id":"2200D","solved_at":1773486044.0,"source":"codeforces-api","title":"Portal"}
+{"account_id":"a74","difficulty":1500,"member_id":"m32","observed_at":1795944414.3107064,"platform":"codeforces","problem_id":"2200E","solved_at":1795944042.0,"source":"codeforces-api","title":"Divisive Battle"}
 {"account_id":"a74","difficulty":1200,"member_id":"m32","observed_at":1792127097.1338315,"platform":"codeforces","problem_id":"2202B","solved_at":1775640376.0,"source":"codeforces-api","title":"ABAB Construction"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792139966.5595355,"platform":"codeforces","problem_id":"2203A","solved_at":1792139437.0,"source":"codeforces-api","title":"Towers of Boxes"}
 {"account_id":"a74","difficulty":1000,"member_id":"m32","observed_at":1792140569.4600813,"platform":"codeforces","problem_id":"2203B","solved_at":1792140244.0,"source":"codeforces-api","title":"Beautiful Numbers"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792127097.1415331,"platform":"codeforces","problem_id":"2204A","solved_at":1773672519.0,"source":"codeforces-api","title":"Passing the Ball"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792127097.1414425,"platform":"codeforces","problem_id":"2204B","solved_at":1773675108.0,"source":"codeforces-api","title":"Right Maximum"}
 {"account_id":"a74","difficulty":1000,"member_id":"m32","observed_at":1792127097.141351,"platform":"codeforces","problem_id":"2204C","solved_at":1773677317.0,"source":"codeforces-api","title":"Spring"}
+{"account_id":"a74","difficulty":1700,"member_id":"m32","observed_at":1795944414.3104951,"platform":"codeforces","problem_id":"2206J","solved_at":1795944141.0,"source":"codeforces-api","title":"Worldwide Playlist"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792127097.1464586,"platform":"codeforces","problem_id":"2207A","solved_at":1772981551.0,"source":"codeforces-api","title":"1-1"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792127097.1430244,"platform":"codeforces","problem_id":"2208A","solved_at":1773501706.0,"source":"codeforces-api","title":"Bingo Candies"}
 {"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1792127097.1388435,"platform":"codeforces","problem_id":"2209A","solved_at":1774147699.0,"source":"codeforces-api","title":"Flip Flops"}
