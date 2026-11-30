@@ -10021,6 +10021,7 @@
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1792127097.1268086,"platform":"codeforces","problem_id":"106725H","solved_at":1791455031.0,"source":"codeforces-api","title":"Hidden Permutation"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1792127097.1268203,"platform":"codeforces","problem_id":"106725I","solved_at":1791446928.0,"source":"codeforces-api","title":"Integer Triple"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1792127097.1268303,"platform":"codeforces","problem_id":"106725N","solved_at":1791446218.0,"source":"codeforces-api","title":"New CCPC Rule"}
+{"account_id":"a74","difficulty":1800,"member_id":"m32","observed_at":1796040384.7729044,"platform":"codeforces","problem_id":"1076D","solved_at":1796040063.0,"source":"codeforces-api","title":"Edge Deletion"}
 {"account_id":"a74","difficulty":1500,"member_id":"m32","observed_at":1793424646.033139,"platform":"codeforces","problem_id":"1106D","solved_at":1793424480.0,"source":"codeforces-api","title":"Lunar New Year and a Wander"}
 {"account_id":"a74","difficulty":1600,"member_id":"m32","observed_at":1795833735.2577004,"platform":"codeforces","problem_id":"1109A","solved_at":1795833449.0,"source":"codeforces-api","title":"Sasha and a Bit of Relax"}
 {"account_id":"a74","difficulty":1400,"member_id":"m32","observed_at":1792127097.1526186,"platform":"codeforces","problem_id":"111A","solved_at":1770195356.0,"source":"codeforces-api","title":"Petya and Inequiations"}
@@ -21611,6 +21612,7 @@
 {"account_id":"a172","difficulty":800,"member_id":"m57","observed_at":1792156008.1749856,"platform":"codeforces","problem_id":"1985A","solved_at":1727152355.0,"source":"codeforces-api","title":"Creating Words"}
 {"account_id":"a172","difficulty":800,"member_id":"m57","observed_at":1792156008.1748228,"platform":"codeforces","problem_id":"1985B","solved_at":1727152621.0,"source":"codeforces-api","title":"Maximum Multiple Sum"}
 {"account_id":"a172","difficulty":800,"member_id":"m57","observed_at":1792156008.1750066,"platform":"codeforces","problem_id":"1999A","solved_at":1727152001.0,"source":"codeforces-api","title":"A+B Again?"}
+{"account_id":"a172","difficulty":2100,"member_id":"m57","observed_at":1796040717.3207946,"platform":"codeforces","problem_id":"1C","solved_at":1796040503.0,"source":"codeforces-api","title":"Ancient Berland Circus"}
 {"account_id":"a172","difficulty":800,"member_id":"m57","observed_at":1792156008.1750789,"platform":"codeforces","problem_id":"2008A","solved_at":1725423962.0,"source":"codeforces-api","title":"Sakurako's Exam"}
 {"account_id":"a172","difficulty":800,"member_id":"m57","observed_at":1792156008.1750388,"platform":"codeforces","problem_id":"2008B","solved_at":1725425527.0,"source":"codeforces-api","title":"Square or Not"}
 {"account_id":"a172","difficulty":800,"member_id":"m57","observed_at":1792156008.175023,"platform":"codeforces","problem_id":"2008C","solved_at":1725426012.0,"source":"codeforces-api","title":"Longest Good Array"}
