@@ -3305,6 +3305,7 @@
 {"difficulty":2000,"platform":"codeforces","points":null,"problem_id":"2195F","tags":["dp","graphs","greedy","math","sortings"],"title":"Parabola Independence"}
 {"difficulty":2300,"platform":"codeforces","points":null,"problem_id":"2195G","tags":["binary search","data structures","dp","graphs","trees"],"title":"Idiot First Search and Queries"}
 {"difficulty":1200,"platform":"codeforces","points":500.0,"problem_id":"2196A","tags":["games","math"],"title":"Game with a Fraction"}
+{"difficulty":1600,"platform":"codeforces","points":750.0,"problem_id":"2196B","tags":["brute force","math","two pointers"],"title":"Another Problem about Beautiful Pairs"}
 {"difficulty":2500,"platform":"codeforces","points":2250.0,"problem_id":"2196D","tags":["data structures","dp","expression parsing","flows","greedy","strings"],"title":"Double Bracket Sequence"}
 {"difficulty":800,"platform":"codeforces","points":500.0,"problem_id":"2197A","tags":["binary search","brute force","expression parsing","math","schedules"],"title":"Friendly Numbers"}
 {"difficulty":1100,"platform":"codeforces","points":1000.0,"problem_id":"2197B","tags":["implementation","schedules","sortings","two pointers"],"title":"Array and Permutation"}
