@@ -5,6 +5,7 @@
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100357K","tags":[],"title":"Parse Tree"}
 {"difficulty":2300,"platform":"codeforces","points":2000.0,"problem_id":"1004D","tags":["brute force","constructive algorithms","implementation"],"title":"Sonya and Matrix"}
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1005C","tags":["brute force","greedy","implementation"],"title":"Summarize to the Power of Two"}
+{"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1005F","tags":["brute force","dfs and similar","graphs","shortest paths"],"title":"Berland and the Shortest Paths"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100651B","tags":[],"title":"Anti-prime Sequences"}
 {"difficulty":3200,"platform":"codeforces","points":2250.0,"problem_id":"1007D","tags":["2-sat","data structures","trees"],"title":"Ants"}
 {"difficulty":3400,"platform":"codeforces","points":2500.0,"problem_id":"1007E","tags":["dp"],"title":"Mini Metro"}
