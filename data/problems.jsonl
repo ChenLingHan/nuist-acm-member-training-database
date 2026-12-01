@@ -1248,6 +1248,7 @@
 {"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"1613B","tags":["greedy","implementation","sortings"],"title":"Absent Remainder"}
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1613C","tags":["binary search"],"title":"Poisoned Dagger"}
 {"difficulty":1900,"platform":"codeforces","points":null,"problem_id":"1613D","tags":["dp","math"],"title":"MEX Sequences"}
+{"difficulty":2000,"platform":"codeforces","points":null,"problem_id":"1613E","tags":["dfs and similar","graphs"],"title":"Crazy Robot"}
 {"difficulty":2800,"platform":"codeforces","points":3000.0,"problem_id":"1615F","tags":["combinatorics","dp","math"],"title":"LEGOndary Grandmaster"}
 {"difficulty":3000,"platform":"codeforces","points":4000.0,"problem_id":"1615H","tags":["binary search","constructive algorithms","data structures","divide and conquer","flows","graphs","shortest paths"],"title":"Reindeer Games"}
 {"difficulty":1500,"platform":"codeforces","points":1500.0,"problem_id":"1616C","tags":["brute force","geometry","implementation","math"],"title":"Representative Edges"}
