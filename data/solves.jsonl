@@ -2112,6 +2112,7 @@
 {"account_id":"a21","difficulty":1300,"member_id":"m9","observed_at":1795920907.6133544,"platform":"codeforces","problem_id":"2275D","solved_at":1795920355.0,"source":"codeforces-api","title":"Precision Alignment"}
 {"account_id":"a21","difficulty":1900,"member_id":"m9","observed_at":1795253048.6010134,"platform":"codeforces","problem_id":"2275G","solved_at":1795252627.0,"source":"codeforces-api","title":"Copper Squander"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1796134711.3841546,"platform":"codeforces","problem_id":"2278A","solved_at":1796134699.0,"source":"codeforces-api","title":"Fraction and Six"}
+{"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1796135324.707728,"platform":"codeforces","problem_id":"2278B","solved_at":1796135160.0,"source":"codeforces-api","title":"Stakes and Shapes"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1794920444.047117,"platform":"codeforces","problem_id":"2280A","solved_at":1794063404.0,"source":"codeforces-api","title":"Are They the Same?"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1794920444.0470948,"platform":"codeforces","problem_id":"2280B","solved_at":1794065513.0,"source":"codeforces-api","title":"Secret String Patterns"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1794920444.0470722,"platform":"codeforces","problem_id":"2280C","solved_at":1794126181.0,"source":"codeforces-api","title":"Reverse and Double"}
@@ -8388,6 +8389,7 @@
 {"account_id":"a51","difficulty":1100,"member_id":"m21","observed_at":1792127076.041125,"platform":"codeforces","problem_id":"2173B","solved_at":1791814289.0,"source":"codeforces-api","title":"Niko's Tactical Cards"}
 {"account_id":"a51","difficulty":1200,"member_id":"m21","observed_at":1792127076.0410783,"platform":"codeforces","problem_id":"2178C","solved_at":1791868160.0,"source":"codeforces-api","title":"First or Second"}
 {"account_id":"a51","difficulty":1100,"member_id":"m21","observed_at":1792127076.0411046,"platform":"codeforces","problem_id":"2179C","solved_at":1791816969.0,"source":"codeforces-api","title":"Blackslex and Number Theory"}
+{"account_id":"a51","difficulty":1600,"member_id":"m21","observed_at":1796135805.1646073,"platform":"codeforces","problem_id":"2182D","solved_at":1796135692.0,"source":"codeforces-api","title":"Christmas Tree Decoration"}
 {"account_id":"a51","difficulty":1100,"member_id":"m21","observed_at":1792127076.0412073,"platform":"codeforces","problem_id":"2184B","solved_at":1791464929.0,"source":"codeforces-api","title":"Hourglass"}
 {"account_id":"a51","difficulty":1100,"member_id":"m21","observed_at":1792127076.0412323,"platform":"codeforces","problem_id":"2184C","solved_at":1791462391.0,"source":"codeforces-api","title":"Huge Pile"}
 {"account_id":"a51","difficulty":1100,"member_id":"m21","observed_at":1792127076.041311,"platform":"codeforces","problem_id":"2185D","solved_at":1791271063.0,"source":"codeforces-api","title":"OutOfMemoryError"}
