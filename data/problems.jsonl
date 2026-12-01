@@ -828,6 +828,7 @@
 {"difficulty":1900,"platform":"codeforces","points":null,"problem_id":"1311F","tags":["data structures","divide and conquer","implementation","sortings"],"title":"Moving Points"}
 {"difficulty":1700,"platform":"codeforces","points":null,"problem_id":"1312D","tags":["combinatorics","math"],"title":"Count the Arrays"}
 {"difficulty":2600,"platform":"codeforces","points":null,"problem_id":"1312G","tags":["data structures","dfs and similar","dp"],"title":"Autocompletion"}
+{"difficulty":1500,"platform":"codeforces","points":1000.0,"problem_id":"1313C1","tags":["brute force","data structures","dp","greedy"],"title":"Skyscrapers (easy version)"}
 {"difficulty":1900,"platform":"codeforces","points":1000.0,"problem_id":"1313C2","tags":["data structures","dp","greedy"],"title":"Skyscrapers (hard version)"}
 {"difficulty":2500,"platform":"codeforces","points":2000.0,"problem_id":"1313D","tags":["bitmasks","dp","implementation"],"title":"Happy New Year"}
 {"difficulty":2000,"platform":"codeforces","points":1750.0,"problem_id":"1316D","tags":["constructive algorithms","dfs and similar","graphs","implementation"],"title":"Nash Matrix"}
@@ -4000,6 +4001,7 @@
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"600B","tags":["binary search","data structures","sortings","two pointers"],"title":"Queries about less or equal elements"}
 {"difficulty":2300,"platform":"codeforces","points":null,"problem_id":"600E","tags":["data structures","dfs and similar","dsu","trees"],"title":"Lomsat gelral"}
 {"difficulty":1600,"platform":"codeforces","points":500.0,"problem_id":"601A","tags":["graphs","shortest paths"],"title":"The Two Routes"}
+{"difficulty":2400,"platform":"codeforces","points":2000.0,"problem_id":"601D","tags":["data structures","dfs and similar","dsu","hashing","strings","trees"],"title":"Acyclic Organic Compounds"}
 {"difficulty":2200,"platform":"codeforces","points":1500.0,"problem_id":"603C","tags":["games","math"],"title":"Lieges of Legendre"}
 {"difficulty":2700,"platform":"codeforces","points":2500.0,"problem_id":"605E","tags":["probabilities","shortest paths"],"title":"Intergalaxy Trips"}
 {"difficulty":1600,"platform":"codeforces","points":500.0,"problem_id":"607A","tags":["binary search","dp"],"title":"Chain Reaction"}
