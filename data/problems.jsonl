@@ -730,6 +730,7 @@
 {"difficulty":1700,"platform":"codeforces","points":null,"problem_id":"1203D2","tags":["binary search","greedy","implementation","two pointers"],"title":"Remove the Substring (hard version)"}
 {"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"1203E","tags":["greedy","sortings"],"title":"Boxers"}
 {"difficulty":1700,"platform":"codeforces","points":1250.0,"problem_id":"1204C","tags":["dp","graphs","greedy","shortest paths"],"title":"Anna, Svyatoslav and Maps"}
+{"difficulty":2100,"platform":"codeforces","points":750.0,"problem_id":"1204D2","tags":["data structures","greedy","math","strings"],"title":"Kirk and a Binary String (hard version)"}
 {"difficulty":2700,"platform":"codeforces","points":2000.0,"problem_id":"1205D","tags":["constructive algorithms","trees"],"title":"Almost All"}
 {"difficulty":1900,"platform":"codeforces","points":null,"problem_id":"1207E","tags":["bitmasks","interactive","math"],"title":"XOR Guessing"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1207F","tags":["brute force","data structures","implementation"],"title":"Remainder Problem"}
