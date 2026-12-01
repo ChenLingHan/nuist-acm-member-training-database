@@ -958,6 +958,7 @@
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1399C","tags":["brute force","greedy","two pointers"],"title":"Boats Competition"}
 {"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"1399D","tags":["constructive algorithms","data structures","greedy","implementation"],"title":"Binary String To Subsequences"}
 {"difficulty":2200,"platform":"codeforces","points":null,"problem_id":"13C","tags":["dp","sortings"],"title":"Sequence"}
+{"difficulty":2600,"platform":"codeforces","points":null,"problem_id":"13D","tags":["dp","geometry"],"title":"Triangles"}
 {"difficulty":2700,"platform":"codeforces","points":null,"problem_id":"13E","tags":["data structures","dsu"],"title":"Holes"}
 {"difficulty":2200,"platform":"codeforces","points":null,"problem_id":"1400E","tags":["data structures","divide and conquer","dp","greedy"],"title":"Clear the Multiset"}
 {"difficulty":2800,"platform":"codeforces","points":null,"problem_id":"1400F","tags":["brute force","dfs and similar","dp","string suffix structures","strings"],"title":"x-prime Substrings"}

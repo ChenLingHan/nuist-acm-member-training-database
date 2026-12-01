@@ -4396,6 +4396,7 @@
 {"accepted_at":1795829046.0,"account_id":"a27","difficulty":1600,"observed_at":1795833222.171504,"problem_id":"1109A","submission_id":"400142790","title":"Sasha and a Bit of Relax"}
 {"accepted_at":1795829249.0,"account_id":"a27","difficulty":1100,"observed_at":1795833222.171386,"problem_id":"313B","submission_id":"400142852","title":"Ilya and Queries"}
 {"accepted_at":1795833170.0,"account_id":"a27","difficulty":1500,"observed_at":1795833831.3511097,"problem_id":"276C","submission_id":"400144368","title":"Little Girl and Maximum Sum"}
+{"accepted_at":1796129059.0,"account_id":"a27","difficulty":null,"observed_at":1796129607.7817342,"problem_id":"2280D","submission_id":"400517415","title":"Balanced Subsets"}
 {"accepted_at":1597027173.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.722917,"problem_id":"P5660","submission_id":"36717794","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027237.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7227473,"problem_id":"P5660","submission_id":"36717880","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027971.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7217312,"problem_id":"P5015","submission_id":"36718946","title":"[NOIP 2018 普及组] 标题统计"}
@@ -26824,6 +26825,7 @@
 {"accepted_at":1795845155.0,"account_id":"a172","difficulty":1500,"observed_at":1795845675.359585,"problem_id":"276C","submission_id":"400160790","title":"Little Girl and Maximum Sum"}
 {"accepted_at":1796040503.0,"account_id":"a172","difficulty":2100,"observed_at":1796040717.3278594,"problem_id":"1C","submission_id":"400408427","title":"Ancient Berland Circus"}
 {"accepted_at":1796105458.0,"account_id":"a172","difficulty":2100,"observed_at":1796106003.2664685,"problem_id":"630P","submission_id":"400479682","title":"Area of a Star"}
+{"accepted_at":1796128620.0,"account_id":"a172","difficulty":2600,"observed_at":1796129201.6927135,"problem_id":"13D","submission_id":"400516571","title":"Triangles"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}

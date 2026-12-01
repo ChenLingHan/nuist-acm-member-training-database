@@ -3280,6 +3280,7 @@
 {"account_id":"a27","difficulty":1500,"member_id":"m11","observed_at":1792082819.1125195,"platform":"codeforces","problem_id":"2269D","solved_at":1790441005.0,"source":"codeforces-api","title":"What a SauSaGe! It's All Meat"}
 {"account_id":"a27","difficulty":1400,"member_id":"m11","observed_at":1795094469.4714267,"platform":"codeforces","problem_id":"2276D","solved_at":1795094405.0,"source":"codeforces-api","title":"Caveman"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795701417.5377572,"platform":"codeforces","problem_id":"2280C","solved_at":1795700987.0,"source":"codeforces-api","title":"Reverse and Double"}
+{"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796129607.7816343,"platform":"codeforces","problem_id":"2280D","solved_at":1796129059.0,"source":"codeforces-api","title":"Balanced Subsets"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795244660.6069434,"platform":"codeforces","problem_id":"2284A1","solved_at":1795244265.0,"source":"codeforces-api","title":"15K4JR3B (Easy Version)"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795249531.2137163,"platform":"codeforces","problem_id":"2284A2","solved_at":1795249047.0,"source":"codeforces-api","title":"15K4JR3B (Hard Version)"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795251357.7791643,"platform":"codeforces","problem_id":"2284B","solved_at":1795250807.0,"source":"codeforces-api","title":"Introduction to the Niche Internet"}
@@ -21616,6 +21617,7 @@
 {"account_id":"a171","difficulty":null,"member_id":"m76","observed_at":1794920517.8705752,"platform":"codeforces","problem_id":"2290B","solved_at":1794497824.0,"source":"codeforces-api","title":"Stubborn Pen"}
 {"account_id":"a171","difficulty":1100,"member_id":"m76","observed_at":1795852343.0020103,"platform":"codeforces","problem_id":"313B","solved_at":1795852282.0,"source":"codeforces-api","title":"Ilya and Queries"}
 {"account_id":"a172","difficulty":1600,"member_id":"m57","observed_at":1795843241.1652641,"platform":"codeforces","problem_id":"1109A","solved_at":1795843132.0,"source":"codeforces-api","title":"Sasha and a Bit of Relax"}
+{"account_id":"a172","difficulty":2600,"member_id":"m57","observed_at":1796129201.6926284,"platform":"codeforces","problem_id":"13D","solved_at":1796128620.0,"source":"codeforces-api","title":"Triangles"}
 {"account_id":"a172","difficulty":1600,"member_id":"m57","observed_at":1794920524.8256717,"platform":"codeforces","problem_id":"1526C2","solved_at":1794018463.0,"source":"codeforces-api","title":"Potions (Hard Version)"}
 {"account_id":"a172","difficulty":1600,"member_id":"m57","observed_at":1794920524.8253863,"platform":"codeforces","problem_id":"1707A","solved_at":1794626893.0,"source":"codeforces-api","title":"Doremy's IQ"}
 {"account_id":"a172","difficulty":1600,"member_id":"m57","observed_at":1792156008.1752095,"platform":"codeforces","problem_id":"171G","solved_at":1715694155.0,"source":"codeforces-api","title":"Mysterious numbers - 2"}
