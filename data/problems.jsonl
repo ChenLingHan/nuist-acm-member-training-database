@@ -3762,10 +3762,10 @@
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2290G1","tags":["binary search","brute force","math"],"title":"Lakeside Trail (Easy Version)"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2290G2","tags":["binary search","dp","greedy","math"],"title":"Lakeside Trail (Hard Version)"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2290H","tags":["binary search","dfs and similar","greedy","trees"],"title":"Extra Road"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292A","tags":[],"title":"Picnic for Two"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292B","tags":[],"title":"Grapefruit Juice"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292C","tags":[],"title":"Finding Shapes in the Clouds"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292D","tags":[],"title":"Unexpected Precipitation"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292A","tags":["implementation","math"],"title":"Picnic for Two"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292B","tags":["greedy","sortings"],"title":"Grapefruit Juice"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292C","tags":["constructive algorithms","greedy","strings"],"title":"Finding Shapes in the Clouds"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292D","tags":["dp","games"],"title":"Unexpected Precipitation"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292E","tags":["binary search","bitmasks","greedy","math"],"title":"Blush"}
 {"difficulty":1700,"platform":"codeforces","points":500.0,"problem_id":"229B","tags":["binary search","data structures","graphs","shortest paths"],"title":"Planets"}
 {"difficulty":1900,"platform":"codeforces","points":1000.0,"problem_id":"229C","tags":["combinatorics","graphs","math"],"title":"Triangles"}
