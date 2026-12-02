@@ -13471,6 +13471,7 @@
 {"accepted_at":1796185377.0,"account_id":"a79","difficulty":1500,"observed_at":1796185866.9787526,"problem_id":"1490F","submission_id":"400579812","title":"Equalize the Array"}
 {"accepted_at":1796191993.0,"account_id":"a79","difficulty":1800,"observed_at":1796192601.3610716,"problem_id":"847C","submission_id":"400589192","title":"Sum of Nestings"}
 {"accepted_at":1796200809.0,"account_id":"a79","difficulty":2100,"observed_at":1796201165.0134618,"problem_id":"1027E","submission_id":"400603186","title":"Inverse Coloring"}
+{"accepted_at":1796205377.0,"account_id":"a79","difficulty":2500,"observed_at":1796205453.8434007,"problem_id":"1528D","submission_id":"400610421","title":"It's a bird! No, it's a plane! No, it's AaParsa!"}
 {"accepted_at":1724936405.0,"account_id":"a80","difficulty":1,"observed_at":1792160177.3481815,"problem_id":"P1000","submission_id":"175295959","title":"超级玛丽游戏"}
 {"accepted_at":1724936613.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.153667,"problem_id":"B2002","submission_id":"175296522","title":"Hello,World!"}
 {"accepted_at":1724936745.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.1536179,"problem_id":"P1001","submission_id":"175296904","title":"A+B Problem"}
@@ -23329,6 +23330,8 @@
 {"accepted_at":1795942505.0,"account_id":"a150","difficulty":2500,"observed_at":1795943127.5781,"problem_id":"1612G","submission_id":"400294601","title":"Max Sum Array"}
 {"accepted_at":1796187160.0,"account_id":"a150","difficulty":1500,"observed_at":1796187394.5595884,"problem_id":"1490F","submission_id":"400581787","title":"Equalize the Array"}
 {"accepted_at":1796191877.0,"account_id":"a150","difficulty":1800,"observed_at":1796192315.985356,"problem_id":"847C","submission_id":"400589021","title":"Sum of Nestings"}
+{"accepted_at":1796205221.0,"account_id":"a150","difficulty":2100,"observed_at":1796205752.0349495,"problem_id":"1027E","submission_id":"400610183","title":"Inverse Coloring"}
+{"accepted_at":1796205304.0,"account_id":"a150","difficulty":2100,"observed_at":1796205752.0348384,"problem_id":"1027E","submission_id":"400610312","title":"Inverse Coloring"}
 {"accepted_at":1640331112.0,"account_id":"a151","difficulty":5,"observed_at":1792156836.1432106,"problem_id":"P1074","submission_id":"65657307","title":"[NOIP 2009 提高组] 靶形数独"}
 {"accepted_at":1642322056.0,"account_id":"a151","difficulty":4,"observed_at":1792156836.143155,"problem_id":"P6909","submission_id":"66901814","title":"[ICPC 2015 WF] Keyboarding"}
 {"accepted_at":1643172270.0,"account_id":"a151","difficulty":4,"observed_at":1792156835.1336248,"problem_id":"P4667","submission_id":"67990253","title":"[BalticOI 2011] Switch the Lamp On (Day1)"}
