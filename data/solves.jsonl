@@ -897,6 +897,7 @@
 {"account_id":"a8","difficulty":1700,"member_id":"m4","observed_at":1792073909.8305016,"platform":"codeforces","problem_id":"1468D","solved_at":1789625317.0,"source":"codeforces-api","title":"Firecrackers"}
 {"account_id":"a8","difficulty":1000,"member_id":"m4","observed_at":1792073909.8327677,"platform":"codeforces","problem_id":"1485A","solved_at":1769235201.0,"source":"codeforces-api","title":"Add and Divide"}
 {"account_id":"a8","difficulty":1900,"member_id":"m4","observed_at":1792073909.8299117,"platform":"codeforces","problem_id":"148E","solved_at":1791124212.0,"source":"codeforces-api","title":"Porcelain"}
+{"account_id":"a8","difficulty":1500,"member_id":"m4","observed_at":1796191628.138969,"platform":"codeforces","problem_id":"1490F","solved_at":1796191320.0,"source":"codeforces-api","title":"Equalize the Array"}
 {"account_id":"a8","difficulty":2500,"member_id":"m4","observed_at":1792073909.8299985,"platform":"codeforces","problem_id":"1497E2","solved_at":1790866045.0,"source":"codeforces-api","title":"Square-Free Division (hard version)"}
 {"account_id":"a8","difficulty":1400,"member_id":"m4","observed_at":1792073909.8298628,"platform":"codeforces","problem_id":"1548A","solved_at":1791357750.0,"source":"codeforces-api","title":"Web of Lies"}
 {"account_id":"a8","difficulty":1600,"member_id":"m4","observed_at":1792073909.829508,"platform":"codeforces","problem_id":"154B","solved_at":1792047259.0,"source":"codeforces-api","title":"Colliders"}
@@ -18481,6 +18482,7 @@
 {"account_id":"a150","difficulty":2200,"member_id":"m66","observed_at":1792148545.1172764,"platform":"codeforces","problem_id":"7D","solved_at":1792134576.0,"source":"codeforces-api","title":"Palindrome Degree"}
 {"account_id":"a150","difficulty":1000,"member_id":"m66","observed_at":1792148545.1193757,"platform":"codeforces","problem_id":"805B","solved_at":1789900888.0,"source":"codeforces-api","title":"3-palindrome"}
 {"account_id":"a150","difficulty":1800,"member_id":"m66","observed_at":1792148545.1175082,"platform":"codeforces","problem_id":"827B","solved_at":1792046096.0,"source":"codeforces-api","title":"High Load"}
+{"account_id":"a150","difficulty":1800,"member_id":"m66","observed_at":1796192315.9852414,"platform":"codeforces","problem_id":"847C","solved_at":1796191877.0,"source":"codeforces-api","title":"Sum of Nestings"}
 {"account_id":"a150","difficulty":1500,"member_id":"m66","observed_at":1792148545.1176674,"platform":"codeforces","problem_id":"864D","solved_at":1791955783.0,"source":"codeforces-api","title":"Make a Permutation!"}
 {"account_id":"a150","difficulty":1500,"member_id":"m66","observed_at":1792148545.1188867,"platform":"codeforces","problem_id":"884C","solved_at":1790432469.0,"source":"codeforces-api","title":"Bertown Subway"}
 {"account_id":"a150","difficulty":1900,"member_id":"m66","observed_at":1792148545.1193213,"platform":"codeforces","problem_id":"893D","solved_at":1789906216.0,"source":"codeforces-api","title":"Credit Card"}

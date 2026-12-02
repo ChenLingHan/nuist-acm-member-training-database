@@ -4140,6 +4140,7 @@
 {"difficulty":2000,"platform":"codeforces","points":1500.0,"problem_id":"842C","tags":["dfs and similar","graphs","math","number theory","trees"],"title":"Ilya And The Tree"}
 {"difficulty":1400,"platform":"codeforces","points":500.0,"problem_id":"843A","tags":["dfs and similar","dsu","implementation","math","sortings"],"title":"Sorting by Subsequences"}
 {"difficulty":2300,"platform":"codeforces","points":null,"problem_id":"845G","tags":["dfs and similar","graphs","math"],"title":"Shortest Path Problem?"}
+{"difficulty":1800,"platform":"codeforces","points":null,"problem_id":"847C","tags":["constructive algorithms"],"title":"Sum of Nestings"}
 {"difficulty":2900,"platform":"codeforces","points":1750.0,"problem_id":"848D","tags":["combinatorics","dp","flows","graphs"],"title":"Shake It!"}
 {"difficulty":2000,"platform":"codeforces","points":null,"problem_id":"852B","tags":["dp","matrices"],"title":"Neural Network country"}
 {"difficulty":2200,"platform":"codeforces","points":2500.0,"problem_id":"855E","tags":["bitmasks","dp"],"title":"Salazar Slytherin's Locket"}
