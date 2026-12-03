@@ -11677,6 +11677,7 @@
 {"accepted_at":1790672331.0,"account_id":"a61","difficulty":null,"observed_at":1792126995.8080742,"problem_id":"9568","submission_id":"3059028","title":"Left Shifting 3"}
 {"accepted_at":1796170660.0,"account_id":"a61","difficulty":null,"observed_at":1796170931.9462464,"problem_id":"7879","submission_id":"3580907","title":"Colorful Balloons"}
 {"accepted_at":1796213446.0,"account_id":"a61","difficulty":null,"observed_at":1796213864.5226402,"problem_id":"7878","submission_id":"3585071","title":"Matrix Distances"}
+{"accepted_at":1796293236.0,"account_id":"a61","difficulty":null,"observed_at":1796293757.2745848,"problem_id":"7883","submission_id":"3590170","title":"Takeout Delivering"}
 {"accepted_at":1773410227.0,"account_id":"a62","difficulty":800,"observed_at":1792127084.1064503,"problem_id":"2185A","submission_id":"366505673","title":"Perfect Root"}
 {"accepted_at":1774194972.0,"account_id":"a62","difficulty":800,"observed_at":1792127084.106397,"problem_id":"4A","submission_id":"367804613","title":"Watermelon"}
 {"accepted_at":1774196004.0,"account_id":"a62","difficulty":800,"observed_at":1792127084.1063416,"problem_id":"71A","submission_id":"367806122","title":"Way Too Long Words"}
@@ -13484,6 +13485,8 @@
 {"accepted_at":1796200809.0,"account_id":"a79","difficulty":2100,"observed_at":1796201165.0134618,"problem_id":"1027E","submission_id":"400603186","title":"Inverse Coloring"}
 {"accepted_at":1796205377.0,"account_id":"a79","difficulty":2500,"observed_at":1796205453.8434007,"problem_id":"1528D","submission_id":"400610421","title":"It's a bird! No, it's a plane! No, it's AaParsa!"}
 {"accepted_at":1796281027.0,"account_id":"a79","difficulty":1600,"observed_at":1796281412.116241,"problem_id":"68B","submission_id":"400697205","title":"Energy exchange"}
+{"accepted_at":1796293139.0,"account_id":"a79","difficulty":1900,"observed_at":1796293785.0328507,"problem_id":"1197D","submission_id":"400712516","title":"Yet Another Subarray Problem"}
+{"accepted_at":1796293245.0,"account_id":"a79","difficulty":1900,"observed_at":1796293785.0327365,"problem_id":"1197D","submission_id":"400712674","title":"Yet Another Subarray Problem"}
 {"accepted_at":1724936405.0,"account_id":"a80","difficulty":1,"observed_at":1792160177.3481815,"problem_id":"P1000","submission_id":"175295959","title":"超级玛丽游戏"}
 {"accepted_at":1724936613.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.153667,"problem_id":"B2002","submission_id":"175296522","title":"Hello,World!"}
 {"accepted_at":1724936745.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.1536179,"problem_id":"P1001","submission_id":"175296904","title":"A+B Problem"}

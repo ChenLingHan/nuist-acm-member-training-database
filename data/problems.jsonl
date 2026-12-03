@@ -719,6 +719,7 @@
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1196A","tags":["brute force","constructive algorithms","math"],"title":"Three Piles of Candies"}
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1196B","tags":["constructive algorithms","math"],"title":"Odd Sum Segments"}
 {"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"1196C","tags":["implementation"],"title":"Robot Breakout"}
+{"difficulty":1900,"platform":"codeforces","points":null,"problem_id":"1197D","tags":["dp","greedy","math"],"title":"Yet Another Subarray Problem"}
 {"difficulty":800,"platform":"codeforces","points":500.0,"problem_id":"119A","tags":["implementation"],"title":"Epic Game"}
 {"difficulty":900,"platform":"codeforces","points":null,"problem_id":"11A","tags":["constructive algorithms","implementation","math"],"title":"Increasing Sequence"}
 {"difficulty":2200,"platform":"codeforces","points":null,"problem_id":"11D","tags":["bitmasks","dp","graphs"],"title":"A Simple Task"}
