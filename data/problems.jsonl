@@ -5,6 +5,7 @@
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100357K","tags":[],"title":"Parse Tree"}
 {"difficulty":2300,"platform":"codeforces","points":2000.0,"problem_id":"1004D","tags":["brute force","constructive algorithms","implementation"],"title":"Sonya and Matrix"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1005A","tags":["implementation"],"title":"Tanya and Stairways"}
+{"difficulty":900,"platform":"codeforces","points":null,"problem_id":"1005B","tags":["brute force","implementation","strings"],"title":"Delete from the Left"}
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1005C","tags":["brute force","greedy","implementation"],"title":"Summarize to the Power of Two"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1005F","tags":["brute force","dfs and similar","graphs","shortest paths"],"title":"Berland and the Shortest Paths"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100651B","tags":[],"title":"Anti-prime Sequences"}
@@ -684,6 +685,7 @@
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1165C","tags":["greedy"],"title":"Good String"}
 {"difficulty":1600,"platform":"codeforces","points":null,"problem_id":"1165D","tags":["math","number theory"],"title":"Almost All Divisors"}
 {"difficulty":1600,"platform":"codeforces","points":null,"problem_id":"1165E","tags":["greedy","math","sortings"],"title":"Two Arrays and Sum of Functions"}
+{"difficulty":2000,"platform":"codeforces","points":null,"problem_id":"1165F1","tags":["binary search","greedy"],"title":"Microtransactions (easy version)"}
 {"difficulty":1400,"platform":"codeforces","points":null,"problem_id":"1167B","tags":["brute force","divide and conquer","interactive","math"],"title":"Lost Numbers"}
 {"difficulty":1400,"platform":"codeforces","points":null,"problem_id":"1167C","tags":["dfs and similar","dsu","graphs"],"title":"News Distribution"}
 {"difficulty":1900,"platform":"codeforces","points":1000.0,"problem_id":"1168B","tags":["brute force","two pointers"],"title":"Good Triple"}
