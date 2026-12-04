@@ -3979,6 +3979,8 @@
 {"difficulty":3100,"platform":"codeforces","points":3000.0,"problem_id":"538G","tags":["constructive algorithms","math","sortings"],"title":"Berserk Robot "}
 {"difficulty":2300,"platform":"codeforces","points":1750.0,"problem_id":"543D","tags":["dp","trees"],"title":"Road Improvement"}
 {"difficulty":1400,"platform":"codeforces","points":1000.0,"problem_id":"544B","tags":["constructive algorithms","implementation"],"title":"Sea and Islands"}
+{"difficulty":900,"platform":"codeforces","points":500.0,"problem_id":"545A","tags":["implementation"],"title":"Toy Cars"}
+{"difficulty":1100,"platform":"codeforces","points":1000.0,"problem_id":"545B","tags":["greedy"],"title":"Equidistant String"}
 {"difficulty":1500,"platform":"codeforces","points":1750.0,"problem_id":"545C","tags":["dp","greedy"],"title":"Woodcutters"}
 {"difficulty":1300,"platform":"codeforces","points":1750.0,"problem_id":"545D","tags":["greedy","implementation","sortings"],"title":"Queue"}
 {"difficulty":2000,"platform":"codeforces","points":2500.0,"problem_id":"545E","tags":["graphs","greedy","shortest paths"],"title":"Paths and Trees"}
