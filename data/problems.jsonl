@@ -614,6 +614,7 @@
 {"difficulty":2300,"platform":"codeforces","points":null,"problem_id":"1073E","tags":["bitmasks","combinatorics","dp","math"],"title":"Segment Sum"}
 {"difficulty":2500,"platform":"codeforces","points":null,"problem_id":"1073F","tags":["dfs and similar","dp","greedy","trees"],"title":"Choosing Two Paths"}
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1076A","tags":["greedy","strings"],"title":"Minimizing the String"}
+{"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1076B","tags":["implementation","math","number theory"],"title":"Divisor Subtraction"}
 {"difficulty":1800,"platform":"codeforces","points":null,"problem_id":"1076D","tags":["graphs","greedy","shortest paths"],"title":"Edge Deletion"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1077A","tags":["math"],"title":"Frog Jumping"}
 {"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"1077B","tags":["greedy"],"title":"Disturbed People"}
