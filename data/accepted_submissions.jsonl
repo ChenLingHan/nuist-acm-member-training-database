@@ -1380,6 +1380,7 @@
 {"accepted_at":1796192503.0,"account_id":"a8","difficulty":1600,"observed_at":1796192849.8745904,"problem_id":"372A","submission_id":"400590017","title":"Counting Kangaroos is Fun"}
 {"accepted_at":1796198071.0,"account_id":"a8","difficulty":1800,"observed_at":1796198339.83072,"problem_id":"847C","submission_id":"400598535","title":"Sum of Nestings"}
 {"accepted_at":1796271906.0,"account_id":"a8","difficulty":2100,"observed_at":1796272508.1695056,"problem_id":"1027E","submission_id":"400687668","title":"Inverse Coloring"}
+{"accepted_at":1796368528.0,"account_id":"a8","difficulty":1500,"observed_at":1796369124.6231732,"problem_id":"354A","submission_id":"400804297","title":"Vasya and Robot"}
 {"accepted_at":1757640672.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.153972,"problem_id":"P1000","submission_id":"235068445","title":"超级玛丽游戏"}
 {"accepted_at":1757653588.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.1539457,"problem_id":"P1001","submission_id":"235081572","title":"A+B Problem"}
 {"accepted_at":1757655108.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.153917,"problem_id":"P1035","submission_id":"235083496","title":"[NOIP 2002 普及组] 级数求和"}
@@ -13495,6 +13496,7 @@
 {"accepted_at":1796293245.0,"account_id":"a79","difficulty":1900,"observed_at":1796293785.0327365,"problem_id":"1197D","submission_id":"400712674","title":"Yet Another Subarray Problem"}
 {"accepted_at":1796365806.0,"account_id":"a79","difficulty":1500,"observed_at":1796366381.9416902,"problem_id":"354A","submission_id":"400800822","title":"Vasya and Robot"}
 {"accepted_at":1796367809.0,"account_id":"a79","difficulty":1600,"observed_at":1796368229.3602147,"problem_id":"1520F1","submission_id":"400803314","title":"Guess the K-th Zero (Easy version)"}
+{"accepted_at":1796369341.0,"account_id":"a79","difficulty":1800,"observed_at":1796369446.5188468,"problem_id":"909C","submission_id":"400805414","title":"Python Indentation"}
 {"accepted_at":1724936405.0,"account_id":"a80","difficulty":1,"observed_at":1792160177.3481815,"problem_id":"P1000","submission_id":"175295959","title":"超级玛丽游戏"}
 {"accepted_at":1724936613.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.153667,"problem_id":"B2002","submission_id":"175296522","title":"Hello,World!"}
 {"accepted_at":1724936745.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.1536179,"problem_id":"P1001","submission_id":"175296904","title":"A+B Problem"}
