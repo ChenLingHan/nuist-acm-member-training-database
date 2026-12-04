@@ -8,6 +8,7 @@
 {"difficulty":900,"platform":"codeforces","points":null,"problem_id":"1005B","tags":["brute force","implementation","strings"],"title":"Delete from the Left"}
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1005C","tags":["brute force","greedy","implementation"],"title":"Summarize to the Power of Two"}
 {"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"1005D","tags":["dp","greedy","number theory"],"title":"Polycarp and Div 3"}
+{"difficulty":1800,"platform":"codeforces","points":null,"problem_id":"1005E1","tags":["sortings"],"title":"Median on Segments (Permutations Edition)"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1005F","tags":["brute force","dfs and similar","graphs","shortest paths"],"title":"Berland and the Shortest Paths"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100651B","tags":[],"title":"Anti-prime Sequences"}
 {"difficulty":3200,"platform":"codeforces","points":2250.0,"problem_id":"1007D","tags":["2-sat","data structures","trees"],"title":"Ants"}
