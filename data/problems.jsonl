@@ -7,6 +7,7 @@
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1005A","tags":["implementation"],"title":"Tanya and Stairways"}
 {"difficulty":900,"platform":"codeforces","points":null,"problem_id":"1005B","tags":["brute force","implementation","strings"],"title":"Delete from the Left"}
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1005C","tags":["brute force","greedy","implementation"],"title":"Summarize to the Power of Two"}
+{"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"1005D","tags":["dp","greedy","number theory"],"title":"Polycarp and Div 3"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1005F","tags":["brute force","dfs and similar","graphs","shortest paths"],"title":"Berland and the Shortest Paths"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100651B","tags":[],"title":"Anti-prime Sequences"}
 {"difficulty":3200,"platform":"codeforces","points":2250.0,"problem_id":"1007D","tags":["2-sat","data structures","trees"],"title":"Ants"}
@@ -3972,6 +3973,7 @@
 {"difficulty":2000,"platform":"codeforces","points":750.0,"problem_id":"533B","tags":["dfs and similar","dp","graphs","strings","trees"],"title":"Work Group"}
 {"difficulty":1400,"platform":"codeforces","points":1000.0,"problem_id":"538B","tags":["constructive algorithms","dp","greedy","implementation"],"title":"Quasi Binary"}
 {"difficulty":3100,"platform":"codeforces","points":3000.0,"problem_id":"538G","tags":["constructive algorithms","math","sortings"],"title":"Berserk Robot "}
+{"difficulty":2300,"platform":"codeforces","points":1750.0,"problem_id":"543D","tags":["dp","trees"],"title":"Road Improvement"}
 {"difficulty":1400,"platform":"codeforces","points":1000.0,"problem_id":"544B","tags":["constructive algorithms","implementation"],"title":"Sea and Islands"}
 {"difficulty":1500,"platform":"codeforces","points":1750.0,"problem_id":"545C","tags":["dp","greedy"],"title":"Woodcutters"}
 {"difficulty":1300,"platform":"codeforces","points":1750.0,"problem_id":"545D","tags":["greedy","implementation","sortings"],"title":"Queue"}
