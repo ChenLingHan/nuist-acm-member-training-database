@@ -10976,6 +10976,8 @@
 {"accepted_at":1796387196.0,"account_id":"a55","difficulty":800,"observed_at":1796387225.4869576,"problem_id":"2276A","submission_id":"400831573","title":"Perfect Sandwiches"}
 {"accepted_at":1796389058.0,"account_id":"a55","difficulty":1100,"observed_at":1796389678.1621146,"problem_id":"2274B","submission_id":"400834952","title":"Prefix"}
 {"accepted_at":1796389126.0,"account_id":"a55","difficulty":1100,"observed_at":1796389678.162,"problem_id":"2274B","submission_id":"400835060","title":"Prefix"}
+{"accepted_at":1796390842.0,"account_id":"a55","difficulty":1300,"observed_at":1796390922.719018,"problem_id":"2261D1","submission_id":"400838011","title":"Come Be My Friend, Don't Be So Scared (Easy Version)"}
+{"accepted_at":1796391045.0,"account_id":"a55","difficulty":1300,"observed_at":1796391531.2376502,"problem_id":"2261D1","submission_id":"400838404","title":"Come Be My Friend, Don't Be So Scared (Easy Version)"}
 {"accepted_at":1790816323.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.5350244,"problem_id":"B2002","submission_id":"300116637","title":"Hello,World!"}
 {"accepted_at":1790816739.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.535,"problem_id":"B2025","submission_id":"300117395","title":"输出字符菱形"}
 {"accepted_at":1790817898.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.5349705,"problem_id":"P1000","submission_id":"300120108","title":"超级玛丽游戏"}
@@ -13055,6 +13057,7 @@
 {"accepted_at":1796381260.0,"account_id":"a74","difficulty":1200,"observed_at":1796381575.3233798,"problem_id":"1076A","submission_id":"400821787","title":"Minimizing the String"}
 {"accepted_at":1796382018.0,"account_id":"a74","difficulty":1200,"observed_at":1796382183.320435,"problem_id":"1076B","submission_id":"400822810","title":"Divisor Subtraction"}
 {"accepted_at":1796389908.0,"account_id":"a74","difficulty":900,"observed_at":1796390217.2207263,"problem_id":"545A","submission_id":"400836302","title":"Toy Cars"}
+{"accepted_at":1796390798.0,"account_id":"a74","difficulty":1100,"observed_at":1796390844.5017662,"problem_id":"545B","submission_id":"400837926","title":"Equidistant String"}
 {"accepted_at":1790162814.0,"account_id":"a75","difficulty":1,"observed_at":1792150401.6835334,"problem_id":"P1035","submission_id":"298940917","title":"[NOIP 2002 普及组] 级数求和"}
 {"accepted_at":1790163034.0,"account_id":"a75","difficulty":1,"observed_at":1792150401.6835148,"problem_id":"P1046","submission_id":"298941757","title":"[NOIP 2005 普及组] 陶陶摘苹果"}
 {"accepted_at":1790216330.0,"account_id":"a75","difficulty":2,"observed_at":1792150401.6834967,"problem_id":"B4105","submission_id":"299001311","title":"[CSP-X2024 山东] 消灭怪兽"}
@@ -20598,6 +20601,7 @@
 {"accepted_at":1794063438.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9021032,"problem_id":"2279A","submission_id":"397746187","title":"Reverse and Double"}
 {"accepted_at":1794065778.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9020755,"problem_id":"2279B","submission_id":"397760740","title":"Balanced Subsets"}
 {"accepted_at":1794069844.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9019465,"problem_id":"2279C","submission_id":"397775635","title":"Anti-Productive"}
+{"accepted_at":1796390983.0,"account_id":"a124","difficulty":null,"observed_at":1796391053.3828697,"problem_id":"2292H","submission_id":"400838272","title":"Missed Call"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
