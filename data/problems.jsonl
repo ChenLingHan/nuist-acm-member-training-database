@@ -4,6 +4,7 @@
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100216E","tags":[],"title":"Shortest Path"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100357K","tags":[],"title":"Parse Tree"}
 {"difficulty":2300,"platform":"codeforces","points":2000.0,"problem_id":"1004D","tags":["brute force","constructive algorithms","implementation"],"title":"Sonya and Matrix"}
+{"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1005A","tags":["implementation"],"title":"Tanya and Stairways"}
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1005C","tags":["brute force","greedy","implementation"],"title":"Summarize to the Power of Two"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1005F","tags":["brute force","dfs and similar","graphs","shortest paths"],"title":"Berland and the Shortest Paths"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100651B","tags":[],"title":"Anti-prime Sequences"}
@@ -4183,6 +4184,7 @@
 {"difficulty":1400,"platform":"codeforces","points":1000.0,"problem_id":"907B","tags":["implementation"],"title":"Tic-Tac-Toe"}
 {"difficulty":2800,"platform":"codeforces","points":2750.0,"problem_id":"908G","tags":["dp","math"],"title":"New Year and Original Order"}
 {"difficulty":3100,"platform":"codeforces","points":3500.0,"problem_id":"908H","tags":[],"title":"New Year and Boolean Bridges"}
+{"difficulty":1800,"platform":"codeforces","points":1500.0,"problem_id":"909C","tags":["dp"],"title":"Python Indentation"}
 {"difficulty":1100,"platform":"codeforces","points":1000.0,"problem_id":"90B","tags":["implementation","strings"],"title":"African Crossword"}
 {"difficulty":2400,"platform":"codeforces","points":null,"problem_id":"911F","tags":["constructive algorithms","dfs and similar","graphs","greedy","trees"],"title":"Tree Destruction"}
 {"difficulty":1900,"platform":"codeforces","points":2000.0,"problem_id":"914D","tags":["data structures","number theory"],"title":"Bash and a Tough Math Puzzle"}

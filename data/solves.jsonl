@@ -10009,6 +10009,7 @@
 {"account_id":"a73","difficulty":1600,"member_id":"m31","observed_at":1794920465.3055227,"platform":"codeforces","problem_id":"722C","solved_at":1794016467.0,"source":"codeforces-api","title":"Destroying Array"}
 {"account_id":"a73","difficulty":1900,"member_id":"m31","observed_at":1792812233.472675,"platform":"codeforces","problem_id":"817D","solved_at":1792811855.0,"source":"codeforces-api","title":"Imbalanced Array"}
 {"account_id":"a73","difficulty":1300,"member_id":"m31","observed_at":1794920465.3053932,"platform":"codeforces","problem_id":"982B","solved_at":1794290760.0,"source":"codeforces-api","title":"Bus of Characters"}
+{"account_id":"a74","difficulty":800,"member_id":"m32","observed_at":1796368641.2232673,"platform":"codeforces","problem_id":"1005A","solved_at":1796368242.0,"source":"codeforces-api","title":"Tanya and Stairways"}
 {"account_id":"a74","difficulty":1300,"member_id":"m32","observed_at":1794920747.824567,"platform":"codeforces","problem_id":"1005C","solved_at":1794371877.0,"source":"codeforces-api","title":"Summarize to the Power of Two"}
 {"account_id":"a74","difficulty":2100,"member_id":"m32","observed_at":1796044676.2820163,"platform":"codeforces","problem_id":"1005F","solved_at":1796044467.0,"source":"codeforces-api","title":"Berland and the Shortest Paths"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1792127097.132005,"platform":"codeforces","problem_id":"102392F","solved_at":1777089440.0,"source":"codeforces-api","title":"Game on a Tree"}
@@ -10891,6 +10892,7 @@
 {"account_id":"a79","difficulty":1500,"member_id":"m34","observed_at":1796185866.9786694,"platform":"codeforces","problem_id":"1490F","solved_at":1796185377.0,"source":"codeforces-api","title":"Equalize the Array"}
 {"account_id":"a79","difficulty":1900,"member_id":"m34","observed_at":1792127101.4507873,"platform":"codeforces","problem_id":"1494C","solved_at":1791870039.0,"source":"codeforces-api","title":"1D Sokoban"}
 {"account_id":"a79","difficulty":2500,"member_id":"m34","observed_at":1792127101.451266,"platform":"codeforces","problem_id":"1497E2","solved_at":1790854127.0,"source":"codeforces-api","title":"Square-Free Division (hard version)"}
+{"account_id":"a79","difficulty":1600,"member_id":"m34","observed_at":1796368229.3601213,"platform":"codeforces","problem_id":"1520F1","solved_at":1796367809.0,"source":"codeforces-api","title":"Guess the K-th Zero (Easy version)"}
 {"account_id":"a79","difficulty":2500,"member_id":"m34","observed_at":1796205453.843318,"platform":"codeforces","problem_id":"1528D","solved_at":1796205377.0,"source":"codeforces-api","title":"It's a bird! No, it's a plane! No, it's AaParsa!"}
 {"account_id":"a79","difficulty":2100,"member_id":"m34","observed_at":1792127101.4509053,"platform":"codeforces","problem_id":"1538G","solved_at":1791613569.0,"source":"codeforces-api","title":"Gift Set"}
 {"account_id":"a79","difficulty":1800,"member_id":"m34","observed_at":1794920573.4131827,"platform":"codeforces","problem_id":"1556D","solved_at":1794397656.0,"source":"codeforces-api","title":"Take a Guess"}
