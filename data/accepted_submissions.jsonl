@@ -13503,6 +13503,8 @@
 {"accepted_at":1796369341.0,"account_id":"a79","difficulty":1800,"observed_at":1796369446.5188468,"problem_id":"909C","submission_id":"400805414","title":"Python Indentation"}
 {"accepted_at":1796369460.0,"account_id":"a79","difficulty":1800,"observed_at":1796370063.5502884,"problem_id":"909C","submission_id":"400805578","title":"Python Indentation"}
 {"accepted_at":1796371615.0,"account_id":"a79","difficulty":2000,"observed_at":1796371894.2378018,"problem_id":"1165F1","submission_id":"400808395","title":"Microtransactions (easy version)"}
+{"accepted_at":1796376259.0,"account_id":"a79","difficulty":2300,"observed_at":1796376761.551667,"problem_id":"543D","submission_id":"400814767","title":"Road Improvement"}
+{"accepted_at":1796376624.0,"account_id":"a79","difficulty":2300,"observed_at":1796376761.5515535,"problem_id":"543D","submission_id":"400815332","title":"Road Improvement"}
 {"accepted_at":1724936405.0,"account_id":"a80","difficulty":1,"observed_at":1792160177.3481815,"problem_id":"P1000","submission_id":"175295959","title":"超级玛丽游戏"}
 {"accepted_at":1724936613.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.153667,"problem_id":"B2002","submission_id":"175296522","title":"Hello,World!"}
 {"accepted_at":1724936745.0,"account_id":"a80","difficulty":1,"observed_at":1792159678.1536179,"problem_id":"P1001","submission_id":"175296904","title":"A+B Problem"}
@@ -21210,6 +21212,7 @@
 {"accepted_at":1795077359.0,"account_id":"a126","difficulty":null,"observed_at":1795077651.1750495,"problem_id":"2285C","submission_id":"399111113","title":"Max Substitution"}
 {"accepted_at":1795598256.0,"account_id":"a126","difficulty":null,"observed_at":1795598402.94832,"problem_id":"2289A","submission_id":"399780906","title":"Problem from Dolgoderevenskoye"}
 {"accepted_at":1795599050.0,"account_id":"a126","difficulty":null,"observed_at":1795599620.2431116,"problem_id":"2289B","submission_id":"399781962","title":"Problem from Chebarkul"}
+{"accepted_at":1796376328.0,"account_id":"a126","difficulty":null,"observed_at":1796376656.6411269,"problem_id":"2280A","submission_id":"400814895","title":"Are They the Same?"}
 {"accepted_at":1714052887.0,"account_id":"a127","difficulty":1,"observed_at":1792153945.1360486,"problem_id":"B2002","submission_id":"157045919","title":"Hello,World!"}
 {"accepted_at":1785224893.0,"account_id":"a127","difficulty":1,"observed_at":1792153945.136022,"problem_id":"P1001","submission_id":"289139885","title":"A+B Problem"}
 {"accepted_at":1785227005.0,"account_id":"a127","difficulty":3,"observed_at":1792153945.1359923,"problem_id":"P1007","submission_id":"289153728","title":"独木桥"}
