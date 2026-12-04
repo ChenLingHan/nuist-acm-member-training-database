@@ -9,6 +9,7 @@
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1005C","tags":["brute force","greedy","implementation"],"title":"Summarize to the Power of Two"}
 {"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"1005D","tags":["dp","greedy","number theory"],"title":"Polycarp and Div 3"}
 {"difficulty":1800,"platform":"codeforces","points":null,"problem_id":"1005E1","tags":["sortings"],"title":"Median on Segments (Permutations Edition)"}
+{"difficulty":2400,"platform":"codeforces","points":null,"problem_id":"1005E2","tags":["sortings"],"title":"Median on Segments (General Case Edition)"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1005F","tags":["brute force","dfs and similar","graphs","shortest paths"],"title":"Berland and the Shortest Paths"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"100651B","tags":[],"title":"Anti-prime Sequences"}
 {"difficulty":3200,"platform":"codeforces","points":2250.0,"problem_id":"1007D","tags":["2-sat","data structures","trees"],"title":"Ants"}
@@ -612,6 +613,7 @@
 {"difficulty":1600,"platform":"codeforces","points":1500.0,"problem_id":"1072C","tags":["greedy","math"],"title":"Cram Time"}
 {"difficulty":2300,"platform":"codeforces","points":null,"problem_id":"1073E","tags":["bitmasks","combinatorics","dp","math"],"title":"Segment Sum"}
 {"difficulty":2500,"platform":"codeforces","points":null,"problem_id":"1073F","tags":["dfs and similar","dp","greedy","trees"],"title":"Choosing Two Paths"}
+{"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1076A","tags":["greedy","strings"],"title":"Minimizing the String"}
 {"difficulty":1800,"platform":"codeforces","points":null,"problem_id":"1076D","tags":["graphs","greedy","shortest paths"],"title":"Edge Deletion"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1077A","tags":["math"],"title":"Frog Jumping"}
 {"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"1077B","tags":["greedy"],"title":"Disturbed People"}
