@@ -3850,6 +3850,7 @@
 {"difficulty":1100,"platform":"codeforces","points":1000.0,"problem_id":"347B","tags":["brute force","implementation","math"],"title":"Fixed Points"}
 {"difficulty":800,"platform":"codeforces","points":500.0,"problem_id":"34A","tags":["implementation"],"title":"Reconnaissance 2"}
 {"difficulty":1900,"platform":"codeforces","points":1000.0,"problem_id":"351B","tags":["combinatorics","dp","probabilities"],"title":"Jeff and Furik"}
+{"difficulty":1500,"platform":"codeforces","points":500.0,"problem_id":"354A","tags":["brute force","greedy","math"],"title":"Vasya and Robot"}
 {"difficulty":1500,"platform":"codeforces","points":500.0,"problem_id":"356A","tags":["data structures","dsu"],"title":"Knight Tournament"}
 {"difficulty":1900,"platform":"codeforces","points":1000.0,"problem_id":"356B","tags":["implementation","math"],"title":"Xenia and Hamming"}
 {"difficulty":1400,"platform":"codeforces","points":1000.0,"problem_id":"359B","tags":["constructive algorithms","dp","math"],"title":"Permutation"}
