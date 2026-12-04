@@ -1112,6 +1112,7 @@
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1520A","tags":["brute force","implementation"],"title":"Do Not Be Distracted!"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1520B","tags":["brute force","math","number theory"],"title":"Ordinary Numbers"}
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1520D","tags":["data structures","hashing","math"],"title":"Same Differences"}
+{"difficulty":1600,"platform":"codeforces","points":null,"problem_id":"1520F1","tags":["binary search","interactive"],"title":"Guess the K-th Zero (Easy version)"}
 {"difficulty":1600,"platform":"codeforces","points":1500.0,"problem_id":"1523C","tags":["brute force","data structures","greedy","implementation","trees"],"title":"Compression and Expansion"}
 {"difficulty":2000,"platform":"codeforces","points":null,"problem_id":"1525C","tags":["data structures","greedy","implementation","sortings"],"title":"Robot Collisions"}
 {"difficulty":1500,"platform":"codeforces","points":750.0,"problem_id":"1526C1","tags":["brute force","data structures","dp","greedy"],"title":"Potions (Easy Version)"}
