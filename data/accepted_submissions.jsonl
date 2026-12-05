@@ -2766,6 +2766,7 @@
 {"accepted_at":1796312156.0,"account_id":"a21","difficulty":1000,"observed_at":1796312166.5806346,"problem_id":"2254C1","submission_id":"400746352","title":"Marenol (easy version)"}
 {"accepted_at":1796388882.0,"account_id":"a21","difficulty":1200,"observed_at":1796389172.7655783,"problem_id":"2267C","submission_id":"400834629","title":"GCD Treasury"}
 {"accepted_at":1796396493.0,"account_id":"a21","difficulty":800,"observed_at":1796396496.4855285,"problem_id":"2241A","submission_id":"400848909","title":"Divide and Conquer"}
+{"accepted_at":1796432225.0,"account_id":"a21","difficulty":1400,"observed_at":1796432801.9777951,"problem_id":"295A","submission_id":"400891248","title":"Greg and Array"}
 {"accepted_at":1606553368.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.1292365,"problem_id":"P1001","submission_id":"42770738","title":"A+B Problem"}
 {"accepted_at":1606558540.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.129202,"problem_id":"P1001","submission_id":"42780833","title":"A+B Problem"}
 {"accepted_at":1606558591.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.1291585,"problem_id":"P1001","submission_id":"42780947","title":"A+B Problem"}
@@ -4335,6 +4336,7 @@
 {"accepted_at":1795505078.0,"account_id":"a24","difficulty":null,"observed_at":1795505443.6622512,"problem_id":"2288B2","submission_id":"399671619","title":"Yukari Yakumo and the Boundary Stones (Hard Version)"}
 {"accepted_at":1795589996.0,"account_id":"a24","difficulty":null,"observed_at":1795590139.5732799,"problem_id":"2288D","submission_id":"399770727","title":"Satori Komeiji and the Metro"}
 {"accepted_at":1795613211.0,"account_id":"a24","difficulty":null,"observed_at":1795613384.08206,"problem_id":"2289E","submission_id":"399802773","title":"The Problem from Silach"}
+{"accepted_at":1796432604.0,"account_id":"a24","difficulty":1400,"observed_at":1796432717.86831,"problem_id":"295A","submission_id":"400891372","title":"Greg and Array"}
 {"accepted_at":1723101512.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.0678115,"problem_id":"P1182","submission_id":"171381518","title":"数列分段 Section II"}
 {"accepted_at":1723192183.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.067804,"problem_id":"P1168","submission_id":"171622198","title":"中位数"}
 {"accepted_at":1723193429.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.0677886,"problem_id":"P1168","submission_id":"171629459","title":"中位数"}
@@ -10848,6 +10850,8 @@
 {"accepted_at":1795826573.0,"account_id":"a53","difficulty":1100,"observed_at":1795832878.3334553,"problem_id":"313B","submission_id":"400142156","title":"Ilya and Queries"}
 {"accepted_at":1795834006.0,"account_id":"a53","difficulty":1500,"observed_at":1795834097.5644066,"problem_id":"276C","submission_id":"400145093","title":"Little Girl and Maximum Sum"}
 {"accepted_at":1795841665.0,"account_id":"a53","difficulty":1900,"observed_at":1795842052.3381958,"problem_id":"1307D","submission_id":"400153409","title":"Cow and Fields"}
+{"accepted_at":1796432774.0,"account_id":"a53","difficulty":1400,"observed_at":1796433278.2922225,"problem_id":"295A","submission_id":"400891447","title":"Greg and Array"}
+{"accepted_at":1796432804.0,"account_id":"a53","difficulty":1400,"observed_at":1796433278.2921047,"problem_id":"295A","submission_id":"400891459","title":"Greg and Array"}
 {"accepted_at":1771935092.0,"account_id":"a54","difficulty":1,"observed_at":1792148369.2934034,"problem_id":"P1000","submission_id":"263834518","title":"超级玛丽游戏"}
 {"accepted_at":1790266826.0,"account_id":"a54","difficulty":1,"observed_at":1792148369.293393,"problem_id":"P1001","submission_id":"299099035","title":"A+B Problem"}
 {"accepted_at":1790688554.0,"account_id":"a54","difficulty":2,"observed_at":1792148369.293386,"problem_id":"P1002","submission_id":"299952348","title":"[NOIP 2002 普及组] 过河卒"}
@@ -23526,6 +23530,7 @@
 {"accepted_at":1795826466.0,"account_id":"a153","difficulty":1100,"observed_at":1795832883.2594037,"problem_id":"313B","submission_id":"400142129","title":"Ilya and Queries"}
 {"accepted_at":1795833877.0,"account_id":"a153","difficulty":1500,"observed_at":1795834104.2877657,"problem_id":"276C","submission_id":"400144988","title":"Little Girl and Maximum Sum"}
 {"accepted_at":1795834409.0,"account_id":"a153","difficulty":1600,"observed_at":1795834712.2864726,"problem_id":"1109A","submission_id":"400145450","title":"Sasha and a Bit of Relax"}
+{"accepted_at":1796432838.0,"account_id":"a153","difficulty":1400,"observed_at":1796433326.2032387,"problem_id":"295A","submission_id":"400891482","title":"Greg and Array"}
 {"accepted_at":1792658779.0,"account_id":"a154","difficulty":1,"observed_at":1792658909.5037622,"problem_id":"P1001","submission_id":"304757881","title":"A+B Problem"}
 {"accepted_at":1792660153.0,"account_id":"a154","difficulty":1,"observed_at":1792660732.0938506,"problem_id":"P14747","submission_id":"304764291","title":"相似字符串"}
 {"accepted_at":1792824141.0,"account_id":"a154","difficulty":1,"observed_at":1792824681.2626302,"problem_id":"P1897","submission_id":"305275251","title":"电梯里的尴尬"}

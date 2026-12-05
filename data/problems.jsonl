@@ -3825,6 +3825,7 @@
 {"difficulty":2100,"platform":"codeforces","points":1500.0,"problem_id":"286C","tags":["greedy","implementation"],"title":"Main Sequence"}
 {"difficulty":2200,"platform":"codeforces","points":1500.0,"problem_id":"28C","tags":["combinatorics","dp","probabilities"],"title":"Bath Queue"}
 {"difficulty":2700,"platform":"codeforces","points":2500.0,"problem_id":"293E","tags":["data structures","divide and conquer","trees"],"title":"Close Vertices"}
+{"difficulty":1400,"platform":"codeforces","points":500.0,"problem_id":"295A","tags":["data structures","implementation"],"title":"Greg and Array"}
 {"difficulty":1700,"platform":"codeforces","points":1500.0,"problem_id":"29C","tags":["data structures","dfs and similar","graphs","implementation"],"title":"Mail Stamps"}
 {"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"2A","tags":["hashing","implementation"],"title":"Winner"}
 {"difficulty":2000,"platform":"codeforces","points":null,"problem_id":"2B","tags":["dp","math"],"title":"The least round way"}
