@@ -4349,6 +4349,8 @@
 {"accepted_at":1796442921.0,"account_id":"a24","difficulty":2000,"observed_at":1796443151.2831268,"problem_id":"1244C","submission_id":"400900807","title":"The Football Season"}
 {"accepted_at":1796481598.0,"account_id":"a24","difficulty":null,"observed_at":1796481737.0591373,"problem_id":"2294A","submission_id":"400967187","title":"Domino String"}
 {"accepted_at":1796481863.0,"account_id":"a24","difficulty":null,"observed_at":1796482366.0664294,"problem_id":"2294B","submission_id":"400970351","title":"Koshary II"}
+{"accepted_at":1796485139.0,"account_id":"a24","difficulty":null,"observed_at":1796485433.3707533,"problem_id":"2294D","submission_id":"400993382","title":"Drama"}
+{"accepted_at":1796485948.0,"account_id":"a24","difficulty":null,"observed_at":1796486041.445077,"problem_id":"2294C","submission_id":"400997160","title":"Double Split Experiment"}
 {"accepted_at":1723101512.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.0678115,"problem_id":"P1182","submission_id":"171381518","title":"数列分段 Section II"}
 {"accepted_at":1723192183.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.067804,"problem_id":"P1168","submission_id":"171622198","title":"中位数"}
 {"accepted_at":1723193429.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.0677886,"problem_id":"P1168","submission_id":"171629459","title":"中位数"}
@@ -11953,6 +11955,8 @@
 {"accepted_at":1795790849.0,"account_id":"a62","difficulty":null,"observed_at":1795791396.3472168,"problem_id":"2292A","submission_id":"400017244","title":"Picnic for Two"}
 {"accepted_at":1795794372.0,"account_id":"a62","difficulty":null,"observed_at":1795794475.962877,"problem_id":"2292B","submission_id":"400047582","title":"Grapefruit Juice"}
 {"accepted_at":1795794767.0,"account_id":"a62","difficulty":null,"observed_at":1795795091.4162667,"problem_id":"2292C","submission_id":"400049984","title":"Finding Shapes in the Clouds"}
+{"accepted_at":1796484707.0,"account_id":"a62","difficulty":null,"observed_at":1796485194.1323783,"problem_id":"2294A","submission_id":"400991110","title":"Domino String"}
+{"accepted_at":1796485233.0,"account_id":"a62","difficulty":null,"observed_at":1796485800.1842253,"problem_id":"2294B","submission_id":"400993880","title":"Koshary II"}
 {"accepted_at":1730367606.0,"account_id":"a63","difficulty":3,"observed_at":1792155642.1655369,"problem_id":"P1007","submission_id":"185947705","title":"独木桥"}
 {"accepted_at":1730368896.0,"account_id":"a63","difficulty":3,"observed_at":1792155642.165504,"problem_id":"P1025","submission_id":"185952023","title":"[NOIP 2001 提高组] 数的划分"}
 {"accepted_at":1730453913.0,"account_id":"a63","difficulty":4,"observed_at":1792155642.165478,"problem_id":"P1012","submission_id":"186115770","title":"[NOIP 1998 提高组] 拼数"}
@@ -20648,6 +20652,7 @@
 {"accepted_at":1796481445.0,"account_id":"a124","difficulty":null,"observed_at":1796481603.6135416,"problem_id":"2294A","submission_id":"400964867","title":"Domino String"}
 {"accepted_at":1796481627.0,"account_id":"a124","difficulty":null,"observed_at":1796482211.1180608,"problem_id":"2294B","submission_id":"400967590","title":"Koshary II"}
 {"accepted_at":1796482967.0,"account_id":"a124","difficulty":null,"observed_at":1796483428.3615792,"problem_id":"2294C","submission_id":"400980330","title":"Double Split Experiment"}
+{"accepted_at":1796485041.0,"account_id":"a124","difficulty":null,"observed_at":1796485254.146329,"problem_id":"2294D","submission_id":"400992873","title":"Drama"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
@@ -26952,6 +26957,7 @@
 {"accepted_at":1796439180.0,"account_id":"a172","difficulty":2000,"observed_at":1796439483.3966162,"problem_id":"1244C","submission_id":"400897035","title":"The Football Season"}
 {"accepted_at":1796482015.0,"account_id":"a172","difficulty":null,"observed_at":1796482403.6718836,"problem_id":"2294A","submission_id":"400972149","title":"Domino String"}
 {"accepted_at":1796482535.0,"account_id":"a172","difficulty":null,"observed_at":1796483011.6726203,"problem_id":"2294B","submission_id":"400976888","title":"Koshary II"}
+{"accepted_at":1796484937.0,"account_id":"a172","difficulty":null,"observed_at":1796485456.1307645,"problem_id":"2294C","submission_id":"400992349","title":"Double Split Experiment"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}
