@@ -12401,6 +12401,7 @@
 {"accepted_at":1795793597.0,"account_id":"a71","difficulty":null,"observed_at":1795793676.8164947,"problem_id":"2292B","submission_id":"400042494","title":"Grapefruit Juice"}
 {"accepted_at":1795794597.0,"account_id":"a71","difficulty":null,"observed_at":1795794892.9504557,"problem_id":"2292C","submission_id":"400048949","title":"Finding Shapes in the Clouds"}
 {"accepted_at":1796481702.0,"account_id":"a71","difficulty":null,"observed_at":1796482212.2368007,"problem_id":"2294A","submission_id":"400968514","title":"Domino String"}
+{"accepted_at":1796483293.0,"account_id":"a71","difficulty":null,"observed_at":1796483429.2160125,"problem_id":"2294B","submission_id":"400982668","title":"Koshary II"}
 {"accepted_at":1789476996.0,"account_id":"a72","difficulty":4,"observed_at":1792150395.5381396,"problem_id":"P1004","submission_id":"298014105","title":"[NOIP 2000 提高组] 方格取数"}
 {"accepted_at":1791458322.0,"account_id":"a72","difficulty":4,"observed_at":1792150395.5381212,"problem_id":"P1005","submission_id":"301933959","title":"[NOIP 2007 提高组] 矩阵取数游戏"}
 {"accepted_at":1791470985.0,"account_id":"a72","difficulty":4,"observed_at":1792150395.5381012,"problem_id":"P1006","submission_id":"301995987","title":"[NOIP 2008 提高组] 传纸条"}
@@ -17424,6 +17425,8 @@
 {"accepted_at":1796441164.0,"account_id":"a98","difficulty":1400,"observed_at":1796441227.6146715,"problem_id":"295A","submission_id":"400899105","title":"Greg and Array"}
 {"accepted_at":1796448344.0,"account_id":"a98","difficulty":2000,"observed_at":1796448572.3384745,"problem_id":"1244C","submission_id":"400906282","title":"The Football Season"}
 {"accepted_at":1796482115.0,"account_id":"a98","difficulty":null,"observed_at":1796482218.0194511,"problem_id":"2294B","submission_id":"400973119","title":"Koshary II"}
+{"accepted_at":1796483255.0,"account_id":"a98","difficulty":null,"observed_at":1796483435.5690606,"problem_id":"2294C","submission_id":"400982436","title":"Double Split Experiment"}
+{"accepted_at":1796483623.0,"account_id":"a98","difficulty":null,"observed_at":1796484043.160909,"problem_id":"2294A","submission_id":"400984890","title":"Domino String"}
 {"accepted_at":1549683633.0,"account_id":"a99","difficulty":1,"observed_at":1792166048.0658584,"problem_id":"P1001","submission_id":"16133286","title":"A+B Problem"}
 {"accepted_at":1549683929.0,"account_id":"a99","difficulty":1,"observed_at":1792166048.065676,"problem_id":"P1000","submission_id":"16133388","title":"超级玛丽游戏"}
 {"accepted_at":1550367060.0,"account_id":"a99","difficulty":1,"observed_at":1792166048.065546,"problem_id":"P1421","submission_id":"16414388","title":"小玉买文具"}
@@ -19105,6 +19108,7 @@
 {"accepted_at":1795884171.0,"account_id":"a109","difficulty":2100,"observed_at":1795884682.1595924,"problem_id":"1486D","submission_id":"400237421","title":"Max Median"}
 {"accepted_at":1796435123.0,"account_id":"a109","difficulty":1400,"observed_at":1796435406.5161278,"problem_id":"295A","submission_id":"400893119","title":"Greg and Array"}
 {"accepted_at":1796452696.0,"account_id":"a109","difficulty":2000,"observed_at":1796452717.5933151,"problem_id":"1244C","submission_id":"400912816","title":"The Football Season"}
+{"accepted_at":1796483376.0,"account_id":"a109","difficulty":null,"observed_at":1796483854.7965996,"problem_id":"2294A","submission_id":"400983247","title":"Domino String"}
 {"accepted_at":1728786432.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9546237,"problem_id":"B2002","submission_id":"181756411","title":"Hello,World!"}
 {"accepted_at":1728786686.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9545975,"problem_id":"B2025","submission_id":"181758018","title":"输出字符菱形"}
 {"accepted_at":1728787299.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9545684,"problem_id":"P1000","submission_id":"181762276","title":"超级玛丽游戏"}
@@ -20641,6 +20645,7 @@
 {"accepted_at":1796390983.0,"account_id":"a124","difficulty":null,"observed_at":1796391053.3828697,"problem_id":"2292H","submission_id":"400838272","title":"Missed Call"}
 {"accepted_at":1796481445.0,"account_id":"a124","difficulty":null,"observed_at":1796481603.6135416,"problem_id":"2294A","submission_id":"400964867","title":"Domino String"}
 {"accepted_at":1796481627.0,"account_id":"a124","difficulty":null,"observed_at":1796482211.1180608,"problem_id":"2294B","submission_id":"400967590","title":"Koshary II"}
+{"accepted_at":1796482967.0,"account_id":"a124","difficulty":null,"observed_at":1796483428.3615792,"problem_id":"2294C","submission_id":"400980330","title":"Double Split Experiment"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
@@ -23423,6 +23428,7 @@
 {"accepted_at":1796205304.0,"account_id":"a150","difficulty":2100,"observed_at":1796205752.0348384,"problem_id":"1027E","submission_id":"400610312","title":"Inverse Coloring"}
 {"accepted_at":1796481504.0,"account_id":"a150","difficulty":null,"observed_at":1796481510.8372598,"problem_id":"2294A","submission_id":"400965764","title":"Domino String"}
 {"accepted_at":1796481907.0,"account_id":"a150","difficulty":null,"observed_at":1796482116.9458017,"problem_id":"2294B","submission_id":"400970793","title":"Koshary II"}
+{"accepted_at":1796483194.0,"account_id":"a150","difficulty":null,"observed_at":1796483341.0844836,"problem_id":"2294C","submission_id":"400982016","title":"Double Split Experiment"}
 {"accepted_at":1640331112.0,"account_id":"a151","difficulty":5,"observed_at":1792156836.1432106,"problem_id":"P1074","submission_id":"65657307","title":"[NOIP 2009 提高组] 靶形数独"}
 {"accepted_at":1642322056.0,"account_id":"a151","difficulty":4,"observed_at":1792156836.143155,"problem_id":"P6909","submission_id":"66901814","title":"[ICPC 2015 WF] Keyboarding"}
 {"accepted_at":1643172270.0,"account_id":"a151","difficulty":4,"observed_at":1792156835.1336248,"problem_id":"P4667","submission_id":"67990253","title":"[BalticOI 2011] Switch the Lamp On (Day1)"}
