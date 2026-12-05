@@ -3331,6 +3331,7 @@
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795593296.0976148,"platform":"codeforces","problem_id":"2289C","solved_at":1795592940.0,"source":"codeforces-api","title":"Problem from Ust-Katav"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796481955.0027175,"platform":"codeforces","problem_id":"2294A","solved_at":1796481776.0,"source":"codeforces-api","title":"Domino String"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796482562.598339,"platform":"codeforces","problem_id":"2294B","solved_at":1796482175.0,"source":"codeforces-api","title":"Koshary II"}
+{"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796484994.466738,"platform":"codeforces","problem_id":"2294C","solved_at":1796484626.0,"source":"codeforces-api","title":"Double Split Experiment"}
 {"account_id":"a27","difficulty":1500,"member_id":"m11","observed_at":1795833831.3510284,"platform":"codeforces","problem_id":"276C","solved_at":1795833170.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a27","difficulty":1400,"member_id":"m11","observed_at":1796436765.7297666,"platform":"codeforces","problem_id":"295A","solved_at":1796436363.0,"source":"codeforces-api","title":"Greg and Array"}
 {"account_id":"a27","difficulty":1100,"member_id":"m11","observed_at":1795833222.1712906,"platform":"codeforces","problem_id":"313B","solved_at":1795829249.0,"source":"codeforces-api","title":"Ilya and Queries"}
@@ -15045,6 +15046,7 @@
 {"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1794920488.0924869,"platform":"codeforces","problem_id":"2290D","solved_at":1794498169.0,"source":"codeforces-api","title":"Letters Down"}
 {"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1794920488.0924344,"platform":"codeforces","problem_id":"2290F","solved_at":1794502100.0,"source":"codeforces-api","title":"Value Counters"}
 {"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1796483854.7964993,"platform":"codeforces","problem_id":"2294A","solved_at":1796483376.0,"source":"codeforces-api","title":"Domino String"}
+{"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1796484463.7781086,"platform":"codeforces","problem_id":"2294B","solved_at":1796484303.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a109","difficulty":1500,"member_id":"m48","observed_at":1795846827.4698565,"platform":"codeforces","problem_id":"276C","solved_at":1795846687.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a109","difficulty":1400,"member_id":"m48","observed_at":1796435406.5160384,"platform":"codeforces","problem_id":"295A","solved_at":1796435123.0,"source":"codeforces-api","title":"Greg and Array"}
 {"account_id":"a109","difficulty":1100,"member_id":"m48","observed_at":1795834616.3249788,"platform":"codeforces","problem_id":"313B","solved_at":1795834355.0,"source":"codeforces-api","title":"Ilya and Queries"}
@@ -23066,6 +23068,7 @@
 {"account_id":"a183","difficulty":1700,"member_id":"m80","observed_at":1794920441.559546,"platform":"codeforces","problem_id":"2284C2","solved_at":1793979913.0,"source":"codeforces-api","title":"Disgusting + GCD (Checker Version)"}
 {"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796481808.2158723,"platform":"codeforces","problem_id":"2294A","solved_at":1796481460.0,"source":"codeforces-api","title":"Domino String"}
 {"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796482449.0882266,"platform":"codeforces","problem_id":"2294B","solved_at":1796482175.0,"source":"codeforces-api","title":"Koshary II"}
+{"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796484293.594641,"platform":"codeforces","problem_id":"2294C","solved_at":1796484122.0,"source":"codeforces-api","title":"Double Split Experiment"}
 {"account_id":"a183","difficulty":1800,"member_id":"m80","observed_at":1792486471.1597798,"platform":"codeforces","problem_id":"300C","solved_at":1737615987.0,"source":"codeforces-api","title":"Beautiful Numbers"}
 {"account_id":"a183","difficulty":1800,"member_id":"m80","observed_at":1792486471.1606162,"platform":"codeforces","problem_id":"471D","solved_at":1730313523.0,"source":"codeforces-api","title":"MUH and Cube Walls"}
 {"account_id":"a183","difficulty":1600,"member_id":"m80","observed_at":1792486471.160011,"platform":"codeforces","problem_id":"510C","solved_at":1733537500.0,"source":"codeforces-api","title":"Fox And Names"}

@@ -4436,6 +4436,7 @@
 {"accepted_at":1796438351.0,"account_id":"a27","difficulty":2000,"observed_at":1796438590.9852426,"problem_id":"1244C","submission_id":"400896171","title":"The Football Season"}
 {"accepted_at":1796481776.0,"account_id":"a27","difficulty":null,"observed_at":1796481955.002819,"problem_id":"2294A","submission_id":"400969362","title":"Domino String"}
 {"accepted_at":1796482175.0,"account_id":"a27","difficulty":null,"observed_at":1796482562.5984442,"problem_id":"2294B","submission_id":"400973701","title":"Koshary II"}
+{"accepted_at":1796484626.0,"account_id":"a27","difficulty":null,"observed_at":1796484994.4668436,"problem_id":"2294C","submission_id":"400990679","title":"Double Split Experiment"}
 {"accepted_at":1597027173.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.722917,"problem_id":"P5660","submission_id":"36717794","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027237.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7227473,"problem_id":"P5660","submission_id":"36717880","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027971.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7217312,"problem_id":"P5015","submission_id":"36718946","title":"[NOIP 2018 普及组] 标题统计"}
@@ -19109,6 +19110,7 @@
 {"accepted_at":1796435123.0,"account_id":"a109","difficulty":1400,"observed_at":1796435406.5161278,"problem_id":"295A","submission_id":"400893119","title":"Greg and Array"}
 {"accepted_at":1796452696.0,"account_id":"a109","difficulty":2000,"observed_at":1796452717.5933151,"problem_id":"1244C","submission_id":"400912816","title":"The Football Season"}
 {"accepted_at":1796483376.0,"account_id":"a109","difficulty":null,"observed_at":1796483854.7965996,"problem_id":"2294A","submission_id":"400983247","title":"Domino String"}
+{"accepted_at":1796484303.0,"account_id":"a109","difficulty":null,"observed_at":1796484463.7782083,"problem_id":"2294B","submission_id":"400988839","title":"Koshary II"}
 {"accepted_at":1728786432.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9546237,"problem_id":"B2002","submission_id":"181756411","title":"Hello,World!"}
 {"accepted_at":1728786686.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9545975,"problem_id":"B2025","submission_id":"181758018","title":"输出字符菱形"}
 {"accepted_at":1728787299.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9545684,"problem_id":"P1000","submission_id":"181762276","title":"超级玛丽游戏"}
@@ -28389,6 +28391,7 @@
 {"accepted_at":1794128774.0,"account_id":"a183","difficulty":1800,"observed_at":1794920441.5593388,"problem_id":"2280E","submission_id":"397828934","title":"Anti-Productive"}
 {"accepted_at":1796481460.0,"account_id":"a183","difficulty":null,"observed_at":1796481808.2159839,"problem_id":"2294A","submission_id":"400965079","title":"Domino String"}
 {"accepted_at":1796482175.0,"account_id":"a183","difficulty":null,"observed_at":1796482449.0883503,"problem_id":"2294B","submission_id":"400973704","title":"Koshary II"}
+{"accepted_at":1796484122.0,"account_id":"a183","difficulty":null,"observed_at":1796484293.594752,"problem_id":"2294C","submission_id":"400987862","title":"Double Split Experiment"}
 {"accepted_at":1749036763.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6704295,"problem_id":"11381","submission_id":"1091614","title":"Team Naming"}
 {"accepted_at":1749222440.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6703038,"problem_id":"11380","submission_id":"1094995","title":"Loose Subsequences"}
 {"accepted_at":1779080680.0,"account_id":"a184","difficulty":null,"observed_at":1792486456.2704692,"problem_id":"17467","submission_id":"2391929","title":"Galaxy of Stars in a Dream"}
