@@ -600,9 +600,9 @@
 {"accepted_at":1792563998.0,"account_id":"a2","difficulty":null,"observed_at":1792564507.805898,"problem_id":"104128G","submission_id":"395422014","title":"Inscryption"}
 {"accepted_at":1792674189.0,"account_id":"a2","difficulty":null,"observed_at":1792674660.0304062,"problem_id":"104128M","submission_id":"395581331","title":"Drain the Water Tank"}
 {"accepted_at":1792764760.0,"account_id":"a2","difficulty":null,"observed_at":1792765320.2750359,"problem_id":"104128A","submission_id":"395711799","title":"Stop, Yesterday Please No More"}
-{"accepted_at":1794753537.0,"account_id":"a2","difficulty":null,"observed_at":1794920589.0738032,"problem_id":"2285A","submission_id":"398664504","title":"Composite Permutation"}
-{"accepted_at":1794754757.0,"account_id":"a2","difficulty":null,"observed_at":1794920589.0737762,"problem_id":"2285B","submission_id":"398675158","title":"Diverse String"}
-{"accepted_at":1794755372.0,"account_id":"a2","difficulty":null,"observed_at":1794920589.0736454,"problem_id":"2285C","submission_id":"398678433","title":"Max Substitution"}
+{"accepted_at":1794753537.0,"account_id":"a2","difficulty":800,"observed_at":1794920589.0738032,"problem_id":"2285A","submission_id":"398664504","title":"Composite Permutation"}
+{"accepted_at":1794754757.0,"account_id":"a2","difficulty":1100,"observed_at":1794920589.0737762,"problem_id":"2285B","submission_id":"398675158","title":"Diverse String"}
+{"accepted_at":1794755372.0,"account_id":"a2","difficulty":1400,"observed_at":1794920589.0736454,"problem_id":"2285C","submission_id":"398678433","title":"Max Substitution"}
 {"accepted_at":1795228122.0,"account_id":"a2","difficulty":1900,"observed_at":1795228760.4625742,"problem_id":"2275G","submission_id":"399289152","title":"Copper Squander"}
 {"accepted_at":1795361213.0,"account_id":"a2","difficulty":null,"observed_at":1795361445.3014054,"problem_id":"105386B","submission_id":"399504578","title":"Gold Medal"}
 {"accepted_at":1795361256.0,"account_id":"a2","difficulty":null,"observed_at":1795361445.3012793,"problem_id":"105386G","submission_id":"399504658","title":"Be Positive"}
@@ -1323,8 +1323,8 @@
 {"accepted_at":1792829925.0,"account_id":"a8","difficulty":2200,"observed_at":1792830327.0672388,"problem_id":"1238E","submission_id":"395809381","title":"Keyboard Purchase"}
 {"accepted_at":1792829956.0,"account_id":"a8","difficulty":2200,"observed_at":1792830327.0671227,"problem_id":"1238E","submission_id":"395809443","title":"Keyboard Purchase"}
 {"accepted_at":1792832695.0,"account_id":"a8","difficulty":2300,"observed_at":1792832826.8092587,"problem_id":"327E","submission_id":"395814735","title":"Axis Walking"}
-{"accepted_at":1792840718.0,"account_id":"a8","difficulty":null,"observed_at":1792840755.3928277,"problem_id":"2277A","submission_id":"395833447","title":"Subset Selecting"}
-{"accepted_at":1792842496.0,"account_id":"a8","difficulty":null,"observed_at":1792842585.6884146,"problem_id":"2277B","submission_id":"395846946","title":"Sequence Decreasing"}
+{"accepted_at":1792840718.0,"account_id":"a8","difficulty":800,"observed_at":1792840755.3928277,"problem_id":"2277A","submission_id":"395833447","title":"Subset Selecting"}
+{"accepted_at":1792842496.0,"account_id":"a8","difficulty":900,"observed_at":1792842585.6884146,"problem_id":"2277B","submission_id":"395846946","title":"Sequence Decreasing"}
 {"accepted_at":1792908519.0,"account_id":"a8","difficulty":1900,"observed_at":1792908782.422141,"problem_id":"1036C","submission_id":"395944487","title":"Classy Numbers"}
 {"accepted_at":1792916012.0,"account_id":"a8","difficulty":2300,"observed_at":1792916143.852338,"problem_id":"1073E","submission_id":"395956215","title":"Segment Sum"}
 {"accepted_at":1793193092.0,"account_id":"a8","difficulty":2000,"observed_at":1793193226.8199828,"problem_id":"1566E","submission_id":"396421470","title":"Buds Re-hanging"}
@@ -2055,7 +2055,7 @@
 {"accepted_at":1792826064.0,"account_id":"a11","difficulty":null,"observed_at":1792826534.7824657,"problem_id":"104901A","submission_id":"395801966","title":"Many Many Heads"}
 {"accepted_at":1792827096.0,"account_id":"a11","difficulty":null,"observed_at":1792827148.6548114,"problem_id":"104901G","submission_id":"395804049","title":"Gifts from Knowledge"}
 {"accepted_at":1792831602.0,"account_id":"a11","difficulty":null,"observed_at":1792832032.2467976,"problem_id":"104901G","submission_id":"395812590","title":"Gifts from Knowledge"}
-{"accepted_at":1792855450.0,"account_id":"a11","difficulty":null,"observed_at":1792855885.1770766,"problem_id":"2277C","submission_id":"395885532","title":"Edge Addeleting"}
+{"accepted_at":1792855450.0,"account_id":"a11","difficulty":1300,"observed_at":1792855885.1770766,"problem_id":"2277C","submission_id":"395885532","title":"Edge Addeleting"}
 {"accepted_at":1792905272.0,"account_id":"a11","difficulty":null,"observed_at":1792905458.8133895,"problem_id":"105385I","submission_id":"395940169","title":"Left Shifting"}
 {"accepted_at":1792906558.0,"account_id":"a11","difficulty":null,"observed_at":1792906676.1093185,"problem_id":"105385K","submission_id":"395941791","title":"Matrix"}
 {"accepted_at":1792907876.0,"account_id":"a11","difficulty":null,"observed_at":1792907962.8458457,"problem_id":"105385F","submission_id":"395943595","title":"Divide the Sequence"}
@@ -2068,19 +2068,19 @@
 {"accepted_at":1792938569.0,"account_id":"a11","difficulty":1600,"observed_at":1792938698.2707918,"problem_id":"1374E1","submission_id":"396000028","title":"Reading Books (easy version)"}
 {"accepted_at":1793015758.0,"account_id":"a11","difficulty":1600,"observed_at":1793016330.5583992,"problem_id":"1395C","submission_id":"396100857","title":"Boboniu and Bit Operations"}
 {"accepted_at":1793024794.0,"account_id":"a11","difficulty":1600,"observed_at":1793025010.958473,"problem_id":"1305C","submission_id":"396117569","title":"Kuroni and Impossible Calculation"}
-{"accepted_at":1793026792.0,"account_id":"a11","difficulty":null,"observed_at":1793026910.3411248,"problem_id":"2272A","submission_id":"396130624","title":"Maximize One MEX"}
-{"accepted_at":1793027990.0,"account_id":"a11","difficulty":null,"observed_at":1793028128.8408468,"problem_id":"2272B","submission_id":"396142557","title":"Frogs Jump"}
-{"accepted_at":1793031199.0,"account_id":"a11","difficulty":null,"observed_at":1793031805.8749115,"problem_id":"2272C","submission_id":"396163986","title":"Yet Another Black Cell Problem"}
-{"accepted_at":1793034914.0,"account_id":"a11","difficulty":null,"observed_at":1793034947.5711832,"problem_id":"2272D","submission_id":"396202027","title":"Connecting the Conflicts"}
+{"accepted_at":1793026792.0,"account_id":"a11","difficulty":800,"observed_at":1793026910.3411248,"problem_id":"2272A","submission_id":"396130624","title":"Maximize One MEX"}
+{"accepted_at":1793027990.0,"account_id":"a11","difficulty":1000,"observed_at":1793028128.8408468,"problem_id":"2272B","submission_id":"396142557","title":"Frogs Jump"}
+{"accepted_at":1793031199.0,"account_id":"a11","difficulty":1300,"observed_at":1793031805.8749115,"problem_id":"2272C","submission_id":"396163986","title":"Yet Another Black Cell Problem"}
+{"accepted_at":1793034914.0,"account_id":"a11","difficulty":1700,"observed_at":1793034947.5711832,"problem_id":"2272D","submission_id":"396202027","title":"Connecting the Conflicts"}
 {"accepted_at":1793114969.0,"account_id":"a11","difficulty":1600,"observed_at":1793115470.608052,"problem_id":"1542C","submission_id":"396311811","title":"Strange Function"}
 {"accepted_at":1793196572.0,"account_id":"a11","difficulty":1600,"observed_at":1793197059.5516381,"problem_id":"1542C","submission_id":"396429032","title":"Strange Function"}
 {"accepted_at":1793199055.0,"account_id":"a11","difficulty":1600,"observed_at":1793199528.874399,"problem_id":"1527C","submission_id":"396434104","title":"Sequence Pair Weight"}
 {"accepted_at":1793261093.0,"account_id":"a11","difficulty":1600,"observed_at":1793261656.5165787,"problem_id":"1327C","submission_id":"396522168","title":"Game with Chips"}
 {"accepted_at":1793264995.0,"account_id":"a11","difficulty":1600,"observed_at":1793265307.913772,"problem_id":"1513C","submission_id":"396529768","title":"Add One"}
 {"accepted_at":1793266399.0,"account_id":"a11","difficulty":1600,"observed_at":1793266550.5008745,"problem_id":"1603B","submission_id":"396533759","title":"Moderate Modular Mode"}
-{"accepted_at":1793510173.0,"account_id":"a11","difficulty":null,"observed_at":1793510689.1357658,"problem_id":"2278A","submission_id":"396968435","title":"Fraction and Six"}
-{"accepted_at":1793510788.0,"account_id":"a11","difficulty":null,"observed_at":1793511296.3071187,"problem_id":"2278B","submission_id":"396968982","title":"Stakes and Shapes"}
-{"accepted_at":1793512754.0,"account_id":"a11","difficulty":null,"observed_at":1793513154.2688422,"problem_id":"2278C","submission_id":"396970975","title":"Math and Physics"}
+{"accepted_at":1793510173.0,"account_id":"a11","difficulty":800,"observed_at":1793510689.1357658,"problem_id":"2278A","submission_id":"396968435","title":"Fraction and Six"}
+{"accepted_at":1793510788.0,"account_id":"a11","difficulty":800,"observed_at":1793511296.3071187,"problem_id":"2278B","submission_id":"396968982","title":"Stakes and Shapes"}
+{"accepted_at":1793512754.0,"account_id":"a11","difficulty":1000,"observed_at":1793513154.2688422,"problem_id":"2278C","submission_id":"396970975","title":"Math and Physics"}
 {"accepted_at":1793862984.0,"account_id":"a11","difficulty":null,"observed_at":1793863417.8752282,"problem_id":"104128I","submission_id":"397444477","title":"Perfect Palindrome"}
 {"accepted_at":1793866169.0,"account_id":"a11","difficulty":null,"observed_at":1793866471.5159488,"problem_id":"104128G","submission_id":"397448416","title":"Inscryption"}
 {"accepted_at":1793872966.0,"account_id":"a11","difficulty":null,"observed_at":1793873190.1689668,"problem_id":"104128A","submission_id":"397458573","title":"Stop, Yesterday Please No More"}
@@ -2093,9 +2093,9 @@
 {"accepted_at":1794579398.0,"account_id":"a11","difficulty":1800,"observed_at":1794920540.7628565,"problem_id":"1398D","submission_id":"398441157","title":"Colored Rectangles"}
 {"accepted_at":1794626334.0,"account_id":"a11","difficulty":1800,"observed_at":1794920540.76283,"problem_id":"1398D","submission_id":"398495662","title":"Colored Rectangles"}
 {"accepted_at":1794626466.0,"account_id":"a11","difficulty":1800,"observed_at":1794920540.7627742,"problem_id":"1398D","submission_id":"398495750","title":"Colored Rectangles"}
-{"accepted_at":1794753625.0,"account_id":"a11","difficulty":null,"observed_at":1794920540.7627044,"problem_id":"2285A","submission_id":"398665607","title":"Composite Permutation"}
-{"accepted_at":1794755530.0,"account_id":"a11","difficulty":null,"observed_at":1794920540.7626772,"problem_id":"2285B","submission_id":"398679252","title":"Diverse String"}
-{"accepted_at":1794758422.0,"account_id":"a11","difficulty":null,"observed_at":1794920540.7625284,"problem_id":"2285C","submission_id":"398691198","title":"Max Substitution"}
+{"accepted_at":1794753625.0,"account_id":"a11","difficulty":800,"observed_at":1794920540.7627044,"problem_id":"2285A","submission_id":"398665607","title":"Composite Permutation"}
+{"accepted_at":1794755530.0,"account_id":"a11","difficulty":1100,"observed_at":1794920540.7626772,"problem_id":"2285B","submission_id":"398679252","title":"Diverse String"}
+{"accepted_at":1794758422.0,"account_id":"a11","difficulty":1400,"observed_at":1794920540.7625284,"problem_id":"2285C","submission_id":"398691198","title":"Max Substitution"}
 {"accepted_at":1794929114.0,"account_id":"a11","difficulty":1600,"observed_at":1794929724.6696963,"problem_id":"722C","submission_id":"398957321","title":"Destroying Array"}
 {"accepted_at":1795338670.0,"account_id":"a11","difficulty":null,"observed_at":1795338957.2434855,"problem_id":"2289A","submission_id":"399448520","title":"Problem from Dolgoderevenskoye"}
 {"accepted_at":1795339289.0,"account_id":"a11","difficulty":null,"observed_at":1795339564.3096814,"problem_id":"2289B","submission_id":"399452266","title":"Problem from Chebarkul"}
@@ -2128,7 +2128,7 @@
 {"accepted_at":1792811035.0,"account_id":"a12","difficulty":5,"observed_at":1792811468.6647596,"problem_id":"P3805","submission_id":"305194976","title":"【模板】Manacher"}
 {"accepted_at":1794496356.0,"account_id":"a14","difficulty":null,"observed_at":1794920754.8635902,"problem_id":"2290A","submission_id":"398291822","title":"Three Piles"}
 {"accepted_at":1794497602.0,"account_id":"a14","difficulty":null,"observed_at":1794920754.863549,"problem_id":"2290B","submission_id":"398309299","title":"Stubborn Pen"}
-{"accepted_at":1794756168.0,"account_id":"a14","difficulty":null,"observed_at":1794920754.8634255,"problem_id":"2285A","submission_id":"398682176","title":"Composite Permutation"}
+{"accepted_at":1794756168.0,"account_id":"a14","difficulty":800,"observed_at":1794920754.8634255,"problem_id":"2285A","submission_id":"398682176","title":"Composite Permutation"}
 {"accepted_at":1795834600.0,"account_id":"a14","difficulty":1100,"observed_at":1795835188.3903801,"problem_id":"313B","submission_id":"400145619","title":"Ilya and Queries"}
 {"accepted_at":1795837376.0,"account_id":"a14","difficulty":1500,"observed_at":1795837623.6752062,"problem_id":"276C","submission_id":"400148197","title":"Little Girl and Maximum Sum"}
 {"accepted_at":1760371539.0,"account_id":"a15","difficulty":2,"observed_at":1792153181.8226588,"problem_id":"P3984","submission_id":"240431884","title":"高兴的津津"}
@@ -4297,25 +4297,25 @@
 {"accepted_at":1792806134.0,"account_id":"a24","difficulty":1900,"observed_at":1792806450.2447467,"problem_id":"817D","submission_id":"395779399","title":"Imbalanced Array"}
 {"accepted_at":1792925882.0,"account_id":"a24","difficulty":800,"observed_at":1792926214.9038181,"problem_id":"2277A","submission_id":"395973537","title":"Subset Selecting"}
 {"accepted_at":1792926407.0,"account_id":"a24","difficulty":900,"observed_at":1792926823.90619,"problem_id":"2277B","submission_id":"395974513","title":"Sequence Decreasing"}
-{"accepted_at":1792929042.0,"account_id":"a24","difficulty":null,"observed_at":1792929276.8049753,"problem_id":"2277C","submission_id":"395978982","title":"Edge Addeleting"}
-{"accepted_at":1792997396.0,"account_id":"a24","difficulty":null,"observed_at":1792997759.9160414,"problem_id":"2277D1","submission_id":"396068638","title":"Number Operating (Easy Version)"}
+{"accepted_at":1792929042.0,"account_id":"a24","difficulty":1300,"observed_at":1792929276.8049753,"problem_id":"2277C","submission_id":"395978982","title":"Edge Addeleting"}
+{"accepted_at":1792997396.0,"account_id":"a24","difficulty":1700,"observed_at":1792997759.9160414,"problem_id":"2277D1","submission_id":"396068638","title":"Number Operating (Easy Version)"}
 {"accepted_at":1793017708.0,"account_id":"a24","difficulty":2200,"observed_at":1793017893.8556848,"problem_id":"86B","submission_id":"396104642","title":"Tetris revisited"}
 {"accepted_at":1793017823.0,"account_id":"a24","difficulty":2200,"observed_at":1793017893.8555717,"problem_id":"86B","submission_id":"396104850","title":"Tetris revisited"}
 {"accepted_at":1793019256.0,"account_id":"a24","difficulty":2200,"observed_at":1793019729.5102267,"problem_id":"86B","submission_id":"396107413","title":"Tetris revisited"}
 {"accepted_at":1793019362.0,"account_id":"a24","difficulty":2200,"observed_at":1793019729.5101156,"problem_id":"86B","submission_id":"396107638","title":"Tetris revisited"}
 {"accepted_at":1793098782.0,"account_id":"a24","difficulty":800,"observed_at":1793099061.8293495,"problem_id":"2272A","submission_id":"396275935","title":"Maximize One MEX"}
 {"accepted_at":1793099700.0,"account_id":"a24","difficulty":1000,"observed_at":1793100306.0354238,"problem_id":"2272B","submission_id":"396277786","title":"Frogs Jump"}
-{"accepted_at":1793103905.0,"account_id":"a24","difficulty":null,"observed_at":1793103981.7106376,"problem_id":"2272D","submission_id":"396288728","title":"Connecting the Conflicts"}
-{"accepted_at":1793108335.0,"account_id":"a24","difficulty":null,"observed_at":1793108875.9545462,"problem_id":"2272C","submission_id":"396297662","title":"Yet Another Black Cell Problem"}
+{"accepted_at":1793103905.0,"account_id":"a24","difficulty":1700,"observed_at":1793103981.7106376,"problem_id":"2272D","submission_id":"396288728","title":"Connecting the Conflicts"}
+{"accepted_at":1793108335.0,"account_id":"a24","difficulty":1300,"observed_at":1793108875.9545462,"problem_id":"2272C","submission_id":"396297662","title":"Yet Another Black Cell Problem"}
 {"accepted_at":1793618749.0,"account_id":"a24","difficulty":800,"observed_at":1793619067.4946263,"problem_id":"2256A","submission_id":"397112043","title":"Three Numbers on the Blackboard"}
 {"accepted_at":1793620123.0,"account_id":"a24","difficulty":1000,"observed_at":1793620284.314811,"problem_id":"2256B","submission_id":"397114158","title":"Domino Tiles"}
 {"accepted_at":1793620973.0,"account_id":"a24","difficulty":1200,"observed_at":1793621504.1079996,"problem_id":"2256C","submission_id":"397115595","title":"Hot Potatoes at the Fairy Warehouse"}
 {"accepted_at":1793625340.0,"account_id":"a24","difficulty":1600,"observed_at":1793625766.2973397,"problem_id":"2256D","submission_id":"397123554","title":"A Ribbon for Tomorrow"}
 {"accepted_at":1794308925.0,"account_id":"a24","difficulty":800,"observed_at":1794920698.5104005,"problem_id":"2284A1","submission_id":"398022639","title":"15K4JR3B (Easy Version)"}
-{"accepted_at":1794309461.0,"account_id":"a24","difficulty":null,"observed_at":1794920698.5103774,"problem_id":"2284A2","submission_id":"398023477","title":"15K4JR3B (Hard Version)"}
-{"accepted_at":1794310107.0,"account_id":"a24","difficulty":null,"observed_at":1794920698.5103443,"problem_id":"2284B","submission_id":"398024413","title":"Introduction to the Niche Internet"}
-{"accepted_at":1794311092.0,"account_id":"a24","difficulty":null,"observed_at":1794920698.5103216,"problem_id":"2284C1","submission_id":"398025763","title":"Disgusting + GCD (Constructive Version)"}
-{"accepted_at":1794320410.0,"account_id":"a24","difficulty":null,"observed_at":1794920698.5102973,"problem_id":"2284C2","submission_id":"398043185","title":"Disgusting + GCD (Checker Version)"}
+{"accepted_at":1794309461.0,"account_id":"a24","difficulty":800,"observed_at":1794920698.5103774,"problem_id":"2284A2","submission_id":"398023477","title":"15K4JR3B (Hard Version)"}
+{"accepted_at":1794310107.0,"account_id":"a24","difficulty":1100,"observed_at":1794920698.5103443,"problem_id":"2284B","submission_id":"398024413","title":"Introduction to the Niche Internet"}
+{"accepted_at":1794311092.0,"account_id":"a24","difficulty":1300,"observed_at":1794920698.5103216,"problem_id":"2284C1","submission_id":"398025763","title":"Disgusting + GCD (Constructive Version)"}
+{"accepted_at":1794320410.0,"account_id":"a24","difficulty":1700,"observed_at":1794920698.5102973,"problem_id":"2284C2","submission_id":"398043185","title":"Disgusting + GCD (Checker Version)"}
 {"accepted_at":1794617935.0,"account_id":"a24","difficulty":1400,"observed_at":1794920698.5102658,"problem_id":"538B","submission_id":"398490298","title":"Quasi Binary"}
 {"accepted_at":1794617973.0,"account_id":"a24","difficulty":1400,"observed_at":1794920698.5102441,"problem_id":"538B","submission_id":"398490312","title":"Quasi Binary"}
 {"accepted_at":1794620182.0,"account_id":"a24","difficulty":1600,"observed_at":1794920698.5102217,"problem_id":"643B","submission_id":"398491256","title":"Bear and Two Paths"}
@@ -4325,10 +4325,10 @@
 {"accepted_at":1794625307.0,"account_id":"a24","difficulty":2100,"observed_at":1794920698.5101209,"problem_id":"1486D","submission_id":"398495026","title":"Max Median"}
 {"accepted_at":1794625978.0,"account_id":"a24","difficulty":1200,"observed_at":1794920698.5100958,"problem_id":"1355B","submission_id":"398495434","title":"Young Explorers"}
 {"accepted_at":1794626961.0,"account_id":"a24","difficulty":1800,"observed_at":1794920698.5100708,"problem_id":"1398D","submission_id":"398496054","title":"Colored Rectangles"}
-{"accepted_at":1794830237.0,"account_id":"a24","difficulty":null,"observed_at":1794920698.510009,"problem_id":"2285A","submission_id":"398772788","title":"Composite Permutation"}
-{"accepted_at":1794831362.0,"account_id":"a24","difficulty":null,"observed_at":1794920698.5099673,"problem_id":"2285B","submission_id":"398774769","title":"Diverse String"}
-{"accepted_at":1794834482.0,"account_id":"a24","difficulty":null,"observed_at":1794920698.509849,"problem_id":"2285C","submission_id":"398780355","title":"Max Substitution"}
-{"accepted_at":1794934336.0,"account_id":"a24","difficulty":null,"observed_at":1794934788.876492,"problem_id":"2285D","submission_id":"398967262","title":"Reverse Partition"}
+{"accepted_at":1794830237.0,"account_id":"a24","difficulty":800,"observed_at":1794920698.510009,"problem_id":"2285A","submission_id":"398772788","title":"Composite Permutation"}
+{"accepted_at":1794831362.0,"account_id":"a24","difficulty":1100,"observed_at":1794920698.5099673,"problem_id":"2285B","submission_id":"398774769","title":"Diverse String"}
+{"accepted_at":1794834482.0,"account_id":"a24","difficulty":1400,"observed_at":1794920698.509849,"problem_id":"2285C","submission_id":"398780355","title":"Max Substitution"}
+{"accepted_at":1794934336.0,"account_id":"a24","difficulty":1800,"observed_at":1794934788.876492,"problem_id":"2285D","submission_id":"398967262","title":"Reverse Partition"}
 {"accepted_at":1795002329.0,"account_id":"a24","difficulty":null,"observed_at":1795002487.1526682,"problem_id":"2290G2","submission_id":"399036046","title":"Lakeside Trail (Hard Version)"}
 {"accepted_at":1795007380.0,"account_id":"a24","difficulty":null,"observed_at":1795007968.9733994,"problem_id":"2290H","submission_id":"399044780","title":"Extra Road"}
 {"accepted_at":1795273526.0,"account_id":"a24","difficulty":null,"observed_at":1795273832.3426309,"problem_id":"2288A","submission_id":"399368065","title":"Youmu Konpaku and the Duel"}
@@ -4404,8 +4404,8 @@
 {"accepted_at":1792559913.0,"account_id":"a27","difficulty":null,"observed_at":1792560376.2997425,"problem_id":"104128I","submission_id":"395416395","title":"Perfect Palindrome"}
 {"accepted_at":1792563998.0,"account_id":"a27","difficulty":null,"observed_at":1792564106.5633461,"problem_id":"104128G","submission_id":"395422014","title":"Inscryption"}
 {"accepted_at":1792808893.0,"account_id":"a27","difficulty":1900,"observed_at":1792809067.5750794,"problem_id":"817D","submission_id":"395781205","title":"Imbalanced Array"}
-{"accepted_at":1794754153.0,"account_id":"a27","difficulty":null,"observed_at":1794920643.125733,"problem_id":"2285A","submission_id":"398671030","title":"Composite Permutation"}
-{"accepted_at":1794758283.0,"account_id":"a27","difficulty":null,"observed_at":1794920643.1255958,"problem_id":"2285B","submission_id":"398690666","title":"Diverse String"}
+{"accepted_at":1794754153.0,"account_id":"a27","difficulty":800,"observed_at":1794920643.125733,"problem_id":"2285A","submission_id":"398671030","title":"Composite Permutation"}
+{"accepted_at":1794758283.0,"account_id":"a27","difficulty":1100,"observed_at":1794920643.1255958,"problem_id":"2285B","submission_id":"398690666","title":"Diverse String"}
 {"accepted_at":1795094405.0,"account_id":"a27","difficulty":1400,"observed_at":1795094469.4715374,"problem_id":"2276D","submission_id":"399139127","title":"Caveman"}
 {"accepted_at":1795163059.0,"account_id":"a27","difficulty":null,"observed_at":1795163523.0983279,"problem_id":"106794A","submission_id":"399208045","title":"Hastorius and the Haunted Candies"}
 {"accepted_at":1795163938.0,"account_id":"a27","difficulty":null,"observed_at":1795164160.200028,"problem_id":"106794B","submission_id":"399209220","title":"Pregame"}
@@ -8251,7 +8251,7 @@
 {"accepted_at":1794620247.0,"account_id":"a36","difficulty":1400,"observed_at":1794920721.0995805,"problem_id":"538B","submission_id":"398491281","title":"Quasi Binary"}
 {"accepted_at":1794622627.0,"account_id":"a36","difficulty":1600,"observed_at":1794920721.0995579,"problem_id":"643B","submission_id":"398492860","title":"Bear and Two Paths"}
 {"accepted_at":1794624489.0,"account_id":"a36","difficulty":1200,"observed_at":1794920721.0995307,"problem_id":"1355B","submission_id":"398494528","title":"Young Explorers"}
-{"accepted_at":1794755256.0,"account_id":"a36","difficulty":null,"observed_at":1794920721.099382,"problem_id":"2285A","submission_id":"398677856","title":"Composite Permutation"}
+{"accepted_at":1794755256.0,"account_id":"a36","difficulty":800,"observed_at":1794920721.099382,"problem_id":"2285A","submission_id":"398677856","title":"Composite Permutation"}
 {"accepted_at":1795792543.0,"account_id":"a36","difficulty":null,"observed_at":1795792952.0950327,"problem_id":"2292A","submission_id":"400034411","title":"Picnic for Two"}
 {"accepted_at":1795795717.0,"account_id":"a36","difficulty":null,"observed_at":1795795736.8017292,"problem_id":"2292B","submission_id":"400055133","title":"Grapefruit Juice"}
 {"accepted_at":1795834577.0,"account_id":"a36","difficulty":1100,"observed_at":1795834957.9730687,"problem_id":"313B","submission_id":"400145602","title":"Ilya and Queries"}
@@ -8317,11 +8317,11 @@
 {"accepted_at":1793013432.0,"account_id":"a40","difficulty":1900,"observed_at":1793013697.0735204,"problem_id":"817D","submission_id":"396096651","title":"Imbalanced Array"}
 {"accepted_at":1793030407.0,"account_id":"a40","difficulty":800,"observed_at":1793030857.9730785,"problem_id":"2272A","submission_id":"396159405","title":"Maximize One MEX"}
 {"accepted_at":1793203707.0,"account_id":"a40","difficulty":800,"observed_at":1793203821.605027,"problem_id":"2272A","submission_id":"396454431","title":"Maximize One MEX"}
-{"accepted_at":1793458295.0,"account_id":"a40","difficulty":null,"observed_at":1793458943.0216563,"problem_id":"2278A","submission_id":"396822962","title":"Fraction and Six"}
-{"accepted_at":1793458936.0,"account_id":"a40","difficulty":null,"observed_at":1793458943.0215085,"problem_id":"2278B","submission_id":"396836220","title":"Stakes and Shapes"}
-{"accepted_at":1793460201.0,"account_id":"a40","difficulty":null,"observed_at":1793460806.674537,"problem_id":"2278C","submission_id":"396858023","title":"Math and Physics"}
-{"accepted_at":1793534230.0,"account_id":"a40","difficulty":null,"observed_at":1793534451.8881588,"problem_id":"2278D","submission_id":"397006195","title":"Lock and Unlock"}
-{"accepted_at":1793628960.0,"account_id":"a40","difficulty":null,"observed_at":1794920436.866761,"problem_id":"2278E","submission_id":"397130139","title":"Swap and Negate"}
+{"accepted_at":1793458295.0,"account_id":"a40","difficulty":800,"observed_at":1793458943.0216563,"problem_id":"2278A","submission_id":"396822962","title":"Fraction and Six"}
+{"accepted_at":1793458936.0,"account_id":"a40","difficulty":800,"observed_at":1793458943.0215085,"problem_id":"2278B","submission_id":"396836220","title":"Stakes and Shapes"}
+{"accepted_at":1793460201.0,"account_id":"a40","difficulty":1000,"observed_at":1793460806.674537,"problem_id":"2278C","submission_id":"396858023","title":"Math and Physics"}
+{"accepted_at":1793534230.0,"account_id":"a40","difficulty":1200,"observed_at":1793534451.8881588,"problem_id":"2278D","submission_id":"397006195","title":"Lock and Unlock"}
+{"accepted_at":1793628960.0,"account_id":"a40","difficulty":1400,"observed_at":1794920436.866761,"problem_id":"2278E","submission_id":"397130139","title":"Swap and Negate"}
 {"accepted_at":1793967268.0,"account_id":"a40","difficulty":1300,"observed_at":1794920436.8667374,"problem_id":"1005C","submission_id":"397569129","title":"Summarize to the Power of Two"}
 {"accepted_at":1794294455.0,"account_id":"a40","difficulty":1800,"observed_at":1794920436.8667119,"problem_id":"1225D","submission_id":"398001763","title":"Power Products"}
 {"accepted_at":1794495084.0,"account_id":"a40","difficulty":null,"observed_at":1794920436.8666515,"problem_id":"2290A","submission_id":"398267653","title":"Three Piles"}
@@ -9013,14 +9013,14 @@
 {"accepted_at":1793778288.0,"account_id":"a43","difficulty":900,"observed_at":1793778684.5191414,"problem_id":"2277B","submission_id":"397304591","title":"Sequence Decreasing"}
 {"accepted_at":1793779744.0,"account_id":"a43","difficulty":1300,"observed_at":1793779915.1922345,"problem_id":"2277C","submission_id":"397306865","title":"Edge Addeleting"}
 {"accepted_at":1793781944.0,"account_id":"a43","difficulty":1700,"observed_at":1793782532.3713026,"problem_id":"2277D1","submission_id":"397310192","title":"Number Operating (Easy Version)"}
-{"accepted_at":1793859475.0,"account_id":"a43","difficulty":null,"observed_at":1793859974.2636027,"problem_id":"2272D","submission_id":"397439544","title":"Connecting the Conflicts"}
-{"accepted_at":1793865533.0,"account_id":"a43","difficulty":null,"observed_at":1793866146.7219486,"problem_id":"2272E","submission_id":"397447625","title":"Memory Cell Interception"}
+{"accepted_at":1793859475.0,"account_id":"a43","difficulty":1700,"observed_at":1793859974.2636027,"problem_id":"2272D","submission_id":"397439544","title":"Connecting the Conflicts"}
+{"accepted_at":1793865533.0,"account_id":"a43","difficulty":2100,"observed_at":1793866146.7219486,"problem_id":"2272E","submission_id":"397447625","title":"Memory Cell Interception"}
 {"accepted_at":1793877552.0,"account_id":"a43","difficulty":1800,"observed_at":1793877791.353531,"problem_id":"2275F","submission_id":"397465433","title":"Tea Blend"}
 {"accepted_at":1794018905.0,"account_id":"a43","difficulty":800,"observed_at":1794920520.5047874,"problem_id":"2284A1","submission_id":"397673074","title":"15K4JR3B (Easy Version)"}
 {"accepted_at":1794019285.0,"account_id":"a43","difficulty":800,"observed_at":1794920520.5047653,"problem_id":"2284A2","submission_id":"397673363","title":"15K4JR3B (Hard Version)"}
 {"accepted_at":1794020521.0,"account_id":"a43","difficulty":1100,"observed_at":1794920520.5047424,"problem_id":"2284B","submission_id":"397675515","title":"Introduction to the Niche Internet"}
-{"accepted_at":1794021296.0,"account_id":"a43","difficulty":null,"observed_at":1794920520.50472,"problem_id":"2284C1","submission_id":"397676053","title":"Disgusting + GCD (Constructive Version)"}
-{"accepted_at":1794023482.0,"account_id":"a43","difficulty":null,"observed_at":1794920520.504695,"problem_id":"2284C2","submission_id":"397677885","title":"Disgusting + GCD (Checker Version)"}
+{"accepted_at":1794021296.0,"account_id":"a43","difficulty":1300,"observed_at":1794920520.50472,"problem_id":"2284C1","submission_id":"397676053","title":"Disgusting + GCD (Constructive Version)"}
+{"accepted_at":1794023482.0,"account_id":"a43","difficulty":1700,"observed_at":1794920520.504695,"problem_id":"2284C2","submission_id":"397677885","title":"Disgusting + GCD (Checker Version)"}
 {"accepted_at":1794044897.0,"account_id":"a43","difficulty":null,"observed_at":1794920520.5046628,"problem_id":"104901M","submission_id":"397708453","title":"Almost Convex"}
 {"accepted_at":1794050515.0,"account_id":"a43","difficulty":1900,"observed_at":1794920520.5045464,"problem_id":"1353E","submission_id":"397716907","title":"K-periodic Garland"}
 {"accepted_at":1696602220.0,"account_id":"a44","difficulty":2,"observed_at":1792158462.218047,"problem_id":"P1002","submission_id":"128071541","title":"[NOIP 2002 普及组] 过河卒"}
@@ -10147,7 +10147,7 @@
 {"accepted_at":1793704579.0,"account_id":"a48","difficulty":1000,"observed_at":1793705034.4623952,"problem_id":"2278C","submission_id":"397223890","title":"Math and Physics"}
 {"accepted_at":1793706356.0,"account_id":"a48","difficulty":1200,"observed_at":1793706903.1221344,"problem_id":"2278D","submission_id":"397226872","title":"Lock and Unlock"}
 {"accepted_at":1793707740.0,"account_id":"a48","difficulty":1400,"observed_at":1793708141.5528889,"problem_id":"2278E","submission_id":"397229204","title":"Swap and Negate"}
-{"accepted_at":1793776425.0,"account_id":"a48","difficulty":null,"observed_at":1793776793.0962174,"problem_id":"2278G","submission_id":"397301780","title":"0s and 1s"}
+{"accepted_at":1793776425.0,"account_id":"a48","difficulty":2200,"observed_at":1793776793.0962174,"problem_id":"2278G","submission_id":"397301780","title":"0s and 1s"}
 {"accepted_at":1793777456.0,"account_id":"a48","difficulty":800,"observed_at":1793778041.5387948,"problem_id":"2261A","submission_id":"397303323","title":"Hey, It's Me, Souvlakity"}
 {"accepted_at":1793778240.0,"account_id":"a48","difficulty":1100,"observed_at":1793778652.2382345,"problem_id":"2261B","submission_id":"397304511","title":"What's the Capital of France?"}
 {"accepted_at":1793778797.0,"account_id":"a48","difficulty":1000,"observed_at":1793779260.3585925,"problem_id":"2261C","submission_id":"397305369","title":"I Know About a Million Things"}
@@ -10775,9 +10775,9 @@
 {"accepted_at":1794513806.0,"account_id":"a51","difficulty":1500,"observed_at":1794920654.4300964,"problem_id":"2222C","submission_id":"398366916","title":"Median Partition"}
 {"accepted_at":1794515637.0,"account_id":"a51","difficulty":1400,"observed_at":1794920654.4300637,"problem_id":"2219A","submission_id":"398368546","title":"Grid L"}
 {"accepted_at":1794732170.0,"account_id":"a51","difficulty":1400,"observed_at":1794920654.4300222,"problem_id":"2204D","submission_id":"398629075","title":"Alternating Path"}
-{"accepted_at":1794753870.0,"account_id":"a51","difficulty":null,"observed_at":1794920654.429963,"problem_id":"2285A","submission_id":"398668367","title":"Composite Permutation"}
-{"accepted_at":1794756848.0,"account_id":"a51","difficulty":null,"observed_at":1794920654.429936,"problem_id":"2285C","submission_id":"398685113","title":"Max Substitution"}
-{"accepted_at":1794759252.0,"account_id":"a51","difficulty":null,"observed_at":1794920654.4298,"problem_id":"2285B","submission_id":"398694115","title":"Diverse String"}
+{"accepted_at":1794753870.0,"account_id":"a51","difficulty":800,"observed_at":1794920654.429963,"problem_id":"2285A","submission_id":"398668367","title":"Composite Permutation"}
+{"accepted_at":1794756848.0,"account_id":"a51","difficulty":1400,"observed_at":1794920654.429936,"problem_id":"2285C","submission_id":"398685113","title":"Max Substitution"}
+{"accepted_at":1794759252.0,"account_id":"a51","difficulty":1100,"observed_at":1794920654.4298,"problem_id":"2285B","submission_id":"398694115","title":"Diverse String"}
 {"accepted_at":1795014273.0,"account_id":"a51","difficulty":1300,"observed_at":1795014884.5920877,"problem_id":"2201A1","submission_id":"399058882","title":"Lost Civilization (Easy Version)"}
 {"accepted_at":1795021417.0,"account_id":"a51","difficulty":1500,"observed_at":1795021582.9833272,"problem_id":"2200E","submission_id":"399065114","title":"Divisive Battle"}
 {"accepted_at":1795094795.0,"account_id":"a51","difficulty":1300,"observed_at":1795095025.4342005,"problem_id":"2200D","submission_id":"399139832","title":"Portal"}
@@ -11402,7 +11402,7 @@
 {"accepted_at":1794499240.0,"account_id":"a59","difficulty":null,"observed_at":1794920429.8103302,"problem_id":"2290E","submission_id":"398326902","title":"Avalanche"}
 {"accepted_at":1794501880.0,"account_id":"a59","difficulty":null,"observed_at":1794920429.810196,"problem_id":"2290F","submission_id":"398347606","title":"Value Counters"}
 {"accepted_at":1794988571.0,"account_id":"a59","difficulty":800,"observed_at":1794988760.4747987,"problem_id":"2284A1","submission_id":"399016125","title":"15K4JR3B (Easy Version)"}
-{"accepted_at":1795069075.0,"account_id":"a59","difficulty":null,"observed_at":1795069163.5473104,"problem_id":"2285A","submission_id":"399100442","title":"Composite Permutation"}
+{"accepted_at":1795069075.0,"account_id":"a59","difficulty":800,"observed_at":1795069163.5473104,"problem_id":"2285A","submission_id":"399100442","title":"Composite Permutation"}
 {"accepted_at":1795250556.0,"account_id":"a59","difficulty":800,"observed_at":1795250857.2174244,"problem_id":"2284A2","submission_id":"399313215","title":"15K4JR3B (Hard Version)"}
 {"accepted_at":1795272810.0,"account_id":"a59","difficulty":null,"observed_at":1795273394.2170649,"problem_id":"2288A","submission_id":"399363818","title":"Youmu Konpaku and the Duel"}
 {"accepted_at":1795275486.0,"account_id":"a59","difficulty":null,"observed_at":1795275831.0309625,"problem_id":"2288B1","submission_id":"399379046","title":"Yukari Yakumo and the Boundary Stones (Easy Version)"}
@@ -11413,7 +11413,7 @@
 {"accepted_at":1795792207.0,"account_id":"a59","difficulty":null,"observed_at":1795792619.158389,"problem_id":"2292C","submission_id":"400031452","title":"Finding Shapes in the Clouds"}
 {"accepted_at":1795794718.0,"account_id":"a59","difficulty":null,"observed_at":1795795080.7210407,"problem_id":"2292D","submission_id":"400049667","title":"Unexpected Precipitation"}
 {"accepted_at":1795853328.0,"account_id":"a59","difficulty":1000,"observed_at":1795853644.5176468,"problem_id":"2278C","submission_id":"400175879","title":"Math and Physics"}
-{"accepted_at":1796192602.0,"account_id":"a59","difficulty":null,"observed_at":1796193146.814558,"problem_id":"2285C","submission_id":"400590159","title":"Max Substitution"}
+{"accepted_at":1796192602.0,"account_id":"a59","difficulty":1400,"observed_at":1796193146.814558,"problem_id":"2285C","submission_id":"400590159","title":"Max Substitution"}
 {"accepted_at":1796372366.0,"account_id":"a59","difficulty":1200,"observed_at":1796372396.650612,"problem_id":"2278D","submission_id":"400809353","title":"Lock and Unlock"}
 {"accepted_at":1796387900.0,"account_id":"a59","difficulty":1400,"observed_at":1796388420.3176215,"problem_id":"2276D","submission_id":"400832921","title":"Caveman"}
 {"accepted_at":1760525477.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8009367,"problem_id":"B2002","submission_id":"240704304","title":"Hello,World!"}
@@ -11884,8 +11884,8 @@
 {"accepted_at":1792842109.0,"account_id":"a62","difficulty":1900,"observed_at":1792842589.3871424,"problem_id":"817D","submission_id":"395844495","title":"Imbalanced Array"}
 {"accepted_at":1792844388.0,"account_id":"a62","difficulty":null,"observed_at":1792844431.072848,"problem_id":"2277A","submission_id":"395856612","title":"Subset Selecting"}
 {"accepted_at":1792847006.0,"account_id":"a62","difficulty":null,"observed_at":1792847474.501458,"problem_id":"2277B","submission_id":"395866642","title":"Sequence Decreasing"}
-{"accepted_at":1793458409.0,"account_id":"a62","difficulty":null,"observed_at":1793458426.005807,"problem_id":"2278A","submission_id":"396825486","title":"Fraction and Six"}
-{"accepted_at":1793460396.0,"account_id":"a62","difficulty":null,"observed_at":1793460937.125755,"problem_id":"2278B","submission_id":"396860875","title":"Stakes and Shapes"}
+{"accepted_at":1793458409.0,"account_id":"a62","difficulty":800,"observed_at":1793458426.005807,"problem_id":"2278A","submission_id":"396825486","title":"Fraction and Six"}
+{"accepted_at":1793460396.0,"account_id":"a62","difficulty":800,"observed_at":1793460937.125755,"problem_id":"2278B","submission_id":"396860875","title":"Stakes and Shapes"}
 {"accepted_at":1793493272.0,"account_id":"a62","difficulty":800,"observed_at":1793493575.8570642,"problem_id":"1703C","submission_id":"396938059","title":"Cypher"}
 {"accepted_at":1793493744.0,"account_id":"a62","difficulty":1300,"observed_at":1793494186.1518538,"problem_id":"600B","submission_id":"396938215","title":"Queries about less or equal elements"}
 {"accepted_at":1793500287.0,"account_id":"a62","difficulty":1000,"observed_at":1793500885.2372231,"problem_id":"742A","submission_id":"396941455","title":"Arpa’s hard exam and Mehrdad’s naive cheat"}
@@ -11897,10 +11897,10 @@
 {"accepted_at":1793702241.0,"account_id":"a62","difficulty":1000,"observed_at":1793702596.093768,"problem_id":"1690D","submission_id":"397220454","title":"Black and White Stripe"}
 {"accepted_at":1793705188.0,"account_id":"a62","difficulty":1600,"observed_at":1793705700.047411,"problem_id":"2258B2","submission_id":"397224880","title":"Carrot Chopdown (Hard Version)"}
 {"accepted_at":1793722216.0,"account_id":"a62","difficulty":1100,"observed_at":1793722297.4133139,"problem_id":"456A","submission_id":"397256122","title":"Laptops"}
-{"accepted_at":1793804131.0,"account_id":"a62","difficulty":null,"observed_at":1793804254.3983777,"problem_id":"2283A","submission_id":"397350657","title":"Numbers on the Board"}
-{"accepted_at":1793806704.0,"account_id":"a62","difficulty":null,"observed_at":1793806723.8227327,"problem_id":"2283B","submission_id":"397373970","title":"Rhythmic String"}
-{"accepted_at":1793888527.0,"account_id":"a62","difficulty":null,"observed_at":1793888573.5890288,"problem_id":"2283C","submission_id":"397484030","title":"Big XOR"}
-{"accepted_at":1793976111.0,"account_id":"a62","difficulty":null,"observed_at":1793976247.3147488,"problem_id":"2284A1","submission_id":"397588489","title":"15K4JR3B (Easy Version)"}
+{"accepted_at":1793804131.0,"account_id":"a62","difficulty":800,"observed_at":1793804254.3983777,"problem_id":"2283A","submission_id":"397350657","title":"Numbers on the Board"}
+{"accepted_at":1793806704.0,"account_id":"a62","difficulty":800,"observed_at":1793806723.8227327,"problem_id":"2283B","submission_id":"397373970","title":"Rhythmic String"}
+{"accepted_at":1793888527.0,"account_id":"a62","difficulty":1300,"observed_at":1793888573.5890288,"problem_id":"2283C","submission_id":"397484030","title":"Big XOR"}
+{"accepted_at":1793976111.0,"account_id":"a62","difficulty":800,"observed_at":1793976247.3147488,"problem_id":"2284A1","submission_id":"397588489","title":"15K4JR3B (Easy Version)"}
 {"accepted_at":1794133589.0,"account_id":"a62","difficulty":800,"observed_at":1794920703.2395885,"problem_id":"2009A","submission_id":"397836052","title":"Minimize!"}
 {"accepted_at":1794133890.0,"account_id":"a62","difficulty":800,"observed_at":1794920703.239567,"problem_id":"2009B","submission_id":"397836408","title":"osu!mania"}
 {"accepted_at":1794134551.0,"account_id":"a62","difficulty":1100,"observed_at":1794920703.239545,"problem_id":"2009C","submission_id":"397837273","title":"The Legend of Freya the Frog"}
@@ -11920,8 +11920,8 @@
 {"accepted_at":1794619559.0,"account_id":"a62","difficulty":1400,"observed_at":1794920703.2391977,"problem_id":"538B","submission_id":"398490978","title":"Quasi Binary"}
 {"accepted_at":1794642323.0,"account_id":"a62","difficulty":1800,"observed_at":1794920703.239172,"problem_id":"1398D","submission_id":"398514033","title":"Colored Rectangles"}
 {"accepted_at":1794642650.0,"account_id":"a62","difficulty":1800,"observed_at":1794920703.2391388,"problem_id":"1398D","submission_id":"398514584","title":"Colored Rectangles"}
-{"accepted_at":1794796785.0,"account_id":"a62","difficulty":null,"observed_at":1794920703.2390726,"problem_id":"2285A","submission_id":"398734997","title":"Composite Permutation"}
-{"accepted_at":1794828446.0,"account_id":"a62","difficulty":null,"observed_at":1794920703.2389524,"problem_id":"2285B","submission_id":"398769969","title":"Diverse String"}
+{"accepted_at":1794796785.0,"account_id":"a62","difficulty":800,"observed_at":1794920703.2390726,"problem_id":"2285A","submission_id":"398734997","title":"Composite Permutation"}
+{"accepted_at":1794828446.0,"account_id":"a62","difficulty":1100,"observed_at":1794920703.2389524,"problem_id":"2285B","submission_id":"398769969","title":"Diverse String"}
 {"accepted_at":1794923966.0,"account_id":"a62","difficulty":1300,"observed_at":1794924374.393575,"problem_id":"1476B","submission_id":"398947006","title":"Inflation"}
 {"accepted_at":1794928757.0,"account_id":"a62","difficulty":1400,"observed_at":1794929274.5457284,"problem_id":"816B","submission_id":"398956733","title":"Karen and Coffee"}
 {"accepted_at":1795010804.0,"account_id":"a62","difficulty":800,"observed_at":1795011368.10034,"problem_id":"2167A","submission_id":"399055357","title":"Square?"}
@@ -12328,14 +12328,14 @@
 {"accepted_at":1792378812.0,"account_id":"a67","difficulty":1100,"observed_at":1792379313.7289014,"problem_id":"2261B","submission_id":"395164137","title":"What's the Capital of France?"}
 {"accepted_at":1792379988.0,"account_id":"a67","difficulty":1000,"observed_at":1792380522.7590766,"problem_id":"2261C","submission_id":"395165075","title":"I Know About a Million Things"}
 {"accepted_at":1792385745.0,"account_id":"a67","difficulty":1300,"observed_at":1792386107.849242,"problem_id":"2261D1","submission_id":"395170094","title":"Come Be My Friend, Don't Be So Scared (Easy Version)"}
-{"accepted_at":1793081702.0,"account_id":"a67","difficulty":null,"observed_at":1793081973.7559588,"problem_id":"2272B","submission_id":"396245425","title":"Frogs Jump"}
-{"accepted_at":1793085539.0,"account_id":"a67","difficulty":null,"observed_at":1793085627.9434423,"problem_id":"2272C","submission_id":"396251458","title":"Yet Another Black Cell Problem"}
-{"accepted_at":1794032415.0,"account_id":"a67","difficulty":null,"observed_at":1794920743.4861307,"problem_id":"2284A1","submission_id":"397687152","title":"15K4JR3B (Easy Version)"}
-{"accepted_at":1794033062.0,"account_id":"a67","difficulty":null,"observed_at":1794920743.4861078,"problem_id":"2284A2","submission_id":"397688067","title":"15K4JR3B (Hard Version)"}
-{"accepted_at":1794035227.0,"account_id":"a67","difficulty":null,"observed_at":1794920743.4860663,"problem_id":"2284B","submission_id":"397691354","title":"Introduction to the Niche Internet"}
-{"accepted_at":1794037812.0,"account_id":"a67","difficulty":null,"observed_at":1794920743.4860375,"problem_id":"2284C1","submission_id":"397695613","title":"Disgusting + GCD (Constructive Version)"}
-{"accepted_at":1794040924.0,"account_id":"a67","difficulty":null,"observed_at":1794920743.4860094,"problem_id":"2284C2","submission_id":"397700887","title":"Disgusting + GCD (Checker Version)"}
-{"accepted_at":1794204350.0,"account_id":"a67","difficulty":null,"observed_at":1794920743.4859774,"problem_id":"2280B","submission_id":"397901385","title":"Secret String Patterns"}
+{"accepted_at":1793081702.0,"account_id":"a67","difficulty":1000,"observed_at":1793081973.7559588,"problem_id":"2272B","submission_id":"396245425","title":"Frogs Jump"}
+{"accepted_at":1793085539.0,"account_id":"a67","difficulty":1300,"observed_at":1793085627.9434423,"problem_id":"2272C","submission_id":"396251458","title":"Yet Another Black Cell Problem"}
+{"accepted_at":1794032415.0,"account_id":"a67","difficulty":800,"observed_at":1794920743.4861307,"problem_id":"2284A1","submission_id":"397687152","title":"15K4JR3B (Easy Version)"}
+{"accepted_at":1794033062.0,"account_id":"a67","difficulty":800,"observed_at":1794920743.4861078,"problem_id":"2284A2","submission_id":"397688067","title":"15K4JR3B (Hard Version)"}
+{"accepted_at":1794035227.0,"account_id":"a67","difficulty":1100,"observed_at":1794920743.4860663,"problem_id":"2284B","submission_id":"397691354","title":"Introduction to the Niche Internet"}
+{"accepted_at":1794037812.0,"account_id":"a67","difficulty":1300,"observed_at":1794920743.4860375,"problem_id":"2284C1","submission_id":"397695613","title":"Disgusting + GCD (Constructive Version)"}
+{"accepted_at":1794040924.0,"account_id":"a67","difficulty":1700,"observed_at":1794920743.4860094,"problem_id":"2284C2","submission_id":"397700887","title":"Disgusting + GCD (Checker Version)"}
+{"accepted_at":1794204350.0,"account_id":"a67","difficulty":1000,"observed_at":1794920743.4859774,"problem_id":"2280B","submission_id":"397901385","title":"Secret String Patterns"}
 {"accepted_at":1794294720.0,"account_id":"a67","difficulty":1900,"observed_at":1794920743.4858491,"problem_id":"2106F","submission_id":"398002160","title":"Goblin"}
 {"accepted_at":1795332003.0,"account_id":"a67","difficulty":null,"observed_at":1795332565.4889772,"problem_id":"2288A","submission_id":"399436818","title":"Youmu Konpaku and the Duel"}
 {"accepted_at":1795333797.0,"account_id":"a67","difficulty":null,"observed_at":1795334389.9226005,"problem_id":"2288B1","submission_id":"399439397","title":"Yukari Yakumo and the Boundary Stones (Easy Version)"}
@@ -12381,8 +12381,8 @@
 {"accepted_at":1793019245.0,"account_id":"a71","difficulty":1900,"observed_at":1793019545.9633224,"problem_id":"817D","submission_id":"396107383","title":"Imbalanced Array"}
 {"accepted_at":1793245960.0,"account_id":"a71","difficulty":1500,"observed_at":1793245992.6473262,"problem_id":"1296C","submission_id":"396498092","title":"Yet Another Walking Robot"}
 {"accepted_at":1793251899.0,"account_id":"a71","difficulty":1600,"observed_at":1793252147.635961,"problem_id":"1527C","submission_id":"396503559","title":"Sequence Pair Weight"}
-{"accepted_at":1793805202.0,"account_id":"a71","difficulty":null,"observed_at":1793805501.9330294,"problem_id":"2283A","submission_id":"397362269","title":"Numbers on the Board"}
-{"accepted_at":1793809676.0,"account_id":"a71","difficulty":null,"observed_at":1793809825.0926743,"problem_id":"2283B","submission_id":"397389976","title":"Rhythmic String"}
+{"accepted_at":1793805202.0,"account_id":"a71","difficulty":800,"observed_at":1793805501.9330294,"problem_id":"2283A","submission_id":"397362269","title":"Numbers on the Board"}
+{"accepted_at":1793809676.0,"account_id":"a71","difficulty":800,"observed_at":1793809825.0926743,"problem_id":"2283B","submission_id":"397389976","title":"Rhythmic String"}
 {"accepted_at":1794033870.0,"account_id":"a71","difficulty":1200,"observed_at":1794920533.9425228,"problem_id":"1747C","submission_id":"397689266","title":"Swap Game"}
 {"accepted_at":1794037136.0,"account_id":"a71","difficulty":1600,"observed_at":1794920533.9424772,"problem_id":"722C","submission_id":"397694504","title":"Destroying Array"}
 {"accepted_at":1794494493.0,"account_id":"a71","difficulty":null,"observed_at":1794920533.942414,"problem_id":"2290A","submission_id":"398251317","title":"Three Piles"}
@@ -13030,10 +13030,10 @@
 {"accepted_at":1794618294.0,"account_id":"a74","difficulty":1400,"observed_at":1794920747.8243759,"problem_id":"538B","submission_id":"398490433","title":"Quasi Binary"}
 {"accepted_at":1794623343.0,"account_id":"a74","difficulty":1600,"observed_at":1794920747.824275,"problem_id":"1707A","submission_id":"398493296","title":"Doremy's IQ"}
 {"accepted_at":1794624024.0,"account_id":"a74","difficulty":1200,"observed_at":1794920747.8242486,"problem_id":"1355B","submission_id":"398493724","title":"Young Explorers"}
-{"accepted_at":1794842829.0,"account_id":"a74","difficulty":null,"observed_at":1794920747.8241808,"problem_id":"2285A","submission_id":"398797592","title":"Composite Permutation"}
-{"accepted_at":1794843910.0,"account_id":"a74","difficulty":null,"observed_at":1794920747.824139,"problem_id":"2285B","submission_id":"398800386","title":"Diverse String"}
-{"accepted_at":1794844514.0,"account_id":"a74","difficulty":null,"observed_at":1794920747.8240077,"problem_id":"2285C","submission_id":"398801630","title":"Max Substitution"}
-{"accepted_at":1794921515.0,"account_id":"a74","difficulty":null,"observed_at":1794921971.205416,"problem_id":"2285D","submission_id":"398942226","title":"Reverse Partition"}
+{"accepted_at":1794842829.0,"account_id":"a74","difficulty":800,"observed_at":1794920747.8241808,"problem_id":"2285A","submission_id":"398797592","title":"Composite Permutation"}
+{"accepted_at":1794843910.0,"account_id":"a74","difficulty":1100,"observed_at":1794920747.824139,"problem_id":"2285B","submission_id":"398800386","title":"Diverse String"}
+{"accepted_at":1794844514.0,"account_id":"a74","difficulty":1400,"observed_at":1794920747.8240077,"problem_id":"2285C","submission_id":"398801630","title":"Max Substitution"}
+{"accepted_at":1794921515.0,"account_id":"a74","difficulty":1800,"observed_at":1794921971.205416,"problem_id":"2285D","submission_id":"398942226","title":"Reverse Partition"}
 {"accepted_at":1795062144.0,"account_id":"a74","difficulty":1600,"observed_at":1795062563.4783628,"problem_id":"476C","submission_id":"399093593","title":"Dreamoon and Sums"}
 {"accepted_at":1795074740.0,"account_id":"a74","difficulty":1700,"observed_at":1795074856.331826,"problem_id":"980C","submission_id":"399107433","title":"Posterized"}
 {"accepted_at":1795165209.0,"account_id":"a74","difficulty":1700,"observed_at":1795165324.9283595,"problem_id":"98A","submission_id":"399211244","title":"Help Victoria the Wise"}
@@ -13134,8 +13134,8 @@
 {"accepted_at":1794576576.0,"account_id":"a76","difficulty":1000,"observed_at":1794920725.225093,"problem_id":"1622B","submission_id":"398435139","title":"Berland Music"}
 {"accepted_at":1794620448.0,"account_id":"a76","difficulty":1400,"observed_at":1794920725.2250557,"problem_id":"538B","submission_id":"398491345","title":"Quasi Binary"}
 {"accepted_at":1794623777.0,"account_id":"a76","difficulty":1600,"observed_at":1794920725.2250183,"problem_id":"1707A","submission_id":"398493578","title":"Doremy's IQ"}
-{"accepted_at":1794754877.0,"account_id":"a76","difficulty":null,"observed_at":1794920725.2249572,"problem_id":"2285A","submission_id":"398675853","title":"Composite Permutation"}
-{"accepted_at":1794757525.0,"account_id":"a76","difficulty":null,"observed_at":1794920725.2248244,"problem_id":"2285B","submission_id":"398687798","title":"Diverse String"}
+{"accepted_at":1794754877.0,"account_id":"a76","difficulty":800,"observed_at":1794920725.2249572,"problem_id":"2285A","submission_id":"398675853","title":"Composite Permutation"}
+{"accepted_at":1794757525.0,"account_id":"a76","difficulty":1100,"observed_at":1794920725.2248244,"problem_id":"2285B","submission_id":"398687798","title":"Diverse String"}
 {"accepted_at":1795153323.0,"account_id":"a76","difficulty":800,"observed_at":1795153839.408463,"problem_id":"2275A","submission_id":"399197018","title":"In Search of Convenience"}
 {"accepted_at":1795154192.0,"account_id":"a76","difficulty":800,"observed_at":1795154445.9254634,"problem_id":"2275B","submission_id":"399197812","title":"Did Not Go to Print"}
 {"accepted_at":1795156166.0,"account_id":"a76","difficulty":1000,"observed_at":1795156272.1686637,"problem_id":"2275C","submission_id":"399199744","title":"Unrequited Love"}
@@ -14135,8 +14135,8 @@
 {"accepted_at":1790413402.0,"account_id":"a84","difficulty":800,"observed_at":1792127105.538511,"problem_id":"2267B","submission_id":"392137381","title":"Fashionable Array"}
 {"accepted_at":1790435335.0,"account_id":"a84","difficulty":800,"observed_at":1792127105.5384402,"problem_id":"2269A","submission_id":"392195883","title":"SauSaGe Bank"}
 {"accepted_at":1792808664.0,"account_id":"a84","difficulty":1900,"observed_at":1792808878.40181,"problem_id":"817D","submission_id":"395781044","title":"Imbalanced Array"}
-{"accepted_at":1793071748.0,"account_id":"a84","difficulty":null,"observed_at":1793071837.0531423,"problem_id":"2272A","submission_id":"396235125","title":"Maximize One MEX"}
-{"accepted_at":1793072874.0,"account_id":"a84","difficulty":null,"observed_at":1793073063.1570268,"problem_id":"2272B","submission_id":"396236113","title":"Frogs Jump"}
+{"accepted_at":1793071748.0,"account_id":"a84","difficulty":800,"observed_at":1793071837.0531423,"problem_id":"2272A","submission_id":"396235125","title":"Maximize One MEX"}
+{"accepted_at":1793072874.0,"account_id":"a84","difficulty":1000,"observed_at":1793073063.1570268,"problem_id":"2272B","submission_id":"396236113","title":"Frogs Jump"}
 {"accepted_at":1793429095.0,"account_id":"a84","difficulty":1300,"observed_at":1793429630.4720068,"problem_id":"1005C","submission_id":"396766110","title":"Summarize to the Power of Two"}
 {"accepted_at":1794018152.0,"account_id":"a84","difficulty":1800,"observed_at":1794920563.8336623,"problem_id":"271D","submission_id":"397672602","title":"Good Substrings"}
 {"accepted_at":1794020135.0,"account_id":"a84","difficulty":1600,"observed_at":1794920563.8336403,"problem_id":"1526C2","submission_id":"397674769","title":"Potions (Hard Version)"}
@@ -14144,7 +14144,7 @@
 {"accepted_at":1794023264.0,"account_id":"a84","difficulty":1200,"observed_at":1794920563.8335905,"problem_id":"1747C","submission_id":"397677724","title":"Swap Game"}
 {"accepted_at":1794057136.0,"account_id":"a84","difficulty":1600,"observed_at":1794920563.8335671,"problem_id":"722C","submission_id":"397727207","title":"Destroying Array"}
 {"accepted_at":1794057343.0,"account_id":"a84","difficulty":1600,"observed_at":1794920563.833539,"problem_id":"722C","submission_id":"397727501","title":"Destroying Array"}
-{"accepted_at":1794063751.0,"account_id":"a84","difficulty":null,"observed_at":1794920563.833498,"problem_id":"2280A","submission_id":"397748770","title":"Are They the Same?"}
+{"accepted_at":1794063751.0,"account_id":"a84","difficulty":1000,"observed_at":1794920563.833498,"problem_id":"2280A","submission_id":"397748770","title":"Are They the Same?"}
 {"accepted_at":1794626935.0,"account_id":"a84","difficulty":1200,"observed_at":1794920563.8334675,"problem_id":"1355B","submission_id":"398496039","title":"Young Explorers"}
 {"accepted_at":1794636202.0,"account_id":"a84","difficulty":1400,"observed_at":1794920563.8334448,"problem_id":"538B","submission_id":"398503903","title":"Quasi Binary"}
 {"accepted_at":1794638279.0,"account_id":"a84","difficulty":1600,"observed_at":1794920563.8334196,"problem_id":"1707A","submission_id":"398506802","title":"Doremy's IQ"}
@@ -17371,32 +17371,32 @@
 {"accepted_at":1793412010.0,"account_id":"a98","difficulty":1300,"observed_at":1793412374.6010594,"problem_id":"1005C","submission_id":"396753627","title":"Summarize to the Power of Two"}
 {"accepted_at":1793416208.0,"account_id":"a98","difficulty":1800,"observed_at":1793416304.378515,"problem_id":"1225D","submission_id":"396755975","title":"Power Products"}
 {"accepted_at":1793419728.0,"account_id":"a98","difficulty":2000,"observed_at":1793419988.7058325,"problem_id":"842C","submission_id":"396758169","title":"Ilya And The Tree"}
-{"accepted_at":1793459502.0,"account_id":"a98","difficulty":null,"observed_at":1793459952.1336849,"problem_id":"2278A","submission_id":"396846749","title":"Fraction and Six"}
-{"accepted_at":1793459834.0,"account_id":"a98","difficulty":null,"observed_at":1793459952.1334827,"problem_id":"2278B","submission_id":"396852286","title":"Stakes and Shapes"}
-{"accepted_at":1793460610.0,"account_id":"a98","difficulty":null,"observed_at":1793461168.5737557,"problem_id":"2278C","submission_id":"396863735","title":"Math and Physics"}
-{"accepted_at":1793460955.0,"account_id":"a98","difficulty":null,"observed_at":1793461168.5734923,"problem_id":"2278D","submission_id":"396868340","title":"Lock and Unlock"}
-{"accepted_at":1793461766.0,"account_id":"a98","difficulty":null,"observed_at":1793462398.410894,"problem_id":"2278E","submission_id":"396877666","title":"Swap and Negate"}
-{"accepted_at":1793464911.0,"account_id":"a98","difficulty":null,"observed_at":1793465441.304576,"problem_id":"2278G","submission_id":"396904727","title":"0s and 1s"}
-{"accepted_at":1793525206.0,"account_id":"a98","difficulty":null,"observed_at":1793525591.7698345,"problem_id":"2278E","submission_id":"396990023","title":"Swap and Negate"}
-{"accepted_at":1793804165.0,"account_id":"a98","difficulty":null,"observed_at":1793804648.479577,"problem_id":"2283A","submission_id":"397351105","title":"Numbers on the Board"}
-{"accepted_at":1793804466.0,"account_id":"a98","difficulty":null,"observed_at":1793804648.4793904,"problem_id":"2283B","submission_id":"397354750","title":"Rhythmic String"}
-{"accepted_at":1793806533.0,"account_id":"a98","difficulty":null,"observed_at":1793807102.618262,"problem_id":"2283C","submission_id":"397372814","title":"Big XOR"}
-{"accepted_at":1793808181.0,"account_id":"a98","difficulty":null,"observed_at":1793808357.0547352,"problem_id":"2283D","submission_id":"397382530","title":"Black, Gray and White"}
-{"accepted_at":1793810123.0,"account_id":"a98","difficulty":null,"observed_at":1793810185.7878597,"problem_id":"2283F","submission_id":"397392134","title":"Minimize the Graph"}
-{"accepted_at":1793976668.0,"account_id":"a98","difficulty":null,"observed_at":1793976863.4298196,"problem_id":"2284A1","submission_id":"397594959","title":"15K4JR3B (Easy Version)"}
-{"accepted_at":1793977218.0,"account_id":"a98","difficulty":null,"observed_at":1793977474.5264883,"problem_id":"2284B","submission_id":"397600573","title":"Introduction to the Niche Internet"}
-{"accepted_at":1793978672.0,"account_id":"a98","difficulty":null,"observed_at":1793978928.7495747,"problem_id":"2284A2","submission_id":"397612724","title":"15K4JR3B (Hard Version)"}
-{"accepted_at":1793979173.0,"account_id":"a98","difficulty":null,"observed_at":1793979537.9273164,"problem_id":"2284C1","submission_id":"397616317","title":"Disgusting + GCD (Constructive Version)"}
-{"accepted_at":1793980498.0,"account_id":"a98","difficulty":null,"observed_at":1793980777.9553244,"problem_id":"2284C2","submission_id":"397624706","title":"Disgusting + GCD (Checker Version)"}
+{"accepted_at":1793459502.0,"account_id":"a98","difficulty":800,"observed_at":1793459952.1336849,"problem_id":"2278A","submission_id":"396846749","title":"Fraction and Six"}
+{"accepted_at":1793459834.0,"account_id":"a98","difficulty":800,"observed_at":1793459952.1334827,"problem_id":"2278B","submission_id":"396852286","title":"Stakes and Shapes"}
+{"accepted_at":1793460610.0,"account_id":"a98","difficulty":1000,"observed_at":1793461168.5737557,"problem_id":"2278C","submission_id":"396863735","title":"Math and Physics"}
+{"accepted_at":1793460955.0,"account_id":"a98","difficulty":1200,"observed_at":1793461168.5734923,"problem_id":"2278D","submission_id":"396868340","title":"Lock and Unlock"}
+{"accepted_at":1793461766.0,"account_id":"a98","difficulty":1400,"observed_at":1793462398.410894,"problem_id":"2278E","submission_id":"396877666","title":"Swap and Negate"}
+{"accepted_at":1793464911.0,"account_id":"a98","difficulty":2200,"observed_at":1793465441.304576,"problem_id":"2278G","submission_id":"396904727","title":"0s and 1s"}
+{"accepted_at":1793525206.0,"account_id":"a98","difficulty":1400,"observed_at":1793525591.7698345,"problem_id":"2278E","submission_id":"396990023","title":"Swap and Negate"}
+{"accepted_at":1793804165.0,"account_id":"a98","difficulty":800,"observed_at":1793804648.479577,"problem_id":"2283A","submission_id":"397351105","title":"Numbers on the Board"}
+{"accepted_at":1793804466.0,"account_id":"a98","difficulty":800,"observed_at":1793804648.4793904,"problem_id":"2283B","submission_id":"397354750","title":"Rhythmic String"}
+{"accepted_at":1793806533.0,"account_id":"a98","difficulty":1300,"observed_at":1793807102.618262,"problem_id":"2283C","submission_id":"397372814","title":"Big XOR"}
+{"accepted_at":1793808181.0,"account_id":"a98","difficulty":1500,"observed_at":1793808357.0547352,"problem_id":"2283D","submission_id":"397382530","title":"Black, Gray and White"}
+{"accepted_at":1793810123.0,"account_id":"a98","difficulty":2300,"observed_at":1793810185.7878597,"problem_id":"2283F","submission_id":"397392134","title":"Minimize the Graph"}
+{"accepted_at":1793976668.0,"account_id":"a98","difficulty":800,"observed_at":1793976863.4298196,"problem_id":"2284A1","submission_id":"397594959","title":"15K4JR3B (Easy Version)"}
+{"accepted_at":1793977218.0,"account_id":"a98","difficulty":1100,"observed_at":1793977474.5264883,"problem_id":"2284B","submission_id":"397600573","title":"Introduction to the Niche Internet"}
+{"accepted_at":1793978672.0,"account_id":"a98","difficulty":800,"observed_at":1793978928.7495747,"problem_id":"2284A2","submission_id":"397612724","title":"15K4JR3B (Hard Version)"}
+{"accepted_at":1793979173.0,"account_id":"a98","difficulty":1300,"observed_at":1793979537.9273164,"problem_id":"2284C1","submission_id":"397616317","title":"Disgusting + GCD (Constructive Version)"}
+{"accepted_at":1793980498.0,"account_id":"a98","difficulty":1700,"observed_at":1793980777.9553244,"problem_id":"2284C2","submission_id":"397624706","title":"Disgusting + GCD (Checker Version)"}
 {"accepted_at":1794013939.0,"account_id":"a98","difficulty":1600,"observed_at":1794920705.5162873,"problem_id":"1526C2","submission_id":"397670347","title":"Potions (Hard Version)"}
 {"accepted_at":1794017518.0,"account_id":"a98","difficulty":1200,"observed_at":1794920705.516252,"problem_id":"1747C","submission_id":"397672248","title":"Swap Game"}
 {"accepted_at":1794018170.0,"account_id":"a98","difficulty":1800,"observed_at":1794920705.5162296,"problem_id":"271D","submission_id":"397672612","title":"Good Substrings"}
 {"accepted_at":1794020169.0,"account_id":"a98","difficulty":1600,"observed_at":1794920705.5162039,"problem_id":"722C","submission_id":"397674856","title":"Destroying Array"}
-{"accepted_at":1794063850.0,"account_id":"a98","difficulty":null,"observed_at":1794920705.5161808,"problem_id":"2280A","submission_id":"397749495","title":"Are They the Same?"}
-{"accepted_at":1794064846.0,"account_id":"a98","difficulty":null,"observed_at":1794920705.5161579,"problem_id":"2280E","submission_id":"397755886","title":"Anti-Productive"}
-{"accepted_at":1794065454.0,"account_id":"a98","difficulty":null,"observed_at":1794920705.5161343,"problem_id":"2280B","submission_id":"397759142","title":"Secret String Patterns"}
-{"accepted_at":1794068201.0,"account_id":"a98","difficulty":null,"observed_at":1794920705.5161088,"problem_id":"2280C","submission_id":"397770670","title":"Reverse and Double"}
-{"accepted_at":1794568194.0,"account_id":"a98","difficulty":null,"observed_at":1794920705.5160756,"problem_id":"2283F","submission_id":"398419740","title":"Minimize the Graph"}
+{"accepted_at":1794063850.0,"account_id":"a98","difficulty":1000,"observed_at":1794920705.5161808,"problem_id":"2280A","submission_id":"397749495","title":"Are They the Same?"}
+{"accepted_at":1794064846.0,"account_id":"a98","difficulty":1800,"observed_at":1794920705.5161579,"problem_id":"2280E","submission_id":"397755886","title":"Anti-Productive"}
+{"accepted_at":1794065454.0,"account_id":"a98","difficulty":1000,"observed_at":1794920705.5161343,"problem_id":"2280B","submission_id":"397759142","title":"Secret String Patterns"}
+{"accepted_at":1794068201.0,"account_id":"a98","difficulty":1400,"observed_at":1794920705.5161088,"problem_id":"2280C","submission_id":"397770670","title":"Reverse and Double"}
+{"accepted_at":1794568194.0,"account_id":"a98","difficulty":2300,"observed_at":1794920705.5160756,"problem_id":"2283F","submission_id":"398419740","title":"Minimize the Graph"}
 {"accepted_at":1794637206.0,"account_id":"a98","difficulty":1400,"observed_at":1794920705.5159419,"problem_id":"538B","submission_id":"398505231","title":"Quasi Binary"}
 {"accepted_at":1795231825.0,"account_id":"a98","difficulty":1900,"observed_at":1795232382.927494,"problem_id":"2275G","submission_id":"399291356","title":"Copper Squander"}
 {"accepted_at":1795272959.0,"account_id":"a98","difficulty":null,"observed_at":1795273262.306971,"problem_id":"2288A","submission_id":"399364660","title":"Youmu Konpaku and the Duel"}
@@ -20601,30 +20601,30 @@
 {"accepted_at":1792072415.0,"account_id":"a124","difficulty":null,"observed_at":1792148519.676266,"problem_id":"104857I","submission_id":"394701810","title":"Linguistics Puzzle"}
 {"accepted_at":1792594187.0,"account_id":"a124","difficulty":2400,"observed_at":1792594805.4985201,"problem_id":"1887C","submission_id":"395478385","title":"Minimum Array"}
 {"accepted_at":1792649166.0,"account_id":"a124","difficulty":1900,"observed_at":1792649728.052845,"problem_id":"817D","submission_id":"395539021","title":"Imbalanced Array"}
-{"accepted_at":1792840251.0,"account_id":"a124","difficulty":null,"observed_at":1792840285.9868195,"problem_id":"2277A","submission_id":"395829262","title":"Subset Selecting"}
-{"accepted_at":1792840485.0,"account_id":"a124","difficulty":null,"observed_at":1792840900.4258182,"problem_id":"2277B","submission_id":"395831223","title":"Sequence Decreasing"}
-{"accepted_at":1792841157.0,"account_id":"a124","difficulty":null,"observed_at":1792841516.5700014,"problem_id":"2277C","submission_id":"395837409","title":"Edge Addeleting"}
-{"accepted_at":1792843038.0,"account_id":"a124","difficulty":null,"observed_at":1792843362.7105284,"problem_id":"2277D1","submission_id":"395850015","title":"Number Operating (Easy Version)"}
-{"accepted_at":1792848982.0,"account_id":"a124","difficulty":null,"observed_at":1792849469.6667998,"problem_id":"2277D2","submission_id":"395872280","title":"Number Operating (Hard Version)"}
-{"accepted_at":1793025524.0,"account_id":"a124","difficulty":null,"observed_at":1793025719.8636768,"problem_id":"2272A","submission_id":"396118686","title":"Maximize One MEX"}
-{"accepted_at":1793026142.0,"account_id":"a124","difficulty":null,"observed_at":1793026327.7569458,"problem_id":"2272B","submission_id":"396123213","title":"Frogs Jump"}
-{"accepted_at":1793028272.0,"account_id":"a124","difficulty":null,"observed_at":1793028442.1677244,"problem_id":"2272C","submission_id":"396144746","title":"Yet Another Black Cell Problem"}
-{"accepted_at":1793029334.0,"account_id":"a124","difficulty":null,"observed_at":1793029659.9014552,"problem_id":"2272D","submission_id":"396152448","title":"Connecting the Conflicts"}
-{"accepted_at":1793030849.0,"account_id":"a124","difficulty":null,"observed_at":1793030967.36093,"problem_id":"2272F","submission_id":"396162011","title":"Tree Reduction Game"}
-{"accepted_at":1793803798.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9023645,"problem_id":"2283A","submission_id":"397347011","title":"Numbers on the Board"}
-{"accepted_at":1793804273.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9023423,"problem_id":"2283B","submission_id":"397352475","title":"Rhythmic String"}
-{"accepted_at":1793805730.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9023154,"problem_id":"2283C","submission_id":"397366809","title":"Big XOR"}
-{"accepted_at":1793806683.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9022923,"problem_id":"2283D","submission_id":"397373811","title":"Black, Gray and White"}
-{"accepted_at":1793808298.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9022706,"problem_id":"2283E","submission_id":"397383154","title":"Partition of a Binary String"}
-{"accepted_at":1793810077.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9022484,"problem_id":"2283F","submission_id":"397391909","title":"Minimize the Graph"}
-{"accepted_at":1793975889.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9022267,"problem_id":"2284A1","submission_id":"397584931","title":"15K4JR3B (Easy Version)"}
-{"accepted_at":1793976342.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9022045,"problem_id":"2284A2","submission_id":"397591326","title":"15K4JR3B (Hard Version)"}
-{"accepted_at":1793976941.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.902182,"problem_id":"2284B","submission_id":"397597829","title":"Introduction to the Niche Internet"}
-{"accepted_at":1793977474.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9021587,"problem_id":"2284C1","submission_id":"397602933","title":"Disgusting + GCD (Constructive Version)"}
-{"accepted_at":1793979431.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9021275,"problem_id":"2284C2","submission_id":"397618044","title":"Disgusting + GCD (Checker Version)"}
-{"accepted_at":1794063438.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9021032,"problem_id":"2279A","submission_id":"397746187","title":"Reverse and Double"}
-{"accepted_at":1794065778.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9020755,"problem_id":"2279B","submission_id":"397760740","title":"Balanced Subsets"}
-{"accepted_at":1794069844.0,"account_id":"a124","difficulty":null,"observed_at":1794920409.9019465,"problem_id":"2279C","submission_id":"397775635","title":"Anti-Productive"}
+{"accepted_at":1792840251.0,"account_id":"a124","difficulty":800,"observed_at":1792840285.9868195,"problem_id":"2277A","submission_id":"395829262","title":"Subset Selecting"}
+{"accepted_at":1792840485.0,"account_id":"a124","difficulty":900,"observed_at":1792840900.4258182,"problem_id":"2277B","submission_id":"395831223","title":"Sequence Decreasing"}
+{"accepted_at":1792841157.0,"account_id":"a124","difficulty":1300,"observed_at":1792841516.5700014,"problem_id":"2277C","submission_id":"395837409","title":"Edge Addeleting"}
+{"accepted_at":1792843038.0,"account_id":"a124","difficulty":1700,"observed_at":1792843362.7105284,"problem_id":"2277D1","submission_id":"395850015","title":"Number Operating (Easy Version)"}
+{"accepted_at":1792848982.0,"account_id":"a124","difficulty":2300,"observed_at":1792849469.6667998,"problem_id":"2277D2","submission_id":"395872280","title":"Number Operating (Hard Version)"}
+{"accepted_at":1793025524.0,"account_id":"a124","difficulty":800,"observed_at":1793025719.8636768,"problem_id":"2272A","submission_id":"396118686","title":"Maximize One MEX"}
+{"accepted_at":1793026142.0,"account_id":"a124","difficulty":1000,"observed_at":1793026327.7569458,"problem_id":"2272B","submission_id":"396123213","title":"Frogs Jump"}
+{"accepted_at":1793028272.0,"account_id":"a124","difficulty":1300,"observed_at":1793028442.1677244,"problem_id":"2272C","submission_id":"396144746","title":"Yet Another Black Cell Problem"}
+{"accepted_at":1793029334.0,"account_id":"a124","difficulty":1700,"observed_at":1793029659.9014552,"problem_id":"2272D","submission_id":"396152448","title":"Connecting the Conflicts"}
+{"accepted_at":1793030849.0,"account_id":"a124","difficulty":2300,"observed_at":1793030967.36093,"problem_id":"2272F","submission_id":"396162011","title":"Tree Reduction Game"}
+{"accepted_at":1793803798.0,"account_id":"a124","difficulty":800,"observed_at":1794920409.9023645,"problem_id":"2283A","submission_id":"397347011","title":"Numbers on the Board"}
+{"accepted_at":1793804273.0,"account_id":"a124","difficulty":800,"observed_at":1794920409.9023423,"problem_id":"2283B","submission_id":"397352475","title":"Rhythmic String"}
+{"accepted_at":1793805730.0,"account_id":"a124","difficulty":1300,"observed_at":1794920409.9023154,"problem_id":"2283C","submission_id":"397366809","title":"Big XOR"}
+{"accepted_at":1793806683.0,"account_id":"a124","difficulty":1500,"observed_at":1794920409.9022923,"problem_id":"2283D","submission_id":"397373811","title":"Black, Gray and White"}
+{"accepted_at":1793808298.0,"account_id":"a124","difficulty":1900,"observed_at":1794920409.9022706,"problem_id":"2283E","submission_id":"397383154","title":"Partition of a Binary String"}
+{"accepted_at":1793810077.0,"account_id":"a124","difficulty":2300,"observed_at":1794920409.9022484,"problem_id":"2283F","submission_id":"397391909","title":"Minimize the Graph"}
+{"accepted_at":1793975889.0,"account_id":"a124","difficulty":800,"observed_at":1794920409.9022267,"problem_id":"2284A1","submission_id":"397584931","title":"15K4JR3B (Easy Version)"}
+{"accepted_at":1793976342.0,"account_id":"a124","difficulty":800,"observed_at":1794920409.9022045,"problem_id":"2284A2","submission_id":"397591326","title":"15K4JR3B (Hard Version)"}
+{"accepted_at":1793976941.0,"account_id":"a124","difficulty":1100,"observed_at":1794920409.902182,"problem_id":"2284B","submission_id":"397597829","title":"Introduction to the Niche Internet"}
+{"accepted_at":1793977474.0,"account_id":"a124","difficulty":1300,"observed_at":1794920409.9021587,"problem_id":"2284C1","submission_id":"397602933","title":"Disgusting + GCD (Constructive Version)"}
+{"accepted_at":1793979431.0,"account_id":"a124","difficulty":1700,"observed_at":1794920409.9021275,"problem_id":"2284C2","submission_id":"397618044","title":"Disgusting + GCD (Checker Version)"}
+{"accepted_at":1794063438.0,"account_id":"a124","difficulty":1400,"observed_at":1794920409.9021032,"problem_id":"2279A","submission_id":"397746187","title":"Reverse and Double"}
+{"accepted_at":1794065778.0,"account_id":"a124","difficulty":1700,"observed_at":1794920409.9020755,"problem_id":"2279B","submission_id":"397760740","title":"Balanced Subsets"}
+{"accepted_at":1794069844.0,"account_id":"a124","difficulty":1800,"observed_at":1794920409.9019465,"problem_id":"2279C","submission_id":"397775635","title":"Anti-Productive"}
 {"accepted_at":1796390983.0,"account_id":"a124","difficulty":null,"observed_at":1796391053.3828697,"problem_id":"2292H","submission_id":"400838272","title":"Missed Call"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
@@ -21235,23 +21235,23 @@
 {"accepted_at":1788620411.0,"account_id":"a126","difficulty":1600,"observed_at":1792148522.0626593,"problem_id":"2258B2","submission_id":"389487893","title":"Carrot Chopdown (Hard Version)"}
 {"accepted_at":1788929202.0,"account_id":"a126","difficulty":null,"observed_at":1792148522.0624764,"problem_id":"103118K","submission_id":"389992302","title":"Piggy Calculator"}
 {"accepted_at":1793198097.0,"account_id":"a126","difficulty":2300,"observed_at":1793198167.0491567,"problem_id":"893F","submission_id":"396432202","title":"Subtree Minimum Query"}
-{"accepted_at":1793260205.0,"account_id":"a126","difficulty":null,"observed_at":1793260229.4126365,"problem_id":"2272A","submission_id":"396520622","title":"Maximize One MEX"}
-{"accepted_at":1793261229.0,"account_id":"a126","difficulty":null,"observed_at":1793261446.791242,"problem_id":"2272B","submission_id":"396522393","title":"Frogs Jump"}
-{"accepted_at":1793263062.0,"account_id":"a126","difficulty":null,"observed_at":1793263284.6655724,"problem_id":"2272C","submission_id":"396525472","title":"Yet Another Black Cell Problem"}
-{"accepted_at":1793271023.0,"account_id":"a126","difficulty":null,"observed_at":1793271242.257012,"problem_id":"2272D","submission_id":"396542494","title":"Connecting the Conflicts"}
+{"accepted_at":1793260205.0,"account_id":"a126","difficulty":800,"observed_at":1793260229.4126365,"problem_id":"2272A","submission_id":"396520622","title":"Maximize One MEX"}
+{"accepted_at":1793261229.0,"account_id":"a126","difficulty":1000,"observed_at":1793261446.791242,"problem_id":"2272B","submission_id":"396522393","title":"Frogs Jump"}
+{"accepted_at":1793263062.0,"account_id":"a126","difficulty":1300,"observed_at":1793263284.6655724,"problem_id":"2272C","submission_id":"396525472","title":"Yet Another Black Cell Problem"}
+{"accepted_at":1793271023.0,"account_id":"a126","difficulty":1700,"observed_at":1793271242.257012,"problem_id":"2272D","submission_id":"396542494","title":"Connecting the Conflicts"}
 {"accepted_at":1793440863.0,"account_id":"a126","difficulty":null,"observed_at":1793441353.303672,"problem_id":"105143B","submission_id":"396783024","title":"Countless Me"}
 {"accepted_at":1793441371.0,"account_id":"a126","difficulty":null,"observed_at":1793441961.9644282,"problem_id":"105143I","submission_id":"396783829","title":"Cyclic Apple Strings"}
 {"accepted_at":1793860926.0,"account_id":"a126","difficulty":1200,"observed_at":1793861283.593655,"problem_id":"1747C","submission_id":"397441604","title":"Swap Game"}
 {"accepted_at":1793978317.0,"account_id":"a126","difficulty":1600,"observed_at":1793979213.1356134,"problem_id":"722C","submission_id":"397610013","title":"Destroying Array"}
 {"accepted_at":1793980492.0,"account_id":"a126","difficulty":1600,"observed_at":1793981062.03935,"problem_id":"1526C2","submission_id":"397624670","title":"Potions (Hard Version)"}
 {"accepted_at":1793980702.0,"account_id":"a126","difficulty":1800,"observed_at":1793981062.0391397,"problem_id":"271D","submission_id":"397625900","title":"Good Substrings"}
-{"accepted_at":1795074644.0,"account_id":"a126","difficulty":null,"observed_at":1795075220.4270082,"problem_id":"2285A","submission_id":"399107324","title":"Composite Permutation"}
-{"accepted_at":1795075336.0,"account_id":"a126","difficulty":null,"observed_at":1795075828.1268795,"problem_id":"2285B","submission_id":"399108140","title":"Diverse String"}
-{"accepted_at":1795077359.0,"account_id":"a126","difficulty":null,"observed_at":1795077651.1750495,"problem_id":"2285C","submission_id":"399111113","title":"Max Substitution"}
+{"accepted_at":1795074644.0,"account_id":"a126","difficulty":800,"observed_at":1795075220.4270082,"problem_id":"2285A","submission_id":"399107324","title":"Composite Permutation"}
+{"accepted_at":1795075336.0,"account_id":"a126","difficulty":1100,"observed_at":1795075828.1268795,"problem_id":"2285B","submission_id":"399108140","title":"Diverse String"}
+{"accepted_at":1795077359.0,"account_id":"a126","difficulty":1400,"observed_at":1795077651.1750495,"problem_id":"2285C","submission_id":"399111113","title":"Max Substitution"}
 {"accepted_at":1795598256.0,"account_id":"a126","difficulty":null,"observed_at":1795598402.94832,"problem_id":"2289A","submission_id":"399780906","title":"Problem from Dolgoderevenskoye"}
 {"accepted_at":1795599050.0,"account_id":"a126","difficulty":null,"observed_at":1795599620.2431116,"problem_id":"2289B","submission_id":"399781962","title":"Problem from Chebarkul"}
-{"accepted_at":1796376328.0,"account_id":"a126","difficulty":null,"observed_at":1796376656.6411269,"problem_id":"2280A","submission_id":"400814895","title":"Are They the Same?"}
-{"accepted_at":1796378804.0,"account_id":"a126","difficulty":null,"observed_at":1796379108.1611698,"problem_id":"2280B","submission_id":"400818225","title":"Secret String Patterns"}
+{"accepted_at":1796376328.0,"account_id":"a126","difficulty":1000,"observed_at":1796376656.6411269,"problem_id":"2280A","submission_id":"400814895","title":"Are They the Same?"}
+{"accepted_at":1796378804.0,"account_id":"a126","difficulty":1000,"observed_at":1796379108.1611698,"problem_id":"2280B","submission_id":"400818225","title":"Secret String Patterns"}
 {"accepted_at":1714052887.0,"account_id":"a127","difficulty":1,"observed_at":1792153945.1360486,"problem_id":"B2002","submission_id":"157045919","title":"Hello,World!"}
 {"accepted_at":1785224893.0,"account_id":"a127","difficulty":1,"observed_at":1792153945.136022,"problem_id":"P1001","submission_id":"289139885","title":"A+B Problem"}
 {"accepted_at":1785227005.0,"account_id":"a127","difficulty":3,"observed_at":1792153945.1359923,"problem_id":"P1007","submission_id":"289153728","title":"独木桥"}
@@ -21638,7 +21638,7 @@
 {"accepted_at":1792917280.0,"account_id":"a132","difficulty":null,"observed_at":1792917425.314585,"problem_id":"104821C","submission_id":"395958508","title":"Primitive Root"}
 {"accepted_at":1792920301.0,"account_id":"a132","difficulty":null,"observed_at":1792920540.1980293,"problem_id":"104821F","submission_id":"395963891","title":"Equivalent Rewriting"}
 {"accepted_at":1792980109.0,"account_id":"a132","difficulty":null,"observed_at":1792980601.781083,"problem_id":"104821A","submission_id":"396053178","title":"Cool, It's Yesterday Four Times More"}
-{"accepted_at":1793026591.0,"account_id":"a132","difficulty":null,"observed_at":1793027073.8094406,"problem_id":"2272A","submission_id":"396128114","title":"Maximize One MEX"}
+{"accepted_at":1793026591.0,"account_id":"a132","difficulty":800,"observed_at":1793027073.8094406,"problem_id":"2272A","submission_id":"396128114","title":"Maximize One MEX"}
 {"accepted_at":1793848112.0,"account_id":"a132","difficulty":null,"observed_at":1793848561.9912162,"problem_id":"104901D","submission_id":"397426641","title":"Largest Digit"}
 {"accepted_at":1793849559.0,"account_id":"a132","difficulty":null,"observed_at":1793849778.8138325,"problem_id":"104901I","submission_id":"397429500","title":"Strange Sorting"}
 {"accepted_at":1793852741.0,"account_id":"a132","difficulty":null,"observed_at":1793853468.4692218,"problem_id":"104901A","submission_id":"397432449","title":"Many Many Heads"}
@@ -21992,9 +21992,9 @@
 {"accepted_at":1793950070.0,"account_id":"a139","difficulty":null,"observed_at":1793950467.331489,"problem_id":"104128G","submission_id":"397545717","title":"Inscryption"}
 {"accepted_at":1793954733.0,"account_id":"a139","difficulty":null,"observed_at":1793955374.518198,"problem_id":"104128M","submission_id":"397551987","title":"Drain the Water Tank"}
 {"accepted_at":1793957477.0,"account_id":"a139","difficulty":null,"observed_at":1793957812.0747468,"problem_id":"104128D","submission_id":"397555931","title":"Chat Program"}
-{"accepted_at":1794754077.0,"account_id":"a139","difficulty":null,"observed_at":1794920688.3137841,"problem_id":"2285A","submission_id":"398670396","title":"Composite Permutation"}
-{"accepted_at":1794757711.0,"account_id":"a139","difficulty":null,"observed_at":1794920688.3137558,"problem_id":"2285B","submission_id":"398688552","title":"Diverse String"}
-{"accepted_at":1794759917.0,"account_id":"a139","difficulty":null,"observed_at":1794920688.313622,"problem_id":"2285C","submission_id":"398696468","title":"Max Substitution"}
+{"accepted_at":1794754077.0,"account_id":"a139","difficulty":800,"observed_at":1794920688.3137841,"problem_id":"2285A","submission_id":"398670396","title":"Composite Permutation"}
+{"accepted_at":1794757711.0,"account_id":"a139","difficulty":1100,"observed_at":1794920688.3137558,"problem_id":"2285B","submission_id":"398688552","title":"Diverse String"}
+{"accepted_at":1794759917.0,"account_id":"a139","difficulty":1400,"observed_at":1794920688.313622,"problem_id":"2285C","submission_id":"398696468","title":"Max Substitution"}
 {"accepted_at":1760451389.0,"account_id":"a140","difficulty":800,"observed_at":1792148538.872015,"problem_id":"4A","submission_id":"343714408","title":"Watermelon"}
 {"accepted_at":1760452642.0,"account_id":"a140","difficulty":800,"observed_at":1792148538.8719974,"problem_id":"71A","submission_id":"343717895","title":"Way Too Long Words"}
 {"accepted_at":1760593208.0,"account_id":"a140","difficulty":800,"observed_at":1792148538.8719797,"problem_id":"2148A","submission_id":"343964436","title":"Sublime Sequence"}
@@ -23358,10 +23358,10 @@
 {"accepted_at":1792574453.0,"account_id":"a150","difficulty":2300,"observed_at":1792574676.1024265,"problem_id":"149E","submission_id":"395441096","title":"Martian Strings"}
 {"accepted_at":1792752403.0,"account_id":"a150","difficulty":2200,"observed_at":1792752855.5361292,"problem_id":"427D","submission_id":"395684212","title":"Match & Catch"}
 {"accepted_at":1792819970.0,"account_id":"a150","difficulty":2200,"observed_at":1792820613.862941,"problem_id":"427D","submission_id":"395792065","title":"Match & Catch"}
-{"accepted_at":1792840336.0,"account_id":"a150","difficulty":null,"observed_at":1792840826.5140445,"problem_id":"2277A","submission_id":"395829934","title":"Subset Selecting"}
-{"accepted_at":1792840857.0,"account_id":"a150","difficulty":null,"observed_at":1792841438.3776655,"problem_id":"2277B","submission_id":"395834770","title":"Sequence Decreasing"}
-{"accepted_at":1792845590.0,"account_id":"a150","difficulty":null,"observed_at":1792845707.9260144,"problem_id":"2277D1","submission_id":"395861466","title":"Number Operating (Easy Version)"}
-{"accepted_at":1792846680.0,"account_id":"a150","difficulty":null,"observed_at":1792846928.1716757,"problem_id":"2277C","submission_id":"395865508","title":"Edge Addeleting"}
+{"accepted_at":1792840336.0,"account_id":"a150","difficulty":800,"observed_at":1792840826.5140445,"problem_id":"2277A","submission_id":"395829934","title":"Subset Selecting"}
+{"accepted_at":1792840857.0,"account_id":"a150","difficulty":900,"observed_at":1792841438.3776655,"problem_id":"2277B","submission_id":"395834770","title":"Sequence Decreasing"}
+{"accepted_at":1792845590.0,"account_id":"a150","difficulty":1700,"observed_at":1792845707.9260144,"problem_id":"2277D1","submission_id":"395861466","title":"Number Operating (Easy Version)"}
+{"accepted_at":1792846680.0,"account_id":"a150","difficulty":1300,"observed_at":1792846928.1716757,"problem_id":"2277C","submission_id":"395865508","title":"Edge Addeleting"}
 {"accepted_at":1793176911.0,"account_id":"a150","difficulty":1700,"observed_at":1793177692.366275,"problem_id":"1835A","submission_id":"396393082","title":"k-th equality"}
 {"accepted_at":1793180174.0,"account_id":"a150","difficulty":2300,"observed_at":1793180788.9534245,"problem_id":"727E","submission_id":"396399065","title":"Games on a CD"}
 {"accepted_at":1793183623.0,"account_id":"a150","difficulty":1700,"observed_at":1793183874.4593341,"problem_id":"1835A","submission_id":"396404517","title":"k-th equality"}
@@ -26021,9 +26021,9 @@
 {"accepted_at":1793027927.0,"account_id":"a157","difficulty":1000,"observed_at":1793028247.0857813,"problem_id":"2272B","submission_id":"396142094","title":"Frogs Jump"}
 {"accepted_at":1793030648.0,"account_id":"a157","difficulty":1300,"observed_at":1793030693.399964,"problem_id":"2272C","submission_id":"396160812","title":"Yet Another Black Cell Problem"}
 {"accepted_at":1794500219.0,"account_id":"a157","difficulty":null,"observed_at":1794920504.4254053,"problem_id":"2290G1","submission_id":"398335364","title":"Lakeside Trail (Easy Version)"}
-{"accepted_at":1794990326.0,"account_id":"a157","difficulty":null,"observed_at":1794990754.3546138,"problem_id":"2285E","submission_id":"399018375","title":"Arithmetic Subarray"}
-{"accepted_at":1794991220.0,"account_id":"a157","difficulty":null,"observed_at":1794991364.3092408,"problem_id":"2285E","submission_id":"399019570","title":"Arithmetic Subarray"}
-{"accepted_at":1794991373.0,"account_id":"a157","difficulty":null,"observed_at":1794991976.698784,"problem_id":"2285E","submission_id":"399019811","title":"Arithmetic Subarray"}
+{"accepted_at":1794990326.0,"account_id":"a157","difficulty":2500,"observed_at":1794990754.3546138,"problem_id":"2285E","submission_id":"399018375","title":"Arithmetic Subarray"}
+{"accepted_at":1794991220.0,"account_id":"a157","difficulty":2500,"observed_at":1794991364.3092408,"problem_id":"2285E","submission_id":"399019570","title":"Arithmetic Subarray"}
+{"accepted_at":1794991373.0,"account_id":"a157","difficulty":2500,"observed_at":1794991976.698784,"problem_id":"2285E","submission_id":"399019811","title":"Arithmetic Subarray"}
 {"accepted_at":1794997833.0,"account_id":"a157","difficulty":1400,"observed_at":1794998060.4098566,"problem_id":"2279A","submission_id":"399029452","title":"Reverse and Double"}
 {"accepted_at":1795285305.0,"account_id":"a157","difficulty":null,"observed_at":1795285853.640567,"problem_id":"2288D","submission_id":"399403945","title":"Satori Komeiji and the Metro"}
 {"accepted_at":1795287492.0,"account_id":"a157","difficulty":null,"observed_at":1795287677.1927662,"problem_id":"2288B2","submission_id":"399406612","title":"Yukari Yakumo and the Boundary Stones (Hard Version)"}
@@ -26802,18 +26802,18 @@
 {"accepted_at":1792826064.0,"account_id":"a164","difficulty":null,"observed_at":1792826673.0133145,"problem_id":"104901A","submission_id":"395801966","title":"Many Many Heads"}
 {"accepted_at":1792827096.0,"account_id":"a164","difficulty":null,"observed_at":1792827282.2474916,"problem_id":"104901G","submission_id":"395804049","title":"Gifts from Knowledge"}
 {"accepted_at":1792831602.0,"account_id":"a164","difficulty":null,"observed_at":1792832164.861405,"problem_id":"104901G","submission_id":"395812590","title":"Gifts from Knowledge"}
-{"accepted_at":1792840678.0,"account_id":"a164","difficulty":null,"observed_at":1792840714.670661,"problem_id":"2277A","submission_id":"395833075","title":"Subset Selecting"}
-{"accepted_at":1792841369.0,"account_id":"a164","difficulty":null,"observed_at":1792841993.3807077,"problem_id":"2277B","submission_id":"395839093","title":"Sequence Decreasing"}
-{"accepted_at":1792848687.0,"account_id":"a164","difficulty":null,"observed_at":1792848824.6872094,"problem_id":"2277C","submission_id":"395871625","title":"Edge Addeleting"}
+{"accepted_at":1792840678.0,"account_id":"a164","difficulty":800,"observed_at":1792840714.670661,"problem_id":"2277A","submission_id":"395833075","title":"Subset Selecting"}
+{"accepted_at":1792841369.0,"account_id":"a164","difficulty":900,"observed_at":1792841993.3807077,"problem_id":"2277B","submission_id":"395839093","title":"Sequence Decreasing"}
+{"accepted_at":1792848687.0,"account_id":"a164","difficulty":1300,"observed_at":1792848824.6872094,"problem_id":"2277C","submission_id":"395871625","title":"Edge Addeleting"}
 {"accepted_at":1792905272.0,"account_id":"a164","difficulty":null,"observed_at":1792905533.3580914,"problem_id":"105385I","submission_id":"395940169","title":"Left Shifting"}
 {"accepted_at":1792906558.0,"account_id":"a164","difficulty":null,"observed_at":1792906753.449336,"problem_id":"105385K","submission_id":"395941791","title":"Matrix"}
 {"accepted_at":1792907876.0,"account_id":"a164","difficulty":null,"observed_at":1792907971.83783,"problem_id":"105385F","submission_id":"395943595","title":"Divide the Sequence"}
 {"accepted_at":1792908870.0,"account_id":"a164","difficulty":null,"observed_at":1792909189.3792622,"problem_id":"105385A","submission_id":"395944957","title":"Printer"}
 {"accepted_at":1792911740.0,"account_id":"a164","difficulty":null,"observed_at":1792912258.5735166,"problem_id":"105385C","submission_id":"395949198","title":"Colorful Segments 2"}
 {"accepted_at":1792912121.0,"account_id":"a164","difficulty":null,"observed_at":1792912258.5733373,"problem_id":"105385C","submission_id":"395949803","title":"Colorful Segments 2"}
-{"accepted_at":1793026490.0,"account_id":"a164","difficulty":null,"observed_at":1793027096.53848,"problem_id":"2272A","submission_id":"396126606","title":"Maximize One MEX"}
-{"accepted_at":1793028696.0,"account_id":"a164","difficulty":null,"observed_at":1793028940.7151659,"problem_id":"2272B","submission_id":"396147899","title":"Frogs Jump"}
-{"accepted_at":1793034763.0,"account_id":"a164","difficulty":null,"observed_at":1793035131.9283214,"problem_id":"2272C","submission_id":"396201737","title":"Yet Another Black Cell Problem"}
+{"accepted_at":1793026490.0,"account_id":"a164","difficulty":800,"observed_at":1793027096.53848,"problem_id":"2272A","submission_id":"396126606","title":"Maximize One MEX"}
+{"accepted_at":1793028696.0,"account_id":"a164","difficulty":1000,"observed_at":1793028940.7151659,"problem_id":"2272B","submission_id":"396147899","title":"Frogs Jump"}
+{"accepted_at":1793034763.0,"account_id":"a164","difficulty":1300,"observed_at":1793035131.9283214,"problem_id":"2272C","submission_id":"396201737","title":"Yet Another Black Cell Problem"}
 {"accepted_at":1793862984.0,"account_id":"a164","difficulty":null,"observed_at":1794920417.142408,"problem_id":"104128I","submission_id":"397444477","title":"Perfect Palindrome"}
 {"accepted_at":1793866169.0,"account_id":"a164","difficulty":null,"observed_at":1794920417.1423805,"problem_id":"104128G","submission_id":"397448416","title":"Inscryption"}
 {"accepted_at":1793872966.0,"account_id":"a164","difficulty":null,"observed_at":1794920417.1422508,"problem_id":"104128A","submission_id":"397458573","title":"Stop, Yesterday Please No More"}
