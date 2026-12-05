@@ -2775,6 +2775,7 @@
 {"accepted_at":1796467566.0,"account_id":"a21","difficulty":1100,"observed_at":1796467664.543605,"problem_id":"2137C","submission_id":"400939082","title":"Maximum Even Sum"}
 {"accepted_at":1796474983.0,"account_id":"a21","difficulty":1100,"observed_at":1796475030.3939195,"problem_id":"2131C","submission_id":"400951897","title":"Make it Equal"}
 {"accepted_at":1796481712.0,"account_id":"a21","difficulty":null,"observed_at":1796481805.3465073,"problem_id":"2294A","submission_id":"400968623","title":"Domino String"}
+{"accepted_at":1796482733.0,"account_id":"a21","difficulty":null,"observed_at":1796483052.8102674,"problem_id":"2294B","submission_id":"400978524","title":"Koshary II"}
 {"accepted_at":1606553368.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.1292365,"problem_id":"P1001","submission_id":"42770738","title":"A+B Problem"}
 {"accepted_at":1606558540.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.129202,"problem_id":"P1001","submission_id":"42780833","title":"A+B Problem"}
 {"accepted_at":1606558591.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.1291585,"problem_id":"P1001","submission_id":"42780947","title":"A+B Problem"}
@@ -4347,6 +4348,7 @@
 {"accepted_at":1796432604.0,"account_id":"a24","difficulty":1400,"observed_at":1796432717.86831,"problem_id":"295A","submission_id":"400891372","title":"Greg and Array"}
 {"accepted_at":1796442921.0,"account_id":"a24","difficulty":2000,"observed_at":1796443151.2831268,"problem_id":"1244C","submission_id":"400900807","title":"The Football Season"}
 {"accepted_at":1796481598.0,"account_id":"a24","difficulty":null,"observed_at":1796481737.0591373,"problem_id":"2294A","submission_id":"400967187","title":"Domino String"}
+{"accepted_at":1796481863.0,"account_id":"a24","difficulty":null,"observed_at":1796482366.0664294,"problem_id":"2294B","submission_id":"400970351","title":"Koshary II"}
 {"accepted_at":1723101512.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.0678115,"problem_id":"P1182","submission_id":"171381518","title":"数列分段 Section II"}
 {"accepted_at":1723192183.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.067804,"problem_id":"P1168","submission_id":"171622198","title":"中位数"}
 {"accepted_at":1723193429.0,"account_id":"a25","difficulty":3,"observed_at":1792153061.0677886,"problem_id":"P1168","submission_id":"171629459","title":"中位数"}
@@ -4433,6 +4435,7 @@
 {"accepted_at":1796436363.0,"account_id":"a27","difficulty":1400,"observed_at":1796436765.7298517,"problem_id":"295A","submission_id":"400894243","title":"Greg and Array"}
 {"accepted_at":1796438351.0,"account_id":"a27","difficulty":2000,"observed_at":1796438590.9852426,"problem_id":"1244C","submission_id":"400896171","title":"The Football Season"}
 {"accepted_at":1796481776.0,"account_id":"a27","difficulty":null,"observed_at":1796481955.002819,"problem_id":"2294A","submission_id":"400969362","title":"Domino String"}
+{"accepted_at":1796482175.0,"account_id":"a27","difficulty":null,"observed_at":1796482562.5984442,"problem_id":"2294B","submission_id":"400973701","title":"Koshary II"}
 {"accepted_at":1597027173.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.722917,"problem_id":"P5660","submission_id":"36717794","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027237.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7227473,"problem_id":"P5660","submission_id":"36717880","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027971.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7217312,"problem_id":"P5015","submission_id":"36718946","title":"[NOIP 2018 普及组] 标题统计"}
@@ -26939,6 +26942,8 @@
 {"accepted_at":1796181909.0,"account_id":"a172","difficulty":2500,"observed_at":1796182260.6639376,"problem_id":"98C","submission_id":"400577023","title":"Help Greg the Dwarf"}
 {"accepted_at":1796434640.0,"account_id":"a172","difficulty":1400,"observed_at":1796435066.3640556,"problem_id":"295A","submission_id":"400892745","title":"Greg and Array"}
 {"accepted_at":1796439180.0,"account_id":"a172","difficulty":2000,"observed_at":1796439483.3966162,"problem_id":"1244C","submission_id":"400897035","title":"The Football Season"}
+{"accepted_at":1796482015.0,"account_id":"a172","difficulty":null,"observed_at":1796482403.6718836,"problem_id":"2294A","submission_id":"400972149","title":"Domino String"}
+{"accepted_at":1796482535.0,"account_id":"a172","difficulty":null,"observed_at":1796483011.6726203,"problem_id":"2294B","submission_id":"400976888","title":"Koshary II"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}
@@ -28377,6 +28382,7 @@
 {"accepted_at":1794127675.0,"account_id":"a183","difficulty":1800,"observed_at":1794920441.559461,"problem_id":"2280E","submission_id":"397827328","title":"Anti-Productive"}
 {"accepted_at":1794128774.0,"account_id":"a183","difficulty":1800,"observed_at":1794920441.5593388,"problem_id":"2280E","submission_id":"397828934","title":"Anti-Productive"}
 {"accepted_at":1796481460.0,"account_id":"a183","difficulty":null,"observed_at":1796481808.2159839,"problem_id":"2294A","submission_id":"400965079","title":"Domino String"}
+{"accepted_at":1796482175.0,"account_id":"a183","difficulty":null,"observed_at":1796482449.0883503,"problem_id":"2294B","submission_id":"400973704","title":"Koshary II"}
 {"accepted_at":1749036763.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6704295,"problem_id":"11381","submission_id":"1091614","title":"Team Naming"}
 {"accepted_at":1749222440.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6703038,"problem_id":"11380","submission_id":"1094995","title":"Loose Subsequences"}
 {"accepted_at":1779080680.0,"account_id":"a184","difficulty":null,"observed_at":1792486456.2704692,"problem_id":"17467","submission_id":"2391929","title":"Galaxy of Stars in a Dream"}

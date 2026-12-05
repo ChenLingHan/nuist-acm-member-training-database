@@ -2154,6 +2154,7 @@
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1795793714.4575949,"platform":"codeforces","problem_id":"2292B","solved_at":1795793027.0,"source":"codeforces-api","title":"Grapefruit Juice"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1795844417.7454326,"platform":"codeforces","problem_id":"2292C","solved_at":1795843881.0,"source":"codeforces-api","title":"Finding Shapes in the Clouds"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1796481805.3464088,"platform":"codeforces","problem_id":"2294A","solved_at":1796481712.0,"source":"codeforces-api","title":"Domino String"}
+{"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1796483052.8101618,"platform":"codeforces","problem_id":"2294B","solved_at":1796482733.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a21","difficulty":1800,"member_id":"m9","observed_at":1794920444.0470502,"platform":"codeforces","problem_id":"271D","solved_at":1794127977.0,"source":"codeforces-api","title":"Good Substrings"}
 {"account_id":"a21","difficulty":1500,"member_id":"m9","observed_at":1795833432.8583162,"platform":"codeforces","problem_id":"276C","solved_at":1795831417.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a21","difficulty":1400,"member_id":"m9","observed_at":1796432801.9776514,"platform":"codeforces","problem_id":"295A","solved_at":1796432225.0,"source":"codeforces-api","title":"Greg and Array"}
@@ -3223,6 +3224,7 @@
 {"account_id":"a24","difficulty":null,"member_id":"m10","observed_at":1795002487.1525662,"platform":"codeforces","problem_id":"2290G2","solved_at":1795002329.0,"source":"codeforces-api","title":"Lakeside Trail (Hard Version)"}
 {"account_id":"a24","difficulty":null,"member_id":"m10","observed_at":1795007968.9732969,"platform":"codeforces","problem_id":"2290H","solved_at":1795007380.0,"source":"codeforces-api","title":"Extra Road"}
 {"account_id":"a24","difficulty":null,"member_id":"m10","observed_at":1796481737.0590346,"platform":"codeforces","problem_id":"2294A","solved_at":1796481598.0,"source":"codeforces-api","title":"Domino String"}
+{"account_id":"a24","difficulty":null,"member_id":"m10","observed_at":1796482366.0663292,"platform":"codeforces","problem_id":"2294B","solved_at":1796481863.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a24","difficulty":2400,"member_id":"m10","observed_at":1792081262.3190646,"platform":"codeforces","problem_id":"246E","solved_at":1706067325.0,"source":"codeforces-api","title":"Blood Cousins Return"}
 {"account_id":"a24","difficulty":2200,"member_id":"m10","observed_at":1792081262.320592,"platform":"codeforces","problem_id":"25E","solved_at":1699239951.0,"source":"codeforces-api","title":"Test"}
 {"account_id":"a24","difficulty":2200,"member_id":"m10","observed_at":1792081262.3159277,"platform":"codeforces","problem_id":"28C","solved_at":1720669214.0,"source":"codeforces-api","title":"Bath Queue"}
@@ -3328,6 +3330,7 @@
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795591465.3620222,"platform":"codeforces","problem_id":"2289B","solved_at":1795590849.0,"source":"codeforces-api","title":"Problem from Chebarkul"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795593296.0976148,"platform":"codeforces","problem_id":"2289C","solved_at":1795592940.0,"source":"codeforces-api","title":"Problem from Ust-Katav"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796481955.0027175,"platform":"codeforces","problem_id":"2294A","solved_at":1796481776.0,"source":"codeforces-api","title":"Domino String"}
+{"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796482562.598339,"platform":"codeforces","problem_id":"2294B","solved_at":1796482175.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a27","difficulty":1500,"member_id":"m11","observed_at":1795833831.3510284,"platform":"codeforces","problem_id":"276C","solved_at":1795833170.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a27","difficulty":1400,"member_id":"m11","observed_at":1796436765.7297666,"platform":"codeforces","problem_id":"295A","solved_at":1796436363.0,"source":"codeforces-api","title":"Greg and Array"}
 {"account_id":"a27","difficulty":1100,"member_id":"m11","observed_at":1795833222.1712906,"platform":"codeforces","problem_id":"313B","solved_at":1795829249.0,"source":"codeforces-api","title":"Ilya and Queries"}
@@ -21739,6 +21742,8 @@
 {"account_id":"a172","difficulty":null,"member_id":"m57","observed_at":1795794364.3941658,"platform":"codeforces","problem_id":"2292B","solved_at":1795794169.0,"source":"codeforces-api","title":"Grapefruit Juice"}
 {"account_id":"a172","difficulty":null,"member_id":"m57","observed_at":1795794971.3016114,"platform":"codeforces","problem_id":"2292C","solved_at":1795794710.0,"source":"codeforces-api","title":"Finding Shapes in the Clouds"}
 {"account_id":"a172","difficulty":null,"member_id":"m57","observed_at":1795796197.3959107,"platform":"codeforces","problem_id":"2292D","solved_at":1795795926.0,"source":"codeforces-api","title":"Unexpected Precipitation"}
+{"account_id":"a172","difficulty":null,"member_id":"m57","observed_at":1796482403.6717756,"platform":"codeforces","problem_id":"2294A","solved_at":1796482015.0,"source":"codeforces-api","title":"Domino String"}
+{"account_id":"a172","difficulty":null,"member_id":"m57","observed_at":1796483011.6725218,"platform":"codeforces","problem_id":"2294B","solved_at":1796482535.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a172","difficulty":2000,"member_id":"m57","observed_at":1792156008.1751466,"platform":"codeforces","problem_id":"235B","solved_at":1719315090.0,"source":"codeforces-api","title":"Let's Play Osu!"}
 {"account_id":"a172","difficulty":1500,"member_id":"m57","observed_at":1795845675.3594866,"platform":"codeforces","problem_id":"276C","solved_at":1795845155.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a172","difficulty":2200,"member_id":"m57","observed_at":1792156008.1751783,"platform":"codeforces","problem_id":"280C","solved_at":1718415262.0,"source":"codeforces-api","title":"Game on Tree"}
@@ -23054,6 +23059,7 @@
 {"account_id":"a183","difficulty":1300,"member_id":"m80","observed_at":1794920441.5595624,"platform":"codeforces","problem_id":"2284C1","solved_at":1793977965.0,"source":"codeforces-api","title":"Disgusting + GCD (Constructive Version)"}
 {"account_id":"a183","difficulty":1700,"member_id":"m80","observed_at":1794920441.559546,"platform":"codeforces","problem_id":"2284C2","solved_at":1793979913.0,"source":"codeforces-api","title":"Disgusting + GCD (Checker Version)"}
 {"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796481808.2158723,"platform":"codeforces","problem_id":"2294A","solved_at":1796481460.0,"source":"codeforces-api","title":"Domino String"}
+{"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796482449.0882266,"platform":"codeforces","problem_id":"2294B","solved_at":1796482175.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a183","difficulty":1800,"member_id":"m80","observed_at":1792486471.1597798,"platform":"codeforces","problem_id":"300C","solved_at":1737615987.0,"source":"codeforces-api","title":"Beautiful Numbers"}
 {"account_id":"a183","difficulty":1800,"member_id":"m80","observed_at":1792486471.1606162,"platform":"codeforces","problem_id":"471D","solved_at":1730313523.0,"source":"codeforces-api","title":"MUH and Cube Walls"}
 {"account_id":"a183","difficulty":1600,"member_id":"m80","observed_at":1792486471.160011,"platform":"codeforces","problem_id":"510C","solved_at":1733537500.0,"source":"codeforces-api","title":"Fox And Names"}
