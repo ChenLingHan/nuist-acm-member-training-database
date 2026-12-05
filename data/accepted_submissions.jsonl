@@ -4420,6 +4420,7 @@
 {"accepted_at":1795833170.0,"account_id":"a27","difficulty":1500,"observed_at":1795833831.3511097,"problem_id":"276C","submission_id":"400144368","title":"Little Girl and Maximum Sum"}
 {"accepted_at":1796129059.0,"account_id":"a27","difficulty":null,"observed_at":1796129607.7817342,"problem_id":"2280D","submission_id":"400517415","title":"Balanced Subsets"}
 {"accepted_at":1796214173.0,"account_id":"a27","difficulty":1400,"observed_at":1796214558.8459017,"problem_id":"2264C","submission_id":"400624308","title":"Madamant's Skating Dynasty"}
+{"accepted_at":1796436363.0,"account_id":"a27","difficulty":1400,"observed_at":1796436765.7298517,"problem_id":"295A","submission_id":"400894243","title":"Greg and Array"}
 {"accepted_at":1597027173.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.722917,"problem_id":"P5660","submission_id":"36717794","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027237.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7227473,"problem_id":"P5660","submission_id":"36717880","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027971.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7217312,"problem_id":"P5015","submission_id":"36718946","title":"[NOIP 2018 普及组] 标题统计"}
@@ -14899,6 +14900,7 @@
 {"accepted_at":1795829009.0,"account_id":"a94","difficulty":1100,"observed_at":1795833374.674132,"problem_id":"313B","submission_id":"400142783","title":"Ilya and Queries"}
 {"accepted_at":1795833221.0,"account_id":"a94","difficulty":1100,"observed_at":1795833374.674018,"problem_id":"313B","submission_id":"400144407","title":"Ilya and Queries"}
 {"accepted_at":1795837109.0,"account_id":"a94","difficulty":1500,"observed_at":1795837631.0120773,"problem_id":"276C","submission_id":"400147960","title":"Little Girl and Maximum Sum"}
+{"accepted_at":1796436399.0,"account_id":"a94","difficulty":1400,"observed_at":1796436758.7822652,"problem_id":"295A","submission_id":"400894281","title":"Greg and Array"}
 {"accepted_at":1791873578.0,"account_id":"a95","difficulty":4,"observed_at":1792153452.4680367,"problem_id":"P1265","submission_id":"302801976","title":"公路修建"}
 {"accepted_at":1791897747.0,"account_id":"a95","difficulty":3,"observed_at":1792153452.468016,"problem_id":"P4779","submission_id":"302896883","title":"【模板】单源最短路径（标准版）"}
 {"accepted_at":1791899265.0,"account_id":"a95","difficulty":3,"observed_at":1792153452.4679954,"problem_id":"P3366","submission_id":"302904578","title":"【模板】最小生成树"}
