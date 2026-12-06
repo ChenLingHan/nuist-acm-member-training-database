@@ -1075,6 +1075,7 @@
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1490D","tags":["dfs and similar","divide and conquer","implementation"],"title":"Permutation Transformation"}
 {"difficulty":1400,"platform":"codeforces","points":null,"problem_id":"1490E","tags":["binary search","data structures","greedy"],"title":"Accidental Victory"}
 {"difficulty":1500,"platform":"codeforces","points":null,"problem_id":"1490F","tags":["binary search","data structures","greedy","math","sortings"],"title":"Equalize the Array"}
+{"difficulty":2400,"platform":"codeforces","points":1750.0,"problem_id":"1491E","tags":["brute force","dfs and similar","divide and conquer","number theory","trees"],"title":"Fib-tree"}
 {"difficulty":3400,"platform":"codeforces","points":3000.0,"problem_id":"1491H","tags":["data structures","trees"],"title":"Yuezheng Ling and Dynamic Tree"}
 {"difficulty":800,"platform":"codeforces","points":500.0,"problem_id":"1492A","tags":["math"],"title":"Three swimmers"}
 {"difficulty":1100,"platform":"codeforces","points":1000.0,"problem_id":"1492B","tags":["data structures","greedy","math"],"title":"Card Deck"}
