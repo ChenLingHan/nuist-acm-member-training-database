@@ -3978,6 +3978,7 @@
 {"difficulty":1900,"platform":"codeforces","points":2000.0,"problem_id":"510D","tags":["bitmasks","brute force","dp","math"],"title":"Fox And Jumping"}
 {"difficulty":1200,"platform":"codeforces","points":500.0,"problem_id":"514A","tags":["greedy","implementation"],"title":"Chewbaсca and Number"}
 {"difficulty":2000,"platform":"codeforces","points":2000.0,"problem_id":"514C","tags":["binary search","data structures","hashing","string suffix structures","strings"],"title":"Watto and Mechanism"}
+{"difficulty":2000,"platform":"codeforces","points":3000.0,"problem_id":"515D","tags":["constructive algorithms","greedy"],"title":"Drazil and Tiles"}
 {"difficulty":2200,"platform":"codeforces","points":2500.0,"problem_id":"518E","tags":["greedy","implementation","math","ternary search"],"title":"Arthur and Questions"}
 {"difficulty":2100,"platform":"codeforces","points":2500.0,"problem_id":"519E","tags":["binary search","data structures","dfs and similar","dp","trees"],"title":"A and B and Lecture Rooms"}
 {"difficulty":1700,"platform":"codeforces","points":1000.0,"problem_id":"51B","tags":["expression parsing"],"title":"bHTML Tables Analisys"}

@@ -11011,6 +11011,7 @@
 {"accepted_at":1796391045.0,"account_id":"a55","difficulty":1300,"observed_at":1796391531.2376502,"problem_id":"2261D1","submission_id":"400838404","title":"Come Be My Friend, Don't Be So Scared (Easy Version)"}
 {"accepted_at":1796393109.0,"account_id":"a55","difficulty":1000,"observed_at":1796393366.0281796,"problem_id":"2259C","submission_id":"400842439","title":"101"}
 {"accepted_at":1796433673.0,"account_id":"a55","difficulty":1400,"observed_at":1796433757.1801314,"problem_id":"295A","submission_id":"400892002","title":"Greg and Array"}
+{"accepted_at":1796545208.0,"account_id":"a55","difficulty":2000,"observed_at":1796545304.403052,"problem_id":"1244C","submission_id":"401066972","title":"The Football Season"}
 {"accepted_at":1790816323.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.5350244,"problem_id":"B2002","submission_id":"300116637","title":"Hello,World!"}
 {"accepted_at":1790816739.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.535,"problem_id":"B2025","submission_id":"300117395","title":"输出字符菱形"}
 {"accepted_at":1790817898.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.5349705,"problem_id":"P1000","submission_id":"300120108","title":"超级玛丽游戏"}
@@ -23450,6 +23451,7 @@
 {"accepted_at":1796532493.0,"account_id":"a150","difficulty":1500,"observed_at":1796532876.473945,"problem_id":"1873G","submission_id":"401052186","title":"ABBC or BACB"}
 {"accepted_at":1796538417.0,"account_id":"a150","difficulty":1900,"observed_at":1796538544.5987637,"problem_id":"1207E","submission_id":"401058200","title":"XOR Guessing"}
 {"accepted_at":1796540498.0,"account_id":"a150","difficulty":1700,"observed_at":1796540995.4309604,"problem_id":"1681D","submission_id":"401060839","title":"Required Length"}
+{"accepted_at":1796544461.0,"account_id":"a150","difficulty":2000,"observed_at":1796544704.671258,"problem_id":"515D","submission_id":"401065954","title":"Drazil and Tiles"}
 {"accepted_at":1640331112.0,"account_id":"a151","difficulty":5,"observed_at":1792156836.1432106,"problem_id":"P1074","submission_id":"65657307","title":"[NOIP 2009 提高组] 靶形数独"}
 {"accepted_at":1642322056.0,"account_id":"a151","difficulty":4,"observed_at":1792156836.143155,"problem_id":"P6909","submission_id":"66901814","title":"[ICPC 2015 WF] Keyboarding"}
 {"accepted_at":1643172270.0,"account_id":"a151","difficulty":4,"observed_at":1792156835.1336248,"problem_id":"P4667","submission_id":"67990253","title":"[BalticOI 2011] Switch the Lamp On (Day1)"}
