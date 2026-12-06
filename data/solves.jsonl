@@ -10635,6 +10635,7 @@
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1795790828.1454647,"platform":"codeforces","problem_id":"2292B","solved_at":1795790753.0,"source":"codeforces-api","title":"Grapefruit Juice"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1795792047.9541435,"platform":"codeforces","problem_id":"2292C","solved_at":1795791677.0,"source":"codeforces-api","title":"Finding Shapes in the Clouds"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1796532806.2821996,"platform":"codeforces","problem_id":"2294A","solved_at":1796532656.0,"source":"codeforces-api","title":"Domino String"}
+{"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1796561458.7259789,"platform":"codeforces","problem_id":"2294B","solved_at":1796560979.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1796551070.2276871,"platform":"codeforces","problem_id":"2294C","solved_at":1796551060.0,"source":"codeforces-api","title":"Double Split Experiment"}
 {"account_id":"a74","difficulty":2000,"member_id":"m32","observed_at":1794920747.8246155,"platform":"codeforces","problem_id":"243B","solved_at":1794360639.0,"source":"codeforces-api","title":"Hydra"}
 {"account_id":"a74","difficulty":1100,"member_id":"m32","observed_at":1794920747.8246815,"platform":"codeforces","problem_id":"252A","solved_at":1794314593.0,"source":"codeforces-api","title":"Little Xor"}
@@ -16270,6 +16271,7 @@
 {"account_id":"a124","difficulty":2400,"member_id":"m54","observed_at":1796552682.222149,"platform":"codeforces","problem_id":"1473E","solved_at":1796552139.0,"source":"codeforces-api","title":"Minimum Path"}
 {"account_id":"a124","difficulty":1800,"member_id":"m54","observed_at":1792148519.676826,"platform":"codeforces","problem_id":"148D","solved_at":1789630296.0,"source":"codeforces-api","title":"Bag of mice"}
 {"account_id":"a124","difficulty":2400,"member_id":"m54","observed_at":1796540404.5942214,"platform":"codeforces","problem_id":"1491E","solved_at":1796539800.0,"source":"codeforces-api","title":"Fib-tree"}
+{"account_id":"a124","difficulty":2500,"member_id":"m54","observed_at":1796560627.6270726,"platform":"codeforces","problem_id":"1612G","solved_at":1796560219.0,"source":"codeforces-api","title":"Max Sum Array"}
 {"account_id":"a124","difficulty":2400,"member_id":"m54","observed_at":1792148519.6814036,"platform":"codeforces","problem_id":"1630D","solved_at":1773845652.0,"source":"codeforces-api","title":"Flipping Range"}
 {"account_id":"a124","difficulty":2500,"member_id":"m54","observed_at":1792148519.681038,"platform":"codeforces","problem_id":"1658E","solved_at":1774504891.0,"source":"codeforces-api","title":"Gojou and Matrix Game"}
 {"account_id":"a124","difficulty":2400,"member_id":"m54","observed_at":1792148519.6813848,"platform":"codeforces","problem_id":"1667C","solved_at":1773900773.0,"source":"codeforces-api","title":"Half Queen Cover"}
