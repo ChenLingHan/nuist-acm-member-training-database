@@ -749,6 +749,8 @@
 {"difficulty":2700,"platform":"codeforces","points":2000.0,"problem_id":"1205D","tags":["constructive algorithms","trees"],"title":"Almost All"}
 {"difficulty":1900,"platform":"codeforces","points":null,"problem_id":"1207E","tags":["bitmasks","interactive","math"],"title":"XOR Guessing"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"1207F","tags":["brute force","data structures","implementation"],"title":"Remainder Problem"}
+{"difficulty":2000,"platform":"codeforces","points":1000.0,"problem_id":"1209E1","tags":["bitmasks","brute force","dp","greedy","sortings"],"title":"Rotate Columns (easy version)"}
+{"difficulty":2500,"platform":"codeforces","points":1500.0,"problem_id":"1209E2","tags":["bitmasks","dp","greedy","sortings"],"title":"Rotate Columns (hard version)"}
 {"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"1211A","tags":["*special","implementation"],"title":"Three Problems"}
 {"difficulty":900,"platform":"codeforces","points":null,"problem_id":"1213A","tags":["math"],"title":"Chips Moving"}
 {"difficulty":1100,"platform":"codeforces","points":null,"problem_id":"1213B","tags":["data structures","implementation"],"title":"Bad Prices"}
