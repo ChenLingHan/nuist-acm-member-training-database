@@ -1386,6 +1386,7 @@
 {"accepted_at":1796532995.0,"account_id":"a8","difficulty":1500,"observed_at":1796533512.727522,"problem_id":"1873G","submission_id":"401052644","title":"ABBC or BACB"}
 {"accepted_at":1796538756.0,"account_id":"a8","difficulty":1700,"observed_at":1796539064.7128356,"problem_id":"1681D","submission_id":"401058612","title":"Required Length"}
 {"accepted_at":1796540052.0,"account_id":"a8","difficulty":1900,"observed_at":1796540284.2101738,"problem_id":"1207E","submission_id":"401060248","title":"XOR Guessing"}
+{"accepted_at":1796546147.0,"account_id":"a8","difficulty":2000,"observed_at":1796546369.460842,"problem_id":"515D","submission_id":"401068200","title":"Drazil and Tiles"}
 {"accepted_at":1757640672.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.153972,"problem_id":"P1000","submission_id":"235068445","title":"超级玛丽游戏"}
 {"accepted_at":1757653588.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.1539457,"problem_id":"P1001","submission_id":"235081572","title":"A+B Problem"}
 {"accepted_at":1757655108.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.153917,"problem_id":"P1035","submission_id":"235083496","title":"[NOIP 2002 普及组] 级数求和"}
@@ -11012,6 +11013,7 @@
 {"accepted_at":1796393109.0,"account_id":"a55","difficulty":1000,"observed_at":1796393366.0281796,"problem_id":"2259C","submission_id":"400842439","title":"101"}
 {"accepted_at":1796433673.0,"account_id":"a55","difficulty":1400,"observed_at":1796433757.1801314,"problem_id":"295A","submission_id":"400892002","title":"Greg and Array"}
 {"accepted_at":1796545208.0,"account_id":"a55","difficulty":2000,"observed_at":1796545304.403052,"problem_id":"1244C","submission_id":"401066972","title":"The Football Season"}
+{"accepted_at":1796545317.0,"account_id":"a55","difficulty":2000,"observed_at":1796545912.9235425,"problem_id":"1244C","submission_id":"401067119","title":"The Football Season"}
 {"accepted_at":1790816323.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.5350244,"problem_id":"B2002","submission_id":"300116637","title":"Hello,World!"}
 {"accepted_at":1790816739.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.535,"problem_id":"B2025","submission_id":"300117395","title":"输出字符菱形"}
 {"accepted_at":1790817898.0,"account_id":"a56","difficulty":1,"observed_at":1792155605.5349705,"problem_id":"P1000","submission_id":"300120108","title":"超级玛丽游戏"}
