@@ -2783,6 +2783,7 @@
 {"accepted_at":1796482733.0,"account_id":"a21","difficulty":null,"observed_at":1796483052.8102674,"problem_id":"2294B","submission_id":"400978524","title":"Koshary II"}
 {"accepted_at":1796536470.0,"account_id":"a21","difficulty":null,"observed_at":1796536746.3680763,"problem_id":"2294C","submission_id":"401056042","title":"Double Split Experiment"}
 {"accepted_at":1796560100.0,"account_id":"a21","difficulty":900,"observed_at":1796560162.773951,"problem_id":"2060C","submission_id":"401088007","title":"Game of Mathletes"}
+{"accepted_at":1796564397.0,"account_id":"a21","difficulty":1200,"observed_at":1796564453.5775986,"problem_id":"2056C","submission_id":"401095389","title":"Palindromic Subsequences"}
 {"accepted_at":1606553368.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.1292365,"problem_id":"P1001","submission_id":"42770738","title":"A+B Problem"}
 {"accepted_at":1606558540.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.129202,"problem_id":"P1001","submission_id":"42780833","title":"A+B Problem"}
 {"accepted_at":1606558591.0,"account_id":"a22","difficulty":1,"observed_at":1792168047.1291585,"problem_id":"P1001","submission_id":"42780947","title":"A+B Problem"}
@@ -13110,6 +13111,7 @@
 {"accepted_at":1796548401.0,"account_id":"a74","difficulty":null,"observed_at":1796548636.998066,"problem_id":"104146K","submission_id":"401071378","title":"Kyuu Sort"}
 {"accepted_at":1796551060.0,"account_id":"a74","difficulty":null,"observed_at":1796551070.2319343,"problem_id":"2294C","submission_id":"401075363","title":"Double Split Experiment"}
 {"accepted_at":1796560979.0,"account_id":"a74","difficulty":null,"observed_at":1796561458.7260864,"problem_id":"2294B","submission_id":"401089292","title":"Koshary II"}
+{"accepted_at":1796564590.0,"account_id":"a74","difficulty":null,"observed_at":1796565146.4186895,"problem_id":"105818C","submission_id":"401095791","title":"Walk"}
 {"accepted_at":1790162814.0,"account_id":"a75","difficulty":1,"observed_at":1792150401.6835334,"problem_id":"P1035","submission_id":"298940917","title":"[NOIP 2002 普及组] 级数求和"}
 {"accepted_at":1790163034.0,"account_id":"a75","difficulty":1,"observed_at":1792150401.6835148,"problem_id":"P1046","submission_id":"298941757","title":"[NOIP 2005 普及组] 陶陶摘苹果"}
 {"accepted_at":1790216330.0,"account_id":"a75","difficulty":2,"observed_at":1792150401.6834967,"problem_id":"B4105","submission_id":"299001311","title":"[CSP-X2024 山东] 消灭怪兽"}
