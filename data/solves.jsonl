@@ -877,6 +877,7 @@
 {"account_id":"a8","difficulty":800,"member_id":"m4","observed_at":1792073909.8305993,"platform":"codeforces","problem_id":"1159A","solved_at":1789524965.0,"source":"codeforces-api","title":"A pile of stones"}
 {"account_id":"a8","difficulty":2100,"member_id":"m4","observed_at":1792676374.0111094,"platform":"codeforces","problem_id":"1187E","solved_at":1792676053.0,"source":"codeforces-api","title":"Tree Painting"}
 {"account_id":"a8","difficulty":1400,"member_id":"m4","observed_at":1792073909.8299813,"platform":"codeforces","problem_id":"1190A","solved_at":1790924217.0,"source":"codeforces-api","title":"Tokitsukaze and Discard Items"}
+{"account_id":"a8","difficulty":1900,"member_id":"m4","observed_at":1796540284.2100823,"platform":"codeforces","problem_id":"1207E","solved_at":1796540052.0,"source":"codeforces-api","title":"XOR Guessing"}
 {"account_id":"a8","difficulty":2100,"member_id":"m4","observed_at":1792073909.830016,"platform":"codeforces","problem_id":"1207F","solved_at":1790861377.0,"source":"codeforces-api","title":"Remainder Problem"}
 {"account_id":"a8","difficulty":1500,"member_id":"m4","observed_at":1792073909.8298454,"platform":"codeforces","problem_id":"121B","solved_at":1791436005.0,"source":"codeforces-api","title":"Lucky Transformation"}
 {"account_id":"a8","difficulty":2200,"member_id":"m4","observed_at":1792830327.067036,"platform":"codeforces","problem_id":"1238E","solved_at":1792829865.0,"source":"codeforces-api","title":"Keyboard Purchase"}
@@ -15057,6 +15058,7 @@
 {"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1794920488.0924344,"platform":"codeforces","problem_id":"2290F","solved_at":1794502100.0,"source":"codeforces-api","title":"Value Counters"}
 {"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1796483854.7964993,"platform":"codeforces","problem_id":"2294A","solved_at":1796483376.0,"source":"codeforces-api","title":"Domino String"}
 {"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1796484463.7781086,"platform":"codeforces","problem_id":"2294B","solved_at":1796484303.0,"source":"codeforces-api","title":"Koshary II"}
+{"account_id":"a109","difficulty":null,"member_id":"m48","observed_at":1796540115.2595568,"platform":"codeforces","problem_id":"2294C","solved_at":1796539955.0,"source":"codeforces-api","title":"Double Split Experiment"}
 {"account_id":"a109","difficulty":1500,"member_id":"m48","observed_at":1795846827.4698565,"platform":"codeforces","problem_id":"276C","solved_at":1795846687.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a109","difficulty":1400,"member_id":"m48","observed_at":1796435406.5160384,"platform":"codeforces","problem_id":"295A","solved_at":1796435123.0,"source":"codeforces-api","title":"Greg and Array"}
 {"account_id":"a109","difficulty":1100,"member_id":"m48","observed_at":1795834616.3249788,"platform":"codeforces","problem_id":"313B","solved_at":1795834355.0,"source":"codeforces-api","title":"Ilya and Queries"}
@@ -16260,6 +16262,7 @@
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1792148519.6778705,"platform":"codeforces","problem_id":"106193F","solved_at":1785045900.0,"source":"codeforces-api","title":"Faulty Fraction"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1792148519.6779237,"platform":"codeforces","problem_id":"106193J","solved_at":1785045378.0,"source":"codeforces-api","title":"Judging Problem"}
 {"account_id":"a124","difficulty":1800,"member_id":"m54","observed_at":1792148519.676826,"platform":"codeforces","problem_id":"148D","solved_at":1789630296.0,"source":"codeforces-api","title":"Bag of mice"}
+{"account_id":"a124","difficulty":2400,"member_id":"m54","observed_at":1796540404.5942214,"platform":"codeforces","problem_id":"1491E","solved_at":1796539800.0,"source":"codeforces-api","title":"Fib-tree"}
 {"account_id":"a124","difficulty":2400,"member_id":"m54","observed_at":1792148519.6814036,"platform":"codeforces","problem_id":"1630D","solved_at":1773845652.0,"source":"codeforces-api","title":"Flipping Range"}
 {"account_id":"a124","difficulty":2500,"member_id":"m54","observed_at":1792148519.681038,"platform":"codeforces","problem_id":"1658E","solved_at":1774504891.0,"source":"codeforces-api","title":"Gojou and Matrix Game"}
 {"account_id":"a124","difficulty":2400,"member_id":"m54","observed_at":1792148519.6813848,"platform":"codeforces","problem_id":"1667C","solved_at":1773900773.0,"source":"codeforces-api","title":"Half Queen Cover"}

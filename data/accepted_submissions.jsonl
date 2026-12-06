@@ -1385,6 +1385,7 @@
 {"accepted_at":1796530617.0,"account_id":"a8","difficulty":1500,"observed_at":1796531072.5151126,"problem_id":"1873G","submission_id":"401050748","title":"ABBC or BACB"}
 {"accepted_at":1796532995.0,"account_id":"a8","difficulty":1500,"observed_at":1796533512.727522,"problem_id":"1873G","submission_id":"401052644","title":"ABBC or BACB"}
 {"accepted_at":1796538756.0,"account_id":"a8","difficulty":1700,"observed_at":1796539064.7128356,"problem_id":"1681D","submission_id":"401058612","title":"Required Length"}
+{"accepted_at":1796540052.0,"account_id":"a8","difficulty":1900,"observed_at":1796540284.2101738,"problem_id":"1207E","submission_id":"401060248","title":"XOR Guessing"}
 {"accepted_at":1757640672.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.153972,"problem_id":"P1000","submission_id":"235068445","title":"超级玛丽游戏"}
 {"accepted_at":1757653588.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.1539457,"problem_id":"P1001","submission_id":"235081572","title":"A+B Problem"}
 {"accepted_at":1757655108.0,"account_id":"a9","difficulty":1,"observed_at":1792161167.153917,"problem_id":"P1035","submission_id":"235083496","title":"[NOIP 2002 普及组] 级数求和"}
@@ -19122,6 +19123,7 @@
 {"accepted_at":1796452696.0,"account_id":"a109","difficulty":2000,"observed_at":1796452717.5933151,"problem_id":"1244C","submission_id":"400912816","title":"The Football Season"}
 {"accepted_at":1796483376.0,"account_id":"a109","difficulty":null,"observed_at":1796483854.7965996,"problem_id":"2294A","submission_id":"400983247","title":"Domino String"}
 {"accepted_at":1796484303.0,"account_id":"a109","difficulty":null,"observed_at":1796484463.7782083,"problem_id":"2294B","submission_id":"400988839","title":"Koshary II"}
+{"accepted_at":1796539955.0,"account_id":"a109","difficulty":null,"observed_at":1796540115.2596514,"problem_id":"2294C","submission_id":"401060132","title":"Double Split Experiment"}
 {"accepted_at":1728786432.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9546237,"problem_id":"B2002","submission_id":"181756411","title":"Hello,World!"}
 {"accepted_at":1728786686.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9545975,"problem_id":"B2025","submission_id":"181758018","title":"输出字符菱形"}
 {"accepted_at":1728787299.0,"account_id":"a110","difficulty":1,"observed_at":1792164132.9545684,"problem_id":"P1000","submission_id":"181762276","title":"超级玛丽游戏"}
@@ -20660,6 +20662,7 @@
 {"accepted_at":1796481627.0,"account_id":"a124","difficulty":null,"observed_at":1796482211.1180608,"problem_id":"2294B","submission_id":"400967590","title":"Koshary II"}
 {"accepted_at":1796482967.0,"account_id":"a124","difficulty":null,"observed_at":1796483428.3615792,"problem_id":"2294C","submission_id":"400980330","title":"Double Split Experiment"}
 {"accepted_at":1796485041.0,"account_id":"a124","difficulty":null,"observed_at":1796485254.146329,"problem_id":"2294D","submission_id":"400992873","title":"Drama"}
+{"accepted_at":1796539800.0,"account_id":"a124","difficulty":2400,"observed_at":1796540404.5943043,"problem_id":"1491E","submission_id":"401059919","title":"Fib-tree"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
