@@ -1423,6 +1423,7 @@
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1681A","tags":["games","greedy"],"title":"Game with Cards"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1681B","tags":["implementation","math"],"title":"Card Trick"}
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1681C","tags":["implementation","sortings"],"title":"Double Sort"}
+{"difficulty":1700,"platform":"codeforces","points":null,"problem_id":"1681D","tags":["brute force","dfs and similar","dp","hashing","shortest paths"],"title":"Required Length"}
 {"difficulty":2600,"platform":"codeforces","points":null,"problem_id":"1681E","tags":["data structures","dp","matrices","shortest paths"],"title":"Labyrinth Adventures"}
 {"difficulty":2300,"platform":"codeforces","points":null,"problem_id":"1681F","tags":["data structures","dfs and similar","divide and conquer","dp","dsu","trees"],"title":"Unique Occurrences"}
 {"difficulty":800,"platform":"codeforces","points":750.0,"problem_id":"1682A","tags":["greedy","strings"],"title":"Palindromic Indices"}
