@@ -3793,10 +3793,10 @@
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292D","tags":["dp","games"],"title":"Unexpected Precipitation"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292E","tags":["binary search","bitmasks","greedy","math"],"title":"Blush"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2292H","tags":["dp","graphs","trees"],"title":"Missed Call"}
-{"difficulty":null,"platform":"codeforces","points":500.0,"problem_id":"2294A","tags":[],"title":"Domino String"}
-{"difficulty":null,"platform":"codeforces","points":1000.0,"problem_id":"2294B","tags":[],"title":"Koshary II"}
-{"difficulty":null,"platform":"codeforces","points":1500.0,"problem_id":"2294C","tags":[],"title":"Double Split Experiment"}
-{"difficulty":null,"platform":"codeforces","points":2000.0,"problem_id":"2294D","tags":["bitmasks","dp"],"title":"Drama"}
+{"difficulty":null,"platform":"codeforces","points":500.0,"problem_id":"2294A","tags":["greedy"],"title":"Domino String"}
+{"difficulty":null,"platform":"codeforces","points":1000.0,"problem_id":"2294B","tags":["constructive algorithms","math"],"title":"Koshary II"}
+{"difficulty":null,"platform":"codeforces","points":1500.0,"problem_id":"2294C","tags":["brute force","data structures","math"],"title":"Double Split Experiment"}
+{"difficulty":null,"platform":"codeforces","points":2000.0,"problem_id":"2294D","tags":["bitmasks","brute force","dfs and similar","dp"],"title":"Drama"}
 {"difficulty":null,"platform":"codeforces","points":2250.0,"problem_id":"2294E","tags":["constructive algorithms","dfs and similar","dp","graphs","greedy","shortest paths","trees"],"title":"Magnetic"}
 {"difficulty":null,"platform":"codeforces","points":2750.0,"problem_id":"2294F","tags":["dfs and similar","dp","implementation","trees"],"title":"Homecoming"}
 {"difficulty":1700,"platform":"codeforces","points":500.0,"problem_id":"229B","tags":["binary search","data structures","graphs","shortest paths"],"title":"Planets"}
