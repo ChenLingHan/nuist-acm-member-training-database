@@ -3750,6 +3750,7 @@
 {"difficulty":1400,"platform":"codeforces","points":1500.0,"problem_id":"2280C","tags":["binary search","greedy"],"title":"Reverse and Double"}
 {"difficulty":1700,"platform":"codeforces","points":1750.0,"problem_id":"2280D","tags":["dp"],"title":"Balanced Subsets"}
 {"difficulty":1800,"platform":"codeforces","points":2000.0,"problem_id":"2280E","tags":["greedy","math","two pointers"],"title":"Anti-Productive"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2282A","tags":[],"title":"Nearest Exit"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"2283A","tags":["greedy","math","two pointers"],"title":"Numbers on the Board"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"2283B","tags":["brute force","number theory"],"title":"Rhythmic String"}
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"2283C","tags":["bitmasks","constructive algorithms"],"title":"Big XOR"}
