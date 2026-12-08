@@ -1723,6 +1723,7 @@
 {"difficulty":3000,"platform":"codeforces","points":500.0,"problem_id":"1764G2","tags":["binary search","interactive"],"title":"Doremy's Perfect DS Class (Medium Version)"}
 {"difficulty":3300,"platform":"codeforces","points":500.0,"problem_id":"1764G3","tags":["binary search","interactive"],"title":"Doremy's Perfect DS Class (Hard Version)"}
 {"difficulty":2600,"platform":"codeforces","points":null,"problem_id":"1765C","tags":["combinatorics","dp","probabilities"],"title":"Card Guessing"}
+{"difficulty":1700,"platform":"codeforces","points":null,"problem_id":"1765D","tags":["binary search","constructive algorithms","two pointers"],"title":"Watch the Videos"}
 {"difficulty":2600,"platform":"codeforces","points":null,"problem_id":"1765G","tags":["constructive algorithms","interactive","probabilities"],"title":"Guess the String"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1766A","tags":["brute force","implementation"],"title":"Extremely Round"}
 {"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"1766B","tags":["implementation"],"title":"Notepad#"}
