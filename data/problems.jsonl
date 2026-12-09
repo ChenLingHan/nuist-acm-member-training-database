@@ -997,6 +997,7 @@
 {"difficulty":1500,"platform":"codeforces","points":1250.0,"problem_id":"1419C","tags":["greedy","implementation","math"],"title":"Killjoy"}
 {"difficulty":1000,"platform":"codeforces","points":750.0,"problem_id":"1419D1","tags":["binary search","constructive algorithms","greedy","sortings"],"title":"Sage's Birthday (easy version)"}
 {"difficulty":1500,"platform":"codeforces","points":1000.0,"problem_id":"1419D2","tags":["binary search","brute force","constructive algorithms","greedy","sortings","two pointers"],"title":"Sage's Birthday (hard version)"}
+{"difficulty":1800,"platform":"codeforces","points":2000.0,"problem_id":"141C","tags":["constructive algorithms","greedy","sortings"],"title":"Queue"}
 {"difficulty":900,"platform":"codeforces","points":500.0,"problem_id":"1420A","tags":["math","sortings"],"title":"Cubes Sorting"}
 {"difficulty":1200,"platform":"codeforces","points":1000.0,"problem_id":"1420B","tags":["bitmasks","math"],"title":"Rock and Lever"}
 {"difficulty":1300,"platform":"codeforces","points":1000.0,"problem_id":"1420C1","tags":["constructive algorithms","dp","greedy"],"title":"Pokémon Army (easy version)"}
