@@ -1658,6 +1658,7 @@
 {"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1794920754.86354,"platform":"codeforces","problem_id":"2290B","solved_at":1794497602.0,"source":"codeforces-api","title":"Stubborn Pen"}
 {"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1797002709.317021,"platform":"codeforces","problem_id":"2295A","solved_at":1797002138.0,"source":"codeforces-api","title":"Keys and Lockers"}
 {"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1797003323.634486,"platform":"codeforces","problem_id":"2295B","solved_at":1797003188.0,"source":"codeforces-api","title":"Banana Boxes"}
+{"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1797006996.7013447,"platform":"codeforces","problem_id":"2295C","solved_at":1797006445.0,"source":"codeforces-api","title":"Tedious Problem"}
 {"account_id":"a14","difficulty":1500,"member_id":"m6","observed_at":1795837623.6751091,"platform":"codeforces","problem_id":"276C","solved_at":1795837376.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a14","difficulty":1100,"member_id":"m6","observed_at":1795835188.3902946,"platform":"codeforces","problem_id":"313B","solved_at":1795834600.0,"source":"codeforces-api","title":"Ilya and Queries"}
 {"account_id":"a15","difficulty":2,"member_id":"m7","observed_at":1792076650.6310737,"platform":"luogu","problem_id":"B3862","solved_at":1761973505.0,"source":"luogu-practice-snapshot","title":"图的遍历（简单版）"}
@@ -9162,6 +9163,7 @@
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797001649.2443273,"platform":"codeforces","problem_id":"2295B","solved_at":1797001286.0,"source":"codeforces-api","title":"Banana Boxes"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797002868.508952,"platform":"codeforces","problem_id":"2295C","solved_at":1797002329.0,"source":"codeforces-api","title":"Tedious Problem"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797004112.875989,"platform":"codeforces","problem_id":"2295D","solved_at":1797003613.0,"source":"codeforces-api","title":"Big Jumps"}
+{"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797007179.1648762,"platform":"codeforces","problem_id":"2295E","solved_at":1797006754.0,"source":"codeforces-api","title":"Division Path"}
 {"account_id":"a59","difficulty":1500,"member_id":"m25","observed_at":1792127082.0522456,"platform":"codeforces","problem_id":"553A","solved_at":1769588714.0,"source":"codeforces-api","title":"Kyoya and Colored Balls"}
 {"account_id":"a59","difficulty":1000,"member_id":"m25","observed_at":1792127082.0525355,"platform":"codeforces","problem_id":"577A","solved_at":1769234644.0,"source":"codeforces-api","title":"Multiplication Table"}
 {"account_id":"a59","difficulty":1100,"member_id":"m25","observed_at":1792127082.0523074,"platform":"codeforces","problem_id":"630C","solved_at":1769578455.0,"source":"codeforces-api","title":"Lucky Numbers"}
@@ -10668,6 +10670,7 @@
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797001201.6853611,"platform":"codeforces","problem_id":"2295B","solved_at":1797000887.0,"source":"codeforces-api","title":"Banana Boxes"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797001808.9835932,"platform":"codeforces","problem_id":"2295C","solved_at":1797001464.0,"source":"codeforces-api","title":"Tedious Problem"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797003027.683626,"platform":"codeforces","problem_id":"2295D","solved_at":1797002855.0,"source":"codeforces-api","title":"Big Jumps"}
+{"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797007309.1134164,"platform":"codeforces","problem_id":"2295E","solved_at":1797007238.0,"source":"codeforces-api","title":"Division Path"}
 {"account_id":"a74","difficulty":2000,"member_id":"m32","observed_at":1794920747.8246155,"platform":"codeforces","problem_id":"243B","solved_at":1794360639.0,"source":"codeforces-api","title":"Hydra"}
 {"account_id":"a74","difficulty":1100,"member_id":"m32","observed_at":1794920747.8246815,"platform":"codeforces","problem_id":"252A","solved_at":1794314593.0,"source":"codeforces-api","title":"Little Xor"}
 {"account_id":"a74","difficulty":1800,"member_id":"m32","observed_at":1792127097.1282372,"platform":"codeforces","problem_id":"271D","solved_at":1785812259.0,"source":"codeforces-api","title":"Good Substrings"}

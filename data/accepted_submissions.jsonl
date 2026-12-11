@@ -2138,6 +2138,7 @@
 {"accepted_at":1795837376.0,"account_id":"a14","difficulty":1500,"observed_at":1795837623.6752062,"problem_id":"276C","submission_id":"400148197","title":"Little Girl and Maximum Sum"}
 {"accepted_at":1797002138.0,"account_id":"a14","difficulty":null,"observed_at":1797002709.3171208,"problem_id":"2295A","submission_id":"401725643","title":"Keys and Lockers"}
 {"accepted_at":1797003188.0,"account_id":"a14","difficulty":null,"observed_at":1797003323.6345932,"problem_id":"2295B","submission_id":"401741156","title":"Banana Boxes"}
+{"accepted_at":1797006445.0,"account_id":"a14","difficulty":null,"observed_at":1797006996.7014403,"problem_id":"2295C","submission_id":"401772368","title":"Tedious Problem"}
 {"accepted_at":1760371539.0,"account_id":"a15","difficulty":2,"observed_at":1792153181.8226588,"problem_id":"P3984","submission_id":"240431884","title":"高兴的津津"}
 {"accepted_at":1760439449.0,"account_id":"a15","difficulty":2,"observed_at":1792153181.8226109,"problem_id":"P3392","submission_id":"240523673","title":"涂条纹"}
 {"accepted_at":1761355194.0,"account_id":"a15","difficulty":2,"observed_at":1792153181.822582,"problem_id":"P1162","submission_id":"242805276","title":"填涂颜色"}
@@ -11457,6 +11458,7 @@
 {"accepted_at":1797001286.0,"account_id":"a59","difficulty":null,"observed_at":1797001649.2444327,"problem_id":"2295B","submission_id":"401710024","title":"Banana Boxes"}
 {"accepted_at":1797002329.0,"account_id":"a59","difficulty":null,"observed_at":1797002868.5090559,"problem_id":"2295C","submission_id":"401728745","title":"Tedious Problem"}
 {"accepted_at":1797003613.0,"account_id":"a59","difficulty":null,"observed_at":1797004112.8761063,"problem_id":"2295D","submission_id":"401746417","title":"Big Jumps"}
+{"accepted_at":1797006754.0,"account_id":"a59","difficulty":null,"observed_at":1797007179.1649764,"problem_id":"2295E","submission_id":"401774529","title":"Division Path"}
 {"accepted_at":1760525477.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8009367,"problem_id":"B2002","submission_id":"240704304","title":"Hello,World!"}
 {"accepted_at":1761389468.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008785,"problem_id":"P1001","submission_id":"243021234","title":"A+B Problem"}
 {"accepted_at":1761737280.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008492,"problem_id":"P1000","submission_id":"243982356","title":"超级玛丽游戏"}
@@ -13143,6 +13145,7 @@
 {"accepted_at":1797000887.0,"account_id":"a74","difficulty":null,"observed_at":1797001201.6855674,"problem_id":"2295B","submission_id":"401700965","title":"Banana Boxes"}
 {"accepted_at":1797001464.0,"account_id":"a74","difficulty":null,"observed_at":1797001808.98369,"problem_id":"2295C","submission_id":"401713552","title":"Tedious Problem"}
 {"accepted_at":1797002855.0,"account_id":"a74","difficulty":null,"observed_at":1797003027.7214835,"problem_id":"2295D","submission_id":"401736667","title":"Big Jumps"}
+{"accepted_at":1797007238.0,"account_id":"a74","difficulty":null,"observed_at":1797007309.1135354,"problem_id":"2295E","submission_id":"401777621","title":"Division Path"}
 {"accepted_at":1790162814.0,"account_id":"a75","difficulty":1,"observed_at":1792150401.6835334,"problem_id":"P1035","submission_id":"298940917","title":"[NOIP 2002 普及组] 级数求和"}
 {"accepted_at":1790163034.0,"account_id":"a75","difficulty":1,"observed_at":1792150401.6835148,"problem_id":"P1046","submission_id":"298941757","title":"[NOIP 2005 普及组] 陶陶摘苹果"}
 {"accepted_at":1790216330.0,"account_id":"a75","difficulty":2,"observed_at":1792150401.6834967,"problem_id":"B4105","submission_id":"299001311","title":"[CSP-X2024 山东] 消灭怪兽"}
