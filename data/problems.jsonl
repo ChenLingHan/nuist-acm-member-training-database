@@ -3813,6 +3813,8 @@
 {"difficulty":null,"platform":"codeforces","points":2000.0,"problem_id":"2294D","tags":["bitmasks","brute force","dfs and similar","dp"],"title":"Drama"}
 {"difficulty":null,"platform":"codeforces","points":2250.0,"problem_id":"2294E","tags":["constructive algorithms","dfs and similar","dp","graphs","greedy","shortest paths","trees"],"title":"Magnetic"}
 {"difficulty":null,"platform":"codeforces","points":2750.0,"problem_id":"2294F","tags":["dfs and similar","dp","implementation","trees"],"title":"Homecoming"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295A","tags":[],"title":"Keys and Lockers"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295B","tags":[],"title":"Banana Boxes"}
 {"difficulty":1700,"platform":"codeforces","points":500.0,"problem_id":"229B","tags":["binary search","data structures","graphs","shortest paths"],"title":"Planets"}
 {"difficulty":1900,"platform":"codeforces","points":1000.0,"problem_id":"229C","tags":["combinatorics","graphs","math"],"title":"Triangles"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"22A","tags":["brute force"],"title":"Second Order Statistics"}
