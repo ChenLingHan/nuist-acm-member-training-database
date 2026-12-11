@@ -1656,6 +1656,8 @@
 {"account_id":"a14","difficulty":800,"member_id":"m6","observed_at":1794920754.8633273,"platform":"codeforces","problem_id":"2285A","solved_at":1794756168.0,"source":"codeforces-api","title":"Composite Permutation"}
 {"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1794920754.8635833,"platform":"codeforces","problem_id":"2290A","solved_at":1794496356.0,"source":"codeforces-api","title":"Three Piles"}
 {"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1794920754.86354,"platform":"codeforces","problem_id":"2290B","solved_at":1794497602.0,"source":"codeforces-api","title":"Stubborn Pen"}
+{"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1797002709.317021,"platform":"codeforces","problem_id":"2295A","solved_at":1797002138.0,"source":"codeforces-api","title":"Keys and Lockers"}
+{"account_id":"a14","difficulty":null,"member_id":"m6","observed_at":1797003323.634486,"platform":"codeforces","problem_id":"2295B","solved_at":1797003188.0,"source":"codeforces-api","title":"Banana Boxes"}
 {"account_id":"a14","difficulty":1500,"member_id":"m6","observed_at":1795837623.6751091,"platform":"codeforces","problem_id":"276C","solved_at":1795837376.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a14","difficulty":1100,"member_id":"m6","observed_at":1795835188.3902946,"platform":"codeforces","problem_id":"313B","solved_at":1795834600.0,"source":"codeforces-api","title":"Ilya and Queries"}
 {"account_id":"a15","difficulty":2,"member_id":"m7","observed_at":1792076650.6310737,"platform":"luogu","problem_id":"B3862","solved_at":1761973505.0,"source":"luogu-practice-snapshot","title":"图的遍历（简单版）"}
@@ -2170,6 +2172,8 @@
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1796481805.3464088,"platform":"codeforces","problem_id":"2294A","solved_at":1796481712.0,"source":"codeforces-api","title":"Domino String"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1796483052.8101618,"platform":"codeforces","problem_id":"2294B","solved_at":1796482733.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1796536746.3679774,"platform":"codeforces","problem_id":"2294C","solved_at":1796536470.0,"source":"codeforces-api","title":"Double Split Experiment"}
+{"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1797003378.9469767,"platform":"codeforces","problem_id":"2295A","solved_at":1797003113.0,"source":"codeforces-api","title":"Keys and Lockers"}
+{"account_id":"a21","difficulty":null,"member_id":"m9","observed_at":1797002771.785406,"platform":"codeforces","problem_id":"2295C","solved_at":1797002554.0,"source":"codeforces-api","title":"Tedious Problem"}
 {"account_id":"a21","difficulty":1800,"member_id":"m9","observed_at":1794920444.0470502,"platform":"codeforces","problem_id":"271D","solved_at":1794127977.0,"source":"codeforces-api","title":"Good Substrings"}
 {"account_id":"a21","difficulty":1500,"member_id":"m9","observed_at":1795833432.8583162,"platform":"codeforces","problem_id":"276C","solved_at":1795831417.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a21","difficulty":1400,"member_id":"m9","observed_at":1796432801.9776514,"platform":"codeforces","problem_id":"295A","solved_at":1796432225.0,"source":"codeforces-api","title":"Greg and Array"}
@@ -9155,6 +9159,7 @@
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1795795080.7209458,"platform":"codeforces","problem_id":"2292D","solved_at":1795794718.0,"source":"codeforces-api","title":"Unexpected Precipitation"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797001013.6047406,"platform":"codeforces","problem_id":"2295A","solved_at":1797000685.0,"source":"codeforces-api","title":"Keys and Lockers"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797001649.2443273,"platform":"codeforces","problem_id":"2295B","solved_at":1797001286.0,"source":"codeforces-api","title":"Banana Boxes"}
+{"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797002868.508952,"platform":"codeforces","problem_id":"2295C","solved_at":1797002329.0,"source":"codeforces-api","title":"Tedious Problem"}
 {"account_id":"a59","difficulty":1500,"member_id":"m25","observed_at":1792127082.0522456,"platform":"codeforces","problem_id":"553A","solved_at":1769588714.0,"source":"codeforces-api","title":"Kyoya and Colored Balls"}
 {"account_id":"a59","difficulty":1000,"member_id":"m25","observed_at":1792127082.0525355,"platform":"codeforces","problem_id":"577A","solved_at":1769234644.0,"source":"codeforces-api","title":"Multiplication Table"}
 {"account_id":"a59","difficulty":1100,"member_id":"m25","observed_at":1792127082.0523074,"platform":"codeforces","problem_id":"630C","solved_at":1769578455.0,"source":"codeforces-api","title":"Lucky Numbers"}
@@ -10660,6 +10665,7 @@
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797001201.685697,"platform":"codeforces","problem_id":"2295A","solved_at":1797000675.0,"source":"codeforces-api","title":"Keys and Lockers"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797001201.6853611,"platform":"codeforces","problem_id":"2295B","solved_at":1797000887.0,"source":"codeforces-api","title":"Banana Boxes"}
 {"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797001808.9835932,"platform":"codeforces","problem_id":"2295C","solved_at":1797001464.0,"source":"codeforces-api","title":"Tedious Problem"}
+{"account_id":"a74","difficulty":null,"member_id":"m32","observed_at":1797003027.683626,"platform":"codeforces","problem_id":"2295D","solved_at":1797002855.0,"source":"codeforces-api","title":"Big Jumps"}
 {"account_id":"a74","difficulty":2000,"member_id":"m32","observed_at":1794920747.8246155,"platform":"codeforces","problem_id":"243B","solved_at":1794360639.0,"source":"codeforces-api","title":"Hydra"}
 {"account_id":"a74","difficulty":1100,"member_id":"m32","observed_at":1794920747.8246815,"platform":"codeforces","problem_id":"252A","solved_at":1794314593.0,"source":"codeforces-api","title":"Little Xor"}
 {"account_id":"a74","difficulty":1800,"member_id":"m32","observed_at":1792127097.1282372,"platform":"codeforces","problem_id":"271D","solved_at":1785812259.0,"source":"codeforces-api","title":"Good Substrings"}
@@ -22460,6 +22466,7 @@
 {"account_id":"a181","difficulty":null,"member_id":"m79","observed_at":1797001423.7248592,"platform":"codeforces","problem_id":"2295A","solved_at":1797000737.0,"source":"codeforces-api","title":"Keys and Lockers"}
 {"account_id":"a181","difficulty":null,"member_id":"m79","observed_at":1797001423.724631,"platform":"codeforces","problem_id":"2295B","solved_at":1797000981.0,"source":"codeforces-api","title":"Banana Boxes"}
 {"account_id":"a181","difficulty":null,"member_id":"m79","observed_at":1797002034.5006104,"platform":"codeforces","problem_id":"2295C","solved_at":1797001742.0,"source":"codeforces-api","title":"Tedious Problem"}
+{"account_id":"a181","difficulty":null,"member_id":"m79","observed_at":1797002645.7564557,"platform":"codeforces","problem_id":"2295D","solved_at":1797002196.0,"source":"codeforces-api","title":"Big Jumps"}
 {"account_id":"a181","difficulty":800,"member_id":"m79","observed_at":1792167449.7725596,"platform":"codeforces","problem_id":"266B","solved_at":1790252636.0,"source":"codeforces-api","title":"Queue at the School"}
 {"account_id":"a181","difficulty":1200,"member_id":"m79","observed_at":1792167449.774108,"platform":"codeforces","problem_id":"327A","solved_at":1786723555.0,"source":"codeforces-api","title":"Flipping Game"}
 {"account_id":"a181","difficulty":1000,"member_id":"m79","observed_at":1792167449.772178,"platform":"codeforces","problem_id":"339B","solved_at":1790868345.0,"source":"codeforces-api","title":"Xenia and Ringroad"}
