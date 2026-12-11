@@ -4152,6 +4152,7 @@
 {"difficulty":1300,"platform":"codeforces","points":1500.0,"problem_id":"755C","tags":["dfs and similar","dsu","graphs","interactive","trees"],"title":"PolandBall and Forest"}
 {"difficulty":3200,"platform":"codeforces","points":3500.0,"problem_id":"755G","tags":["combinatorics","divide and conquer","dp","fft","math","number theory"],"title":"PolandBall and Many Other Balls"}
 {"difficulty":1400,"platform":"codeforces","points":1000.0,"problem_id":"757B","tags":["greedy","math","number theory"],"title":"Bash's Big Day"}
+{"difficulty":1500,"platform":"codeforces","points":1000.0,"problem_id":"75B","tags":["expression parsing","implementation","strings"],"title":"Facetook Priority Wall"}
 {"difficulty":2000,"platform":"codeforces","points":2000.0,"problem_id":"75D","tags":["data structures","dp","greedy","implementation","math","trees"],"title":"Big Maximum Sum"}
 {"difficulty":2300,"platform":"codeforces","points":null,"problem_id":"762D","tags":["dp","greedy","implementation"],"title":"Maximum path"}
 {"difficulty":2900,"platform":"codeforces","points":2500.0,"problem_id":"763E","tags":["data structures","divide and conquer","dsu"],"title":"Timofey and our friends animals"}
