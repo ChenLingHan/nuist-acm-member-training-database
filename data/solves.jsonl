@@ -977,6 +977,7 @@
 {"account_id":"a8","difficulty":1900,"member_id":"m4","observed_at":1792073909.829619,"platform":"codeforces","problem_id":"2274D","solved_at":1791897106.0,"source":"codeforces-api","title":"Robot Championship"}
 {"account_id":"a8","difficulty":800,"member_id":"m4","observed_at":1792840755.3927255,"platform":"codeforces","problem_id":"2277A","solved_at":1792840718.0,"source":"codeforces-api","title":"Subset Selecting"}
 {"account_id":"a8","difficulty":900,"member_id":"m4","observed_at":1792842585.68832,"platform":"codeforces","problem_id":"2277B","solved_at":1792842496.0,"source":"codeforces-api","title":"Sequence Decreasing"}
+{"account_id":"a8","difficulty":null,"member_id":"m4","observed_at":1797150364.9164188,"platform":"codeforces","problem_id":"2296D","solved_at":1797150217.0,"source":"codeforces-api","title":"DevOps Best Practices 2"}
 {"account_id":"a8","difficulty":800,"member_id":"m4","observed_at":1792073909.8333986,"platform":"codeforces","problem_id":"231A","solved_at":1756366470.0,"source":"codeforces-api","title":"Team"}
 {"account_id":"a8","difficulty":1600,"member_id":"m4","observed_at":1796460178.906018,"platform":"codeforces","problem_id":"246D","solved_at":1796459787.0,"source":"codeforces-api","title":"Colorful Graph"}
 {"account_id":"a8","difficulty":2000,"member_id":"m4","observed_at":1792073909.8293872,"platform":"codeforces","problem_id":"251C","solved_at":1792067810.0,"source":"codeforces-api","title":"Number Transformation"}
@@ -11103,6 +11104,7 @@
 {"account_id":"a79","difficulty":null,"member_id":"m34","observed_at":1796730811.0728796,"platform":"codeforces","problem_id":"2286E","solved_at":1796730405.0,"source":"codeforces-api","title":"Accordion"}
 {"account_id":"a79","difficulty":null,"member_id":"m34","observed_at":1796731419.8273256,"platform":"codeforces","problem_id":"2286F","solved_at":1796731337.0,"source":"codeforces-api","title":"Polycarp's New Job"}
 {"account_id":"a79","difficulty":null,"member_id":"m34","observed_at":1796733243.8785715,"platform":"codeforces","problem_id":"2286G","solved_at":1796732869.0,"source":"codeforces-api","title":"Cover it!"}
+{"account_id":"a79","difficulty":null,"member_id":"m34","observed_at":1797150313.4258902,"platform":"codeforces","problem_id":"2296D","solved_at":1797150217.0,"source":"codeforces-api","title":"DevOps Best Practices 2"}
 {"account_id":"a79","difficulty":2600,"member_id":"m34","observed_at":1792467399.3548937,"platform":"codeforces","problem_id":"240F","solved_at":1792466906.0,"source":"codeforces-api","title":"TorCoder"}
 {"account_id":"a79","difficulty":2000,"member_id":"m34","observed_at":1792478868.616622,"platform":"codeforces","problem_id":"242E","solved_at":1792478214.0,"source":"codeforces-api","title":"XOR on Segment"}
 {"account_id":"a79","difficulty":2400,"member_id":"m34","observed_at":1792127101.4510262,"platform":"codeforces","problem_id":"246E","solved_at":1791278073.0,"source":"codeforces-api","title":"Blood Cousins Return"}
@@ -18639,6 +18641,7 @@
 {"account_id":"a150","difficulty":null,"member_id":"m66","observed_at":1796482116.9457085,"platform":"codeforces","problem_id":"2294B","solved_at":1796481907.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a150","difficulty":null,"member_id":"m66","observed_at":1796483341.0843704,"platform":"codeforces","problem_id":"2294C","solved_at":1796483194.0,"source":"codeforces-api","title":"Double Split Experiment"}
 {"account_id":"a150","difficulty":null,"member_id":"m66","observed_at":1796486394.0852609,"platform":"codeforces","problem_id":"2294D","solved_at":1796486327.0,"source":"codeforces-api","title":"Drama"}
+{"account_id":"a150","difficulty":null,"member_id":"m66","observed_at":1797150284.6151223,"platform":"codeforces","problem_id":"2296D","solved_at":1797150217.0,"source":"codeforces-api","title":"DevOps Best Practices 2"}
 {"account_id":"a150","difficulty":1100,"member_id":"m66","observed_at":1792148545.1195297,"platform":"codeforces","problem_id":"252A","solved_at":1789632242.0,"source":"codeforces-api","title":"Little Xor"}
 {"account_id":"a150","difficulty":2200,"member_id":"m66","observed_at":1792410890.445494,"platform":"codeforces","problem_id":"25E","solved_at":1792410598.0,"source":"codeforces-api","title":"Test"}
 {"account_id":"a150","difficulty":2100,"member_id":"m66","observed_at":1792148545.1178768,"platform":"codeforces","problem_id":"268E","solved_at":1791801762.0,"source":"codeforces-api","title":"Playlist"}
