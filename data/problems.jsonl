@@ -3817,9 +3817,9 @@
 {"difficulty":null,"platform":"codeforces","points":2250.0,"problem_id":"2294E","tags":["constructive algorithms","dfs and similar","dp","graphs","greedy","shortest paths","trees"],"title":"Magnetic"}
 {"difficulty":null,"platform":"codeforces","points":2750.0,"problem_id":"2294F","tags":["dfs and similar","dp","implementation","trees"],"title":"Homecoming"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295A","tags":["implementation","math"],"title":"Keys and Lockers"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295B","tags":[],"title":"Banana Boxes"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295C","tags":[],"title":"Tedious Problem"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295D","tags":[],"title":"Big Jumps"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295B","tags":["implementation","math","sortings"],"title":"Banana Boxes"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295C","tags":["dp","greedy"],"title":"Tedious Problem"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295D","tags":["bitmasks","constructive algorithms"],"title":"Big Jumps"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295E","tags":["dp","graphs"],"title":"Division Path"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295G","tags":["combinatorics","math","number theory"],"title":"Shortest Statement Ever"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296A","tags":[],"title":"Arcade Lights"}
