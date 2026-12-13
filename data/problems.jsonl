@@ -4127,6 +4127,7 @@
 {"difficulty":1700,"platform":"codeforces","points":null,"problem_id":"691D","tags":["dfs and similar","dsu","math"],"title":"Swaps in Permutation"}
 {"difficulty":1000,"platform":"codeforces","points":500.0,"problem_id":"69A","tags":["implementation","math"],"title":"Young Physicist"}
 {"difficulty":900,"platform":"codeforces","points":null,"problem_id":"6A","tags":["brute force","geometry"],"title":"Triangle"}
+{"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"6C","tags":["greedy","two pointers"],"title":"Alice, Bob and Chocolate"}
 {"difficulty":1900,"platform":"codeforces","points":null,"problem_id":"6E","tags":["binary search","data structures","dsu","trees","two pointers"],"title":"Exposition"}
 {"difficulty":3300,"platform":"codeforces","points":3000.0,"problem_id":"700E","tags":["string suffix structures","strings"],"title":"Cool Slogans"}
 {"difficulty":2100,"platform":"codeforces","points":null,"problem_id":"702E","tags":["data structures","graphs"],"title":"Analysis of Pathes in Functional Graph"}
