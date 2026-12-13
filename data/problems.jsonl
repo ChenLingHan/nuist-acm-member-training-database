@@ -1174,6 +1174,7 @@
 {"difficulty":1200,"platform":"codeforces","points":1000.0,"problem_id":"1541B","tags":["brute force","implementation","math","number theory"],"title":"Pleasant Pairs"}
 {"difficulty":1500,"platform":"codeforces","points":1250.0,"problem_id":"1542B","tags":["constructive algorithms","math","number theory"],"title":"Plus and Multiply"}
 {"difficulty":1600,"platform":"codeforces","points":1500.0,"problem_id":"1542C","tags":["math","number theory"],"title":"Strange Function"}
+{"difficulty":1500,"platform":"codeforces","points":500.0,"problem_id":"1545A","tags":["sortings"],"title":"AquaMoon and Strange Sort"}
 {"difficulty":1900,"platform":"codeforces","points":1000.0,"problem_id":"1545B","tags":["combinatorics","math"],"title":"AquaMoon and Chess"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1547A","tags":["implementation","math"],"title":"Shortest Path with Obstacle"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1547B","tags":["greedy","implementation","strings"],"title":"Alphabetical Strings"}
