@@ -11479,6 +11479,7 @@
 {"accepted_at":1797259280.0,"account_id":"a59","difficulty":null,"observed_at":1797259377.7631142,"problem_id":"2293A","submission_id":"402124583","title":"Sticky Key"}
 {"accepted_at":1797259948.0,"account_id":"a59","difficulty":null,"observed_at":1797259987.9218552,"problem_id":"2293B","submission_id":"402133954","title":"Divisibility and XOR"}
 {"accepted_at":1797261432.0,"account_id":"a59","difficulty":null,"observed_at":1797261817.9046564,"problem_id":"2293C","submission_id":"402149714","title":"Suitable Pairs"}
+{"accepted_at":1797263436.0,"account_id":"a59","difficulty":null,"observed_at":1797263660.1633964,"problem_id":"2293D","submission_id":"402166289","title":"Weight of All Permutations"}
 {"accepted_at":1760525477.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8009367,"problem_id":"B2002","submission_id":"240704304","title":"Hello,World!"}
 {"accepted_at":1761389468.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008785,"problem_id":"P1001","submission_id":"243021234","title":"A+B Problem"}
 {"accepted_at":1761737280.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008492,"problem_id":"P1000","submission_id":"243982356","title":"超级玛丽游戏"}
@@ -27111,6 +27112,7 @@
 {"accepted_at":1797259508.0,"account_id":"a172","difficulty":null,"observed_at":1797259555.5958605,"problem_id":"2293A","submission_id":"402128472","title":"Sticky Key"}
 {"accepted_at":1797260562.0,"account_id":"a172","difficulty":null,"observed_at":1797260772.9756758,"problem_id":"2293C","submission_id":"402140810","title":"Suitable Pairs"}
 {"accepted_at":1797261851.0,"account_id":"a172","difficulty":null,"observed_at":1797261999.4770489,"problem_id":"2293D","submission_id":"402154017","title":"Weight of All Permutations"}
+{"accepted_at":1797262857.0,"account_id":"a172","difficulty":null,"observed_at":1797263218.2938156,"problem_id":"2293B","submission_id":"402162047","title":"Divisibility and XOR"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}
@@ -28559,6 +28561,7 @@
 {"accepted_at":1796488191.0,"account_id":"a183","difficulty":null,"observed_at":1796488572.7820427,"problem_id":"2294D","submission_id":"401005794","title":"Drama"}
 {"accepted_at":1797260168.0,"account_id":"a183","difficulty":null,"observed_at":1797260687.4706364,"problem_id":"2293A","submission_id":"402136529","title":"Sticky Key"}
 {"accepted_at":1797261845.0,"account_id":"a183","difficulty":null,"observed_at":1797261905.3595588,"problem_id":"2293B","submission_id":"402153966","title":"Divisibility and XOR"}
+{"accepted_at":1797263486.0,"account_id":"a183","difficulty":null,"observed_at":1797263728.1464837,"problem_id":"2293D","submission_id":"402166603","title":"Weight of All Permutations"}
 {"accepted_at":1749036763.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6704295,"problem_id":"11381","submission_id":"1091614","title":"Team Naming"}
 {"accepted_at":1749222440.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6703038,"problem_id":"11380","submission_id":"1094995","title":"Loose Subsequences"}
 {"accepted_at":1779080680.0,"account_id":"a184","difficulty":null,"observed_at":1792486456.2704692,"problem_id":"17467","submission_id":"2391929","title":"Galaxy of Stars in a Dream"}
