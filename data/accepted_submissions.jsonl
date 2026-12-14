@@ -20779,6 +20779,7 @@
 {"accepted_at":1797259271.0,"account_id":"a124","difficulty":null,"observed_at":1797259641.5421503,"problem_id":"2293A","submission_id":"402124378","title":"Sticky Key"}
 {"accepted_at":1797259695.0,"account_id":"a124","difficulty":null,"observed_at":1797260251.0790322,"problem_id":"2293B","submission_id":"402130981","title":"Divisibility and XOR"}
 {"accepted_at":1797261188.0,"account_id":"a124","difficulty":null,"observed_at":1797261466.687526,"problem_id":"2293C","submission_id":"402147367","title":"Suitable Pairs"}
+{"accepted_at":1797262356.0,"account_id":"a124","difficulty":null,"observed_at":1797262717.6339324,"problem_id":"2293D","submission_id":"402158305","title":"Weight of All Permutations"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
@@ -27109,6 +27110,7 @@
 {"accepted_at":1796651839.0,"account_id":"a172","difficulty":1100,"observed_at":1796652386.8257332,"problem_id":"2284B","submission_id":"401205218","title":"Introduction to the Niche Internet"}
 {"accepted_at":1797259508.0,"account_id":"a172","difficulty":null,"observed_at":1797259555.5958605,"problem_id":"2293A","submission_id":"402128472","title":"Sticky Key"}
 {"accepted_at":1797260562.0,"account_id":"a172","difficulty":null,"observed_at":1797260772.9756758,"problem_id":"2293C","submission_id":"402140810","title":"Suitable Pairs"}
+{"accepted_at":1797261851.0,"account_id":"a172","difficulty":null,"observed_at":1797261999.4770489,"problem_id":"2293D","submission_id":"402154017","title":"Weight of All Permutations"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}
