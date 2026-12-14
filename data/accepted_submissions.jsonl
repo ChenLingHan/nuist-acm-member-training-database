@@ -11474,6 +11474,7 @@
 {"accepted_at":1797002329.0,"account_id":"a59","difficulty":null,"observed_at":1797002868.5090559,"problem_id":"2295C","submission_id":"401728745","title":"Tedious Problem"}
 {"accepted_at":1797003613.0,"account_id":"a59","difficulty":null,"observed_at":1797004112.8761063,"problem_id":"2295D","submission_id":"401746417","title":"Big Jumps"}
 {"accepted_at":1797006754.0,"account_id":"a59","difficulty":null,"observed_at":1797007179.1649764,"problem_id":"2295E","submission_id":"401774529","title":"Division Path"}
+{"accepted_at":1797259280.0,"account_id":"a59","difficulty":null,"observed_at":1797259377.7631142,"problem_id":"2293A","submission_id":"402124583","title":"Sticky Key"}
 {"accepted_at":1760525477.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8009367,"problem_id":"B2002","submission_id":"240704304","title":"Hello,World!"}
 {"accepted_at":1761389468.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008785,"problem_id":"P1001","submission_id":"243021234","title":"A+B Problem"}
 {"accepted_at":1761737280.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008492,"problem_id":"P1000","submission_id":"243982356","title":"超级玛丽游戏"}
@@ -20771,6 +20772,7 @@
 {"accepted_at":1796568809.0,"account_id":"a124","difficulty":null,"observed_at":1796569162.4630632,"problem_id":"2294E","submission_id":"401103947","title":"Magnetic"}
 {"accepted_at":1796643626.0,"account_id":"a124","difficulty":null,"observed_at":1796643967.0413392,"problem_id":"2294F","submission_id":"401189221","title":"Homecoming"}
 {"accepted_at":1797136508.0,"account_id":"a124","difficulty":null,"observed_at":1797136610.836498,"problem_id":"2295G","submission_id":"401941353","title":"Shortest Statement Ever"}
+{"accepted_at":1797259271.0,"account_id":"a124","difficulty":null,"observed_at":1797259641.5421503,"problem_id":"2293A","submission_id":"402124378","title":"Sticky Key"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
@@ -27099,6 +27101,7 @@
 {"accepted_at":1796649466.0,"account_id":"a172","difficulty":800,"observed_at":1796649921.1652684,"problem_id":"2284A1","submission_id":"401200600","title":"15K4JR3B (Easy Version)"}
 {"accepted_at":1796649978.0,"account_id":"a172","difficulty":800,"observed_at":1796650561.8825781,"problem_id":"2284A2","submission_id":"401201567","title":"15K4JR3B (Hard Version)"}
 {"accepted_at":1796651839.0,"account_id":"a172","difficulty":1100,"observed_at":1796652386.8257332,"problem_id":"2284B","submission_id":"401205218","title":"Introduction to the Niche Internet"}
+{"accepted_at":1797259508.0,"account_id":"a172","difficulty":null,"observed_at":1797259555.5958605,"problem_id":"2293A","submission_id":"402128472","title":"Sticky Key"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}
