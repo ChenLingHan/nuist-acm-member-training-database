@@ -4470,6 +4470,7 @@
 {"accepted_at":1796482175.0,"account_id":"a27","difficulty":null,"observed_at":1796482562.5984442,"problem_id":"2294B","submission_id":"400973701","title":"Koshary II"}
 {"accepted_at":1796484626.0,"account_id":"a27","difficulty":null,"observed_at":1796484994.4668436,"problem_id":"2294C","submission_id":"400990679","title":"Double Split Experiment"}
 {"accepted_at":1797259605.0,"account_id":"a27","difficulty":null,"observed_at":1797259962.949759,"problem_id":"2293A","submission_id":"402129815","title":"Sticky Key"}
+{"accepted_at":1797260882.0,"account_id":"a27","difficulty":null,"observed_at":1797261179.7760408,"problem_id":"2293B","submission_id":"402144281","title":"Divisibility and XOR"}
 {"accepted_at":1597027173.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.722917,"problem_id":"P5660","submission_id":"36717794","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027237.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7227473,"problem_id":"P5660","submission_id":"36717880","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027971.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7217312,"problem_id":"P5015","submission_id":"36718946","title":"[NOIP 2018 普及组] 标题统计"}
@@ -11477,6 +11478,7 @@
 {"accepted_at":1797006754.0,"account_id":"a59","difficulty":null,"observed_at":1797007179.1649764,"problem_id":"2295E","submission_id":"401774529","title":"Division Path"}
 {"accepted_at":1797259280.0,"account_id":"a59","difficulty":null,"observed_at":1797259377.7631142,"problem_id":"2293A","submission_id":"402124583","title":"Sticky Key"}
 {"accepted_at":1797259948.0,"account_id":"a59","difficulty":null,"observed_at":1797259987.9218552,"problem_id":"2293B","submission_id":"402133954","title":"Divisibility and XOR"}
+{"accepted_at":1797261432.0,"account_id":"a59","difficulty":null,"observed_at":1797261817.9046564,"problem_id":"2293C","submission_id":"402149714","title":"Suitable Pairs"}
 {"accepted_at":1760525477.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8009367,"problem_id":"B2002","submission_id":"240704304","title":"Hello,World!"}
 {"accepted_at":1761389468.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008785,"problem_id":"P1001","submission_id":"243021234","title":"A+B Problem"}
 {"accepted_at":1761737280.0,"account_id":"a60","difficulty":1,"observed_at":1792160153.8008492,"problem_id":"P1000","submission_id":"243982356","title":"超级玛丽游戏"}
@@ -20776,6 +20778,7 @@
 {"accepted_at":1797136508.0,"account_id":"a124","difficulty":null,"observed_at":1797136610.836498,"problem_id":"2295G","submission_id":"401941353","title":"Shortest Statement Ever"}
 {"accepted_at":1797259271.0,"account_id":"a124","difficulty":null,"observed_at":1797259641.5421503,"problem_id":"2293A","submission_id":"402124378","title":"Sticky Key"}
 {"accepted_at":1797259695.0,"account_id":"a124","difficulty":null,"observed_at":1797260251.0790322,"problem_id":"2293B","submission_id":"402130981","title":"Divisibility and XOR"}
+{"accepted_at":1797261188.0,"account_id":"a124","difficulty":null,"observed_at":1797261466.687526,"problem_id":"2293C","submission_id":"402147367","title":"Suitable Pairs"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
@@ -28553,6 +28556,7 @@
 {"accepted_at":1796484122.0,"account_id":"a183","difficulty":null,"observed_at":1796484293.594752,"problem_id":"2294C","submission_id":"400987862","title":"Double Split Experiment"}
 {"accepted_at":1796488191.0,"account_id":"a183","difficulty":null,"observed_at":1796488572.7820427,"problem_id":"2294D","submission_id":"401005794","title":"Drama"}
 {"accepted_at":1797260168.0,"account_id":"a183","difficulty":null,"observed_at":1797260687.4706364,"problem_id":"2293A","submission_id":"402136529","title":"Sticky Key"}
+{"accepted_at":1797261845.0,"account_id":"a183","difficulty":null,"observed_at":1797261905.3595588,"problem_id":"2293B","submission_id":"402153966","title":"Divisibility and XOR"}
 {"accepted_at":1749036763.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6704295,"problem_id":"11381","submission_id":"1091614","title":"Team Naming"}
 {"accepted_at":1749222440.0,"account_id":"a184","difficulty":null,"observed_at":1792486463.6703038,"problem_id":"11380","submission_id":"1094995","title":"Loose Subsequences"}
 {"accepted_at":1779080680.0,"account_id":"a184","difficulty":null,"observed_at":1792486456.2704692,"problem_id":"17467","submission_id":"2391929","title":"Galaxy of Stars in a Dream"}

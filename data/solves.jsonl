@@ -3361,6 +3361,7 @@
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795591465.3620222,"platform":"codeforces","problem_id":"2289B","solved_at":1795590849.0,"source":"codeforces-api","title":"Problem from Chebarkul"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1795593296.0976148,"platform":"codeforces","problem_id":"2289C","solved_at":1795592940.0,"source":"codeforces-api","title":"Problem from Ust-Katav"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1797259962.9496548,"platform":"codeforces","problem_id":"2293A","solved_at":1797259605.0,"source":"codeforces-api","title":"Sticky Key"}
+{"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1797261179.7759333,"platform":"codeforces","problem_id":"2293B","solved_at":1797260882.0,"source":"codeforces-api","title":"Divisibility and XOR"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796481955.0027175,"platform":"codeforces","problem_id":"2294A","solved_at":1796481776.0,"source":"codeforces-api","title":"Domino String"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796482562.598339,"platform":"codeforces","problem_id":"2294B","solved_at":1796482175.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1796484994.466738,"platform":"codeforces","problem_id":"2294C","solved_at":1796484626.0,"source":"codeforces-api","title":"Double Split Experiment"}
@@ -9177,6 +9178,7 @@
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1795795080.7209458,"platform":"codeforces","problem_id":"2292D","solved_at":1795794718.0,"source":"codeforces-api","title":"Unexpected Precipitation"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797259377.7630064,"platform":"codeforces","problem_id":"2293A","solved_at":1797259280.0,"source":"codeforces-api","title":"Sticky Key"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797259987.921752,"platform":"codeforces","problem_id":"2293B","solved_at":1797259948.0,"source":"codeforces-api","title":"Divisibility and XOR"}
+{"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797261817.9045618,"platform":"codeforces","problem_id":"2293C","solved_at":1797261432.0,"source":"codeforces-api","title":"Suitable Pairs"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797001013.6047406,"platform":"codeforces","problem_id":"2295A","solved_at":1797000685.0,"source":"codeforces-api","title":"Keys and Lockers"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797001649.2443273,"platform":"codeforces","problem_id":"2295B","solved_at":1797001286.0,"source":"codeforces-api","title":"Banana Boxes"}
 {"account_id":"a59","difficulty":null,"member_id":"m25","observed_at":1797002868.508952,"platform":"codeforces","problem_id":"2295C","solved_at":1797002329.0,"source":"codeforces-api","title":"Tedious Problem"}
@@ -16592,6 +16594,7 @@
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1796391053.38276,"platform":"codeforces","problem_id":"2292H","solved_at":1796390983.0,"source":"codeforces-api","title":"Missed Call"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1797259641.5420382,"platform":"codeforces","problem_id":"2293A","solved_at":1797259271.0,"source":"codeforces-api","title":"Sticky Key"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1797260251.078934,"platform":"codeforces","problem_id":"2293B","solved_at":1797259695.0,"source":"codeforces-api","title":"Divisibility and XOR"}
+{"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1797261466.6874282,"platform":"codeforces","problem_id":"2293C","solved_at":1797261188.0,"source":"codeforces-api","title":"Suitable Pairs"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1796481603.6134467,"platform":"codeforces","problem_id":"2294A","solved_at":1796481445.0,"source":"codeforces-api","title":"Domino String"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1796482211.117963,"platform":"codeforces","problem_id":"2294B","solved_at":1796481627.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1796483428.3614771,"platform":"codeforces","problem_id":"2294C","solved_at":1796482967.0,"source":"codeforces-api","title":"Double Split Experiment"}
@@ -23213,6 +23216,7 @@
 {"account_id":"a183","difficulty":1300,"member_id":"m80","observed_at":1794920441.5595624,"platform":"codeforces","problem_id":"2284C1","solved_at":1793977965.0,"source":"codeforces-api","title":"Disgusting + GCD (Constructive Version)"}
 {"account_id":"a183","difficulty":1700,"member_id":"m80","observed_at":1794920441.559546,"platform":"codeforces","problem_id":"2284C2","solved_at":1793979913.0,"source":"codeforces-api","title":"Disgusting + GCD (Checker Version)"}
 {"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1797260687.4705334,"platform":"codeforces","problem_id":"2293A","solved_at":1797260168.0,"source":"codeforces-api","title":"Sticky Key"}
+{"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1797261905.3594575,"platform":"codeforces","problem_id":"2293B","solved_at":1797261845.0,"source":"codeforces-api","title":"Divisibility and XOR"}
 {"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796481808.2158723,"platform":"codeforces","problem_id":"2294A","solved_at":1796481460.0,"source":"codeforces-api","title":"Domino String"}
 {"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796482449.0882266,"platform":"codeforces","problem_id":"2294B","solved_at":1796482175.0,"source":"codeforces-api","title":"Koshary II"}
 {"account_id":"a183","difficulty":null,"member_id":"m80","observed_at":1796484293.594641,"platform":"codeforces","problem_id":"2294C","solved_at":1796484122.0,"source":"codeforces-api","title":"Double Split Experiment"}
