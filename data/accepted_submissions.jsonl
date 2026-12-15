@@ -4474,6 +4474,7 @@
 {"accepted_at":1797259605.0,"account_id":"a27","difficulty":null,"observed_at":1797259962.949759,"problem_id":"2293A","submission_id":"402129815","title":"Sticky Key"}
 {"accepted_at":1797260882.0,"account_id":"a27","difficulty":null,"observed_at":1797261179.7760408,"problem_id":"2293B","submission_id":"402144281","title":"Divisibility and XOR"}
 {"accepted_at":1797264935.0,"account_id":"a27","difficulty":null,"observed_at":1797265457.909203,"problem_id":"2293C","submission_id":"402175570","title":"Suitable Pairs"}
+{"accepted_at":1797346673.0,"account_id":"a27","difficulty":null,"observed_at":1797347285.4604914,"problem_id":"2297A","submission_id":"402317754","title":"Insert a Number"}
 {"accepted_at":1597027173.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.722917,"problem_id":"P5660","submission_id":"36717794","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027237.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7227473,"problem_id":"P5660","submission_id":"36717880","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027971.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7217312,"problem_id":"P5015","submission_id":"36718946","title":"[NOIP 2018 普及组] 标题统计"}
@@ -20168,6 +20169,7 @@
 {"accepted_at":1797188560.0,"account_id":"a112","difficulty":1900,"observed_at":1797188656.7384808,"problem_id":"607B","submission_id":"402037603","title":"Zuma"}
 {"accepted_at":1797345942.0,"account_id":"a112","difficulty":null,"observed_at":1797346061.4513223,"problem_id":"2297A","submission_id":"402309642","title":"Insert a Number"}
 {"accepted_at":1797346367.0,"account_id":"a112","difficulty":null,"observed_at":1797346669.8834224,"problem_id":"2297B","submission_id":"402314266","title":"Cut by GCD"}
+{"accepted_at":1797347344.0,"account_id":"a112","difficulty":null,"observed_at":1797347890.3180022,"problem_id":"2297C","submission_id":"402324634","title":"MEX and XOR"}
 {"accepted_at":1764320946.0,"account_id":"a113","difficulty":2,"observed_at":1792153871.4818947,"problem_id":"P1100","submission_id":"250177399","title":"高低位交换"}
 {"accepted_at":1764326664.0,"account_id":"a113","difficulty":1,"observed_at":1792153871.4818652,"problem_id":"P1321","submission_id":"250201285","title":"单词覆盖还原"}
 {"accepted_at":1764327655.0,"account_id":"a113","difficulty":2,"observed_at":1792153871.4817362,"problem_id":"P1104","submission_id":"250205291","title":"生日"}
@@ -20791,6 +20793,7 @@
 {"accepted_at":1797262356.0,"account_id":"a124","difficulty":null,"observed_at":1797262717.6339324,"problem_id":"2293D","submission_id":"402158305","title":"Weight of All Permutations"}
 {"accepted_at":1797345664.0,"account_id":"a124","difficulty":null,"observed_at":1797345892.4212937,"problem_id":"2297A","submission_id":"402307150","title":"Insert a Number"}
 {"accepted_at":1797346379.0,"account_id":"a124","difficulty":null,"observed_at":1797346502.4250891,"problem_id":"2297B","submission_id":"402314414","title":"Cut by GCD"}
+{"accepted_at":1797346996.0,"account_id":"a124","difficulty":null,"observed_at":1797347120.8149228,"problem_id":"2297C","submission_id":"402321178","title":"MEX and XOR"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
