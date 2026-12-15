@@ -20166,6 +20166,8 @@
 {"accepted_at":1796319823.0,"account_id":"a112","difficulty":null,"observed_at":1796320337.046901,"problem_id":"2289C","submission_id":"400759974","title":"Problem from Ust-Katav"}
 {"accepted_at":1796659570.0,"account_id":"a112","difficulty":null,"observed_at":1796660016.5955458,"problem_id":"2294C","submission_id":"401220888","title":"Double Split Experiment"}
 {"accepted_at":1797188560.0,"account_id":"a112","difficulty":1900,"observed_at":1797188656.7384808,"problem_id":"607B","submission_id":"402037603","title":"Zuma"}
+{"accepted_at":1797345942.0,"account_id":"a112","difficulty":null,"observed_at":1797346061.4513223,"problem_id":"2297A","submission_id":"402309642","title":"Insert a Number"}
+{"accepted_at":1797346367.0,"account_id":"a112","difficulty":null,"observed_at":1797346669.8834224,"problem_id":"2297B","submission_id":"402314266","title":"Cut by GCD"}
 {"accepted_at":1764320946.0,"account_id":"a113","difficulty":2,"observed_at":1792153871.4818947,"problem_id":"P1100","submission_id":"250177399","title":"高低位交换"}
 {"accepted_at":1764326664.0,"account_id":"a113","difficulty":1,"observed_at":1792153871.4818652,"problem_id":"P1321","submission_id":"250201285","title":"单词覆盖还原"}
 {"accepted_at":1764327655.0,"account_id":"a113","difficulty":2,"observed_at":1792153871.4817362,"problem_id":"P1104","submission_id":"250205291","title":"生日"}
@@ -20788,6 +20790,7 @@
 {"accepted_at":1797261188.0,"account_id":"a124","difficulty":null,"observed_at":1797261466.687526,"problem_id":"2293C","submission_id":"402147367","title":"Suitable Pairs"}
 {"accepted_at":1797262356.0,"account_id":"a124","difficulty":null,"observed_at":1797262717.6339324,"problem_id":"2293D","submission_id":"402158305","title":"Weight of All Permutations"}
 {"accepted_at":1797345664.0,"account_id":"a124","difficulty":null,"observed_at":1797345892.4212937,"problem_id":"2297A","submission_id":"402307150","title":"Insert a Number"}
+{"accepted_at":1797346379.0,"account_id":"a124","difficulty":null,"observed_at":1797346502.4250891,"problem_id":"2297B","submission_id":"402314414","title":"Cut by GCD"}
 {"accepted_at":1744521559.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687415,"problem_id":"P12132","submission_id":"213553321","title":"[蓝桥杯 2025 省 B] 可分解的正整数"}
 {"accepted_at":1751885589.0,"account_id":"a125","difficulty":2,"observed_at":1792153920.1687157,"problem_id":"B2139","submission_id":"222827579","title":"区间内的真素数"}
 {"accepted_at":1758884127.0,"account_id":"a125","difficulty":3,"observed_at":1792153920.168701,"problem_id":"P1518","submission_id":"237048136","title":"[USACO2.4] 两只塔姆沃斯牛 The Tamworth Two"}
@@ -27120,6 +27123,7 @@
 {"accepted_at":1797260562.0,"account_id":"a172","difficulty":null,"observed_at":1797260772.9756758,"problem_id":"2293C","submission_id":"402140810","title":"Suitable Pairs"}
 {"accepted_at":1797261851.0,"account_id":"a172","difficulty":null,"observed_at":1797261999.4770489,"problem_id":"2293D","submission_id":"402154017","title":"Weight of All Permutations"}
 {"accepted_at":1797262857.0,"account_id":"a172","difficulty":null,"observed_at":1797263218.2938156,"problem_id":"2293B","submission_id":"402162047","title":"Divisibility and XOR"}
+{"accepted_at":1797346441.0,"account_id":"a172","difficulty":null,"observed_at":1797346919.0666049,"problem_id":"2297A","submission_id":"402315106","title":"Insert a Number"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}
