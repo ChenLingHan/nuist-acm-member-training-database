@@ -3371,6 +3371,7 @@
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1797347285.4602497,"platform":"codeforces","problem_id":"2297A","solved_at":1797346673.0,"source":"codeforces-api","title":"Insert a Number"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1797349109.7460117,"platform":"codeforces","problem_id":"2297B","solved_at":1797348759.0,"source":"codeforces-api","title":"Cut by GCD"}
 {"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1797350335.5092762,"platform":"codeforces","problem_id":"2297C","solved_at":1797350317.0,"source":"codeforces-api","title":"MEX and XOR"}
+{"account_id":"a27","difficulty":null,"member_id":"m11","observed_at":1797352162.119135,"platform":"codeforces","problem_id":"2297D1","solved_at":1797351886.0,"source":"codeforces-api","title":"Add and Protect (easy version)"}
 {"account_id":"a27","difficulty":1500,"member_id":"m11","observed_at":1795833831.3510284,"platform":"codeforces","problem_id":"276C","solved_at":1795833170.0,"source":"codeforces-api","title":"Little Girl and Maximum Sum"}
 {"account_id":"a27","difficulty":1400,"member_id":"m11","observed_at":1796436765.7297666,"platform":"codeforces","problem_id":"295A","solved_at":1796436363.0,"source":"codeforces-api","title":"Greg and Array"}
 {"account_id":"a27","difficulty":1100,"member_id":"m11","observed_at":1795833222.1712906,"platform":"codeforces","problem_id":"313B","solved_at":1795829249.0,"source":"codeforces-api","title":"Ilya and Queries"}
@@ -16622,6 +16623,7 @@
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1797347120.814827,"platform":"codeforces","problem_id":"2297C","solved_at":1797346996.0,"source":"codeforces-api","title":"MEX and XOR"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1797348945.0773594,"platform":"codeforces","problem_id":"2297D1","solved_at":1797348651.0,"source":"codeforces-api","title":"Add and Protect (easy version)"}
 {"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1797350767.5489986,"platform":"codeforces","problem_id":"2297D2","solved_at":1797350424.0,"source":"codeforces-api","title":"Add and Protect (hard version)"}
+{"account_id":"a124","difficulty":null,"member_id":"m54","observed_at":1797352590.8645976,"platform":"codeforces","problem_id":"2297E","solved_at":1797352319.0,"source":"codeforces-api","title":"Array Generator"}
 {"account_id":"a124","difficulty":2700,"member_id":"m54","observed_at":1792148519.6788023,"platform":"codeforces","problem_id":"243D","solved_at":1779371351.0,"source":"codeforces-api","title":"Cubes"}
 {"account_id":"a124","difficulty":3000,"member_id":"m54","observed_at":1792148519.6810186,"platform":"codeforces","problem_id":"526F","solved_at":1774536791.0,"source":"codeforces-api","title":"Pudding Monsters"}
 {"account_id":"a124","difficulty":1900,"member_id":"m54","observed_at":1792649728.0527573,"platform":"codeforces","problem_id":"817D","solved_at":1792649166.0,"source":"codeforces-api","title":"Imbalanced Array"}
