@@ -4476,6 +4476,7 @@
 {"accepted_at":1797264935.0,"account_id":"a27","difficulty":null,"observed_at":1797265457.909203,"problem_id":"2293C","submission_id":"402175570","title":"Suitable Pairs"}
 {"accepted_at":1797346673.0,"account_id":"a27","difficulty":null,"observed_at":1797347285.4604914,"problem_id":"2297A","submission_id":"402317754","title":"Insert a Number"}
 {"accepted_at":1797348759.0,"account_id":"a27","difficulty":null,"observed_at":1797349109.7461193,"problem_id":"2297B","submission_id":"402337185","title":"Cut by GCD"}
+{"accepted_at":1797350317.0,"account_id":"a27","difficulty":null,"observed_at":1797350335.5093772,"problem_id":"2297C","submission_id":"402347643","title":"MEX and XOR"}
 {"accepted_at":1597027173.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.722917,"problem_id":"P5660","submission_id":"36717794","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027237.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7227473,"problem_id":"P5660","submission_id":"36717880","title":"[CSP-J 2019] 数字游戏"}
 {"accepted_at":1597027971.0,"account_id":"a28","difficulty":1,"observed_at":1792167159.7217312,"problem_id":"P5015","submission_id":"36718946","title":"[NOIP 2018 普及组] 标题统计"}
@@ -27131,6 +27132,7 @@
 {"accepted_at":1797262857.0,"account_id":"a172","difficulty":null,"observed_at":1797263218.2938156,"problem_id":"2293B","submission_id":"402162047","title":"Divisibility and XOR"}
 {"accepted_at":1797346441.0,"account_id":"a172","difficulty":null,"observed_at":1797346919.0666049,"problem_id":"2297A","submission_id":"402315106","title":"Insert a Number"}
 {"accepted_at":1797348715.0,"account_id":"a172","difficulty":null,"observed_at":1797348750.1313748,"problem_id":"2297B","submission_id":"402336845","title":"Cut by GCD"}
+{"accepted_at":1797349618.0,"account_id":"a172","difficulty":null,"observed_at":1797349967.3599646,"problem_id":"2297C","submission_id":"402343323","title":"MEX and XOR"}
 {"accepted_at":1599977962.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246833,"problem_id":"P5658","submission_id":"38356603","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1599977989.0,"account_id":"a173","difficulty":4,"observed_at":1792161831.246804,"problem_id":"P5658","submission_id":"38356618","title":"[CSP-S 2019] 括号树"}
 {"accepted_at":1612347524.0,"account_id":"a173","difficulty":6,"observed_at":1792161831.2467597,"problem_id":"P7114","submission_id":"46081163","title":"[NOIP2020] 字符串匹配"}
