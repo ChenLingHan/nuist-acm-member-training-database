@@ -822,6 +822,7 @@
 {"difficulty":1800,"platform":"codeforces","points":null,"problem_id":"1283E","tags":["dp","greedy"],"title":"New Year Parties"}
 {"difficulty":2200,"platform":"codeforces","points":null,"problem_id":"1283F","tags":["constructive algorithms","greedy","trees"],"title":"DIY Garland"}
 {"difficulty":3200,"platform":"codeforces","points":4000.0,"problem_id":"1284F","tags":["data structures","graph matchings","graphs","math","trees"],"title":"New Year and Social Network"}
+{"difficulty":1900,"platform":"codeforces","points":1750.0,"problem_id":"1285D","tags":["bitmasks","brute force","dfs and similar","divide and conquer","dp","greedy","strings","trees"],"title":"Dr. Evil Underscores"}
 {"difficulty":1600,"platform":"codeforces","points":null,"problem_id":"1288C","tags":["combinatorics","dp"],"title":"Two Arrays"}
 {"difficulty":3000,"platform":"codeforces","points":2500.0,"problem_id":"1290D","tags":["constructive algorithms","graphs","interactive"],"title":"Coffee Varieties (hard version)"}
 {"difficulty":2800,"platform":"codeforces","points":3000.0,"problem_id":"1291F","tags":["graphs","interactive"],"title":"Coffee Varieties (easy version)"}
