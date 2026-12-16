@@ -1156,6 +1156,7 @@
 {"difficulty":900,"platform":"codeforces","points":null,"problem_id":"1535B","tags":["brute force","greedy","math","number theory","sortings"],"title":"Array Reodering"}
 {"difficulty":1400,"platform":"codeforces","points":null,"problem_id":"1535C","tags":["binary search","dp","greedy","implementation","strings","two pointers"],"title":"Unstable String"}
 {"difficulty":1800,"platform":"codeforces","points":null,"problem_id":"1535D","tags":["data structures","dfs and similar","dp","implementation","trees"],"title":"Playoff Tournament"}
+{"difficulty":1500,"platform":"codeforces","points":1500.0,"problem_id":"1536C","tags":["data structures","dp","hashing","number theory"],"title":"Diluc and Kaeya"}
 {"difficulty":800,"platform":"codeforces","points":500.0,"problem_id":"1537A","tags":["greedy","math"],"title":"Arithmetic Array"}
 {"difficulty":900,"platform":"codeforces","points":750.0,"problem_id":"1537B","tags":["constructive algorithms","greedy","math"],"title":"Bad Boy"}
 {"difficulty":1200,"platform":"codeforces","points":1000.0,"problem_id":"1537C","tags":["constructive algorithms","greedy","implementation","math"],"title":"Challenging Cliffs"}
