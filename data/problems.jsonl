@@ -1502,6 +1502,7 @@
 {"difficulty":1100,"platform":"codeforces","points":null,"problem_id":"1703D","tags":["brute force","data structures","strings"],"title":"Double Strings"}
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1703E","tags":["implementation"],"title":"Mirror Grid"}
 {"difficulty":1300,"platform":"codeforces","points":null,"problem_id":"1703F","tags":["binary search","data structures","dp","greedy","sortings"],"title":"Yet Another Problem About Pairs Satisfying an Inequality"}
+{"difficulty":1200,"platform":"codeforces","points":1250.0,"problem_id":"1704C","tags":["greedy","implementation","sortings"],"title":"Virus"}
 {"difficulty":2200,"platform":"codeforces","points":2000.0,"problem_id":"1704E","tags":["brute force","constructive algorithms","dp","graphs","implementation","math"],"title":"Count Seconds"}
 {"difficulty":2600,"platform":"codeforces","points":2750.0,"problem_id":"1704F","tags":["constructive algorithms","dp","games"],"title":"Colouring Game"}
 {"difficulty":3200,"platform":"codeforces","points":2250.0,"problem_id":"1704H1","tags":["combinatorics","constructive algorithms","dp","fft","math"],"title":"Game of AI (easy version)"}
