@@ -3830,11 +3830,11 @@
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295D","tags":["bitmasks","constructive algorithms"],"title":"Big Jumps"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295E","tags":["dp","graphs"],"title":"Division Path"}
 {"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2295G","tags":["combinatorics","math","number theory"],"title":"Shortest Statement Ever"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296A","tags":[],"title":"Arcade Lights"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296D","tags":[],"title":"DevOps Best Practices 2"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296E","tags":[],"title":"Enchanted Typewriter"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296F","tags":[],"title":"Final Answer"}
-{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296G","tags":[],"title":"Garland Giveaway"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296A","tags":["bitmasks","greedy","two pointers"],"title":"Arcade Lights"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296D","tags":["data structures"],"title":"DevOps Best Practices 2"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296E","tags":["strings"],"title":"Enchanted Typewriter"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296F","tags":["games","math","probabilities"],"title":"Final Answer"}
+{"difficulty":null,"platform":"codeforces","points":null,"problem_id":"2296G","tags":["data structures","dfs and similar","graphs","greedy","math","number theory","trees"],"title":"Garland Giveaway"}
 {"difficulty":null,"platform":"codeforces","points":500.0,"problem_id":"2297A","tags":[],"title":"Insert a Number"}
 {"difficulty":null,"platform":"codeforces","points":1000.0,"problem_id":"2297B","tags":[],"title":"Cut by GCD"}
 {"difficulty":null,"platform":"codeforces","points":1250.0,"problem_id":"2297C","tags":[],"title":"MEX and XOR"}
