@@ -3649,6 +3649,7 @@
 {"difficulty":1600,"platform":"codeforces","points":1250.0,"problem_id":"2258C","tags":["interactive","trees","two pointers"],"title":"Far Cities"}
 {"difficulty":2500,"platform":"codeforces","points":2000.0,"problem_id":"2258D","tags":["dp","greedy","implementation"],"title":"Magic Tiles"}
 {"difficulty":2400,"platform":"codeforces","points":2250.0,"problem_id":"2258E","tags":["data structures","math","number theory"],"title":"DivMEX"}
+{"difficulty":3000,"platform":"codeforces","points":3000.0,"problem_id":"2258F","tags":["data structures","dfs and similar","dp","graphs","greedy","trees"],"title":"Plus Minus Tree"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"2259A","tags":["brute force","greedy","two pointers"],"title":"Moo Language School"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"2259B","tags":["math","number theory"],"title":"Minus Two"}
 {"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"2259C","tags":["constructive algorithms","greedy"],"title":"101"}
