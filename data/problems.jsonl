@@ -2536,6 +2536,7 @@
 {"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"1985C","tags":["greedy"],"title":"Good Prefixes"}
 {"difficulty":1200,"platform":"codeforces","points":null,"problem_id":"1985E","tags":["brute force","combinatorics","math"],"title":"Secret Box"}
 {"difficulty":800,"platform":"codeforces","points":null,"problem_id":"1986A","tags":["brute force","geometry","math","sortings"],"title":"X Axis"}
+{"difficulty":1000,"platform":"codeforces","points":null,"problem_id":"1986B","tags":["brute force","data structures","greedy","sortings"],"title":"Matrix Stabilization"}
 {"difficulty":1700,"platform":"codeforces","points":null,"problem_id":"1986E","tags":["greedy","math","number theory","sortings"],"title":"Beautiful Array"}
 {"difficulty":800,"platform":"codeforces","points":250.0,"problem_id":"1987A","tags":["greedy","math"],"title":"Upload More RAM"}
 {"difficulty":1000,"platform":"codeforces","points":750.0,"problem_id":"1987B","tags":["greedy"],"title":"K-Sort"}
